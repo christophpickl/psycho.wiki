@@ -3,13 +3,17 @@
 * https://asciidoctor.org/
 * source: https://github.com/asciidoctor/asciidoctor
 * review: https://www.slant.co/options/23065/~asciidoctor-review
-* skins: https://github.com/darshandsoni/asciidoctor-skins
+* learn:
+** syntax: https://docs.asciidoctor.org/asciidoc/latest/syntax-quick-reference/
+** guide: https://asciidoctor.org/docs/asciidoc-writers-guide/
+** doc: https://docs.asciidoctor.org/asciidoc/latest/
 
 == usage
 
 * need a processor (ruby/JS/java)
 
 == github support
+
 * https://gist.github.com/dcode/0cfbf2699a1fe9b46ff04c41721dda74
 * file extension: adoc, ad, asciidoc
 * uses safe mode (Github Flavored Asciidoc)
@@ -20,11 +24,6 @@ ifdef::env-github[]
 :imagesdir: foo/
 endif::[]
 ```
-
-== TODO
-
-* [ ] good editor
-* [ ] output to PDF (needs processor; automate via script)
 
 == Samples
 
