@@ -8,6 +8,18 @@
 
 * need a processor (ruby/JS/java)
 
+== github support
+* https://gist.github.com/dcode/0cfbf2699a1fe9b46ff04c41721dda74
+* file extension: adoc, ad, asciidoc
+* uses safe mode (Github Flavored Asciidoc)
+
+* only render when on github:
+```
+ifdef::env-github[]
+:imagesdir: foo/
+endif::[]
+```
+
 == TODO
 
 * [ ] good editor?
