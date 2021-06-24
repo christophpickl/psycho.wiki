@@ -1,0 +1,3 @@
+Welcome to the psycho wiki!
+
+See link:AsciiDoc.asciidoc[AsciiDoc Guide] for more help.
