@@ -1,0 +1,13 @@
+= AsciiDoc
+
+* https://asciidoctor.org/
+* source: https://github.com/asciidoctor/asciidoctor
+* review: https://www.slant.co/options/23065/~asciidoctor-review
+
+== usage
+
+* need a processor (ruby/JS/java)
+
+== TODO
+
+* [ ] good editor?
