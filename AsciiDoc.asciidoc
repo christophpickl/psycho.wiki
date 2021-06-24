@@ -3,6 +3,7 @@
 * https://asciidoctor.org/
 * source: https://github.com/asciidoctor/asciidoctor
 * review: https://www.slant.co/options/23065/~asciidoctor-review
+* skins: https://github.com/darshandsoni/asciidoctor-skins
 
 == usage
 
@@ -22,11 +23,9 @@ endif::[]
 
 == TODO
 
-* [ ] good editor?
+* [ ] good editor
+* [ ] output to PDF (needs processor; automate via script)
 
 == Samples
 
-[red]#Obvious# and [big red yellow-background]*very obvious*.
-
-[underline]#Underline text#, [overline]#overline text# and
-[blue line-through]*bold blue and line-through*.
+[red]#Obvious# and so.
