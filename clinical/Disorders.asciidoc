@@ -1,0 +1,23 @@
+See: DSM-5 and ICD-11.
+
+Most common:
+
+* Anxiety
+** Generalized Anxiety Disorder (GAD)
+** Phobic Disorder
+** Panic Disorder
+** Obsessive-Compulsive Disorder (OCD)
+** Posttraumatic Stress Disorder (PTSD)
+* Somatoform Disorder
+** Dissociative Disorder
+* Mood Disorder
+** Bipolar
+** Depression
+* Psychotic Disorder
+* Schizophrenia
+* Personality Disorder
+** Antisocial Personality Disorder
+** Borderline Personality Disorder (BPD)
+* Child Disorder
+** Autistic Disorder
+** Attention Deficit Hyperactivity Disorder (ADHD)

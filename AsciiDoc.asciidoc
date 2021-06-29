@@ -19,6 +19,7 @@
 * uses safe mode (Github Flavored Asciidoc)
 
 * only render when on github:
+
 ```
 ifdef::env-github[]
 :imagesdir: foo/
@@ -27,4 +28,77 @@ endif::[]
 
 == Samples
 
-[red]#Obvious# and so.
+=== Formatting
+
+[#id-formatting]
+* _italic_
+* *bold*
+* `monospace`
+* asdf
+* #highlight#
+* hr break: ''' (three single quotes)
+
+'''
+
+=== Structure
+
+==== simple lists
+
+unordered:
+
+* item A
+* item B
+
+ordered:
+
+. item A
+. item B
+
+==== complex lists
+
+term 1::
+Some description.
+
+term 2::
+Some description.
+
+=== Styling
+
+How to use Q&A lists?::
+By using double colon.
+
+Custom styles, e.g. [red]#red font# via: `[red]#asdf #`
+
+NOTE: Here some note.
+
+.A formal example
+[example]
+It must *not* be interrupted by blank lines.
+
+.A multiline example
+====
+This one has lines.
+
+And breaks in between.
+====
+
+=== Images
+
+Simple:
+
+image::people/Freud-Sigmund.jpg[]
+
+More complex:
+[#img-id]
+.Some Image Caption
+[link=https://en.wikipedia.org/wiki/Sigmund_Freud]
+image::people/Freud-Sigmund.jpg[AltText,200,100]
+
+=== Referencing
+
+==== Internal Xrefs
+
+* defining IDs via `[#myId]` above the element.
+* internal xrefs via double angled brackets `<<`.
+* See image above: <<img-id>>.
+* Or use overwrite default ID caption: <<id-formatting, custom caption>>

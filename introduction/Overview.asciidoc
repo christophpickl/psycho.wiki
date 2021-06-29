@@ -1,0 +1,15 @@
+== Overview
+
+.Areas
+* Biological
+* Development
+* Social
+* Clinical
+* Forensic
+
+.Schools
+. Structuralism, Functionalism
+. link:../schools/psychodynamic[Psychodynamic]
+. Cognitive
+. Behavioral
+. link:../schools/humanism[Humanism]
