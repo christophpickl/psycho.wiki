@@ -1,6 +1,8 @@
 == asciidoctor gradle plugin
 
-* https://asciidoctor.org/docs/asciidoctor-gradle-plugin/
+* doc: https://asciidoctor.github.io/asciidoctor-gradle-plugin/development-3.x/
+* src: https://github.com/asciidoctor/asciidoctor-gradle-plugin
+* project: https://asciidoctor.org/docs/asciidoctor-gradle-plugin/
 
 == asciidoctor binary
 

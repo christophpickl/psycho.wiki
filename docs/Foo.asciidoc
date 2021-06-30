@@ -1,0 +1,14 @@
+= Foo
+
+bar. other: link:sub/Other.html[sub/other]
+
+
+== Haha
+
+hehe.
+Go here: <<bar#id-it,bar it>>.
+
+[#img-descartes]
+.Descartes
+[link=https://en.wikipedia.org/wiki/Ren%C3%A9_Descartes]
+image::Descartes-Rene.jpg[Rene Descartes,200]
