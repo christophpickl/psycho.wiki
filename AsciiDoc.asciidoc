@@ -1,12 +1,13 @@
+
 = AsciiDoc
 
 * https://asciidoctor.org/
 * source: https://github.com/asciidoctor/asciidoctor
 * review: https://www.slant.co/options/23065/~asciidoctor-review
 * learn:
+** !!! doc: https://docs.asciidoctor.org/asciidoc/latest/
 ** syntax: https://docs.asciidoctor.org/asciidoc/latest/syntax-quick-reference/
 ** guide: https://asciidoctor.org/docs/asciidoc-writers-guide/
-** doc: https://docs.asciidoctor.org/asciidoc/latest/
 
 == usage
 
@@ -92,7 +93,15 @@ More complex:
 [#img-id]
 .Some Image Caption
 [link=https://en.wikipedia.org/wiki/Sigmund_Freud]
+image::people/Freud-Sigmund.jpg[AltText,200,200]
+
 image::people/Freud-Sigmund.jpg[AltText,200,100]
+image::people/Freud-Sigmund.jpg[alt=AltText,width=200,height=100]
+
+* macro params are:
+. Alternate text
+. width
+. height (if this is not defined or doesn't respect the original ratio, it will be automatically scaled)
 
 === Referencing
 

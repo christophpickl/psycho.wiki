@@ -1,0 +1,10 @@
+= Thomas Hobbes
+
+== Facts
+
+* 1588-1679
+* English philosopher
+
+== Achievements
+
+* Came up with the philosophical theory of *materialism*, in extension to link:../people/Descartes-Rene.asciidoc[Descartes]' materialism.

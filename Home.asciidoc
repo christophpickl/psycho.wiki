@@ -34,17 +34,6 @@ The *purpose* of this wiki is to collect and organize all the information learne
   - pop-psychology biases
 ```
 
-== Todo
-
-* [ ] self reflection essay
-* [ ] incorporate: how to study (https://www.youtube.com/watch?v=eVlvxHJdql8)
-* [ ] output to PDF/HTML (needs processor; automate via script)
-** https://docs.asciidoctor.org/asciidoctor/latest/get-started/
-** e.g. `asciidoctor -D build *.asciidoc` https://asciidoctor.org/man/asciidoctor/
-* [ ] have a look at custom styling
-** https://asciidoctor.org/docs/produce-custom-themes-using-asciidoctor-stylesheet-factory/
-** https://github.com/darshandsoni/asciidoctor-skins
-
 ---
 
 See link:AsciiDoc[AsciiDoc Guide] for more technical help.

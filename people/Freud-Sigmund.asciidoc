@@ -1,11 +1,13 @@
+= Sigmund Freud
+
+[#img-freud]
+.Freud 1885
+[link=https://en.wikipedia.org/wiki/Sigmund_Freud]
+image::Freud-Sigmund.jpg[Sigmund Freund,200,100]
+
 == Facts
 
 * Sigismund Schlomo Freud
 * 1856-1939
 * Austrian neurologist
 * Founder of psychoanalysis
-
-[#img-freud]
-.Freud 1885
-[link=https://en.wikipedia.org/wiki/Sigmund_Freud]
-image::Freud-Sigmund.jpg[Sigmund Freund,200,100]
