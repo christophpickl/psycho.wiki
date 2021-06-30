@@ -1,0 +1,9 @@
+== asciidoctor gradle plugin
+
+* https://asciidoctor.org/docs/asciidoctor-gradle-plugin/
+
+== asciidoctor binary
+
+* HELP: https://docs.asciidoctor.org/asciidoctor/latest/get-started/
+* MAN: https://asciidoctor.org/man/asciidoctor/
+* e.g. `asciidoctor -D build *.asciidoc`
