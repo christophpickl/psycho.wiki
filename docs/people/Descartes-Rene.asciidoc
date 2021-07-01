@@ -14,6 +14,6 @@ image::Descartes-Rene.jpg[Rene Descartes,200]
 * studied theology and science; got a law degree
 * worked as a gentleman soldier, military engineering; later meteorology, glacier formation
 
-== Known for
+== Achievements
 
-* Paving the way for science of psychology by challenging <<id-dualism, dualism>>.
+* Paving the way for science of psychology by challenging <<../introduction/History#id-dualism, dualism>>.

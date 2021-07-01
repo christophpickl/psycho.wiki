@@ -25,12 +25,12 @@
 
 ==== Descarte's Version
 
-* link:../people/Descartes-Rene.asciidoc[René Descartes], was the first who dared to challenge this view.
+* link:../people/Descartes-Rene.html[René Descartes], was the first who dared to challenge this view.
 * He saw the body as a complex machine, not necessarily needing a soul to operate.
 ** Thus called a: "_machine-oriented version of dualism_".
 * His understanding of nerves and reflexes (threads and fluids) come very close to our current understanding.
 * He concluded, if a dog can do human activities (eat, sleep, drink, occasionally going in circles), and a dog has no soul, then some of our activities are purely mechanically as well.
-* BUT: Humans have one essential ability, which is *thinking*, a là: "_cogito ergo sum_".
+* BUT: Humans have one essential ability, which is *thinking*, a là: "_Cogito, ergo sum_".
 * Thinking soul was located in a small organ in the brain (nowadays called the pineal gland).
 * His theory is still popular today, as it doesn't violate with religious beliefs and intuitive feelings.
 * BUT: It has serious *limitations*:
@@ -40,7 +40,7 @@
 
 === Materialism
 
-* English philosopher link:../people/Hobbes-Thomas.asciidoc[Thomas Hobbes] was going even further.
+* English philosopher link:../people/Hobbes-Thomas.html[Thomas Hobbes] was going even further.
 * He came up with the idea of *Materialism*:
 ** The soul (or "spirit" as he called it) is a meaningless concept.
 ** Nothing exists but matter and energy.
@@ -62,12 +62,12 @@ image::History-humanoid_clock.jpg[Humanoid Clock,200,100]
 ** CNS (Central Nervous System) consisting of brain and spinal cord.
 ** PNS (Peripheral Nervous System) connecting the CNS with sense organs and muscles.
 ** Spinal cord containing two pathways:
-*** Afferent/Sensoric: From sensory receptors to the CNS.
-*** Efferent/Motoric: From CNS to the muscles.
+*** Afferent/Sensory: From sensory receptors to the CNS.
+*** Efferent/Motor: From CNS to the muscles.
 * Simple reflexes are based on neural connections.
 ** Certain brain areas (when active) can enhance/inhibit such reflexes.
 * Reflexology: All human behavior is determined by (complex) reflexes, stimulated by the environment.
-** By russian physiologist I. M. Sechenov, who later inspired link:../people/Pavlov-Ivan.asciidoc[Pavlov]'s work.
+** By russian physiologist I. M. Sechenov, who later inspired link:../people/Pavlov-Ivan.html[Pavlov]'s work.
 
 == Scientific Revolution
 

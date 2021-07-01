@@ -9,16 +9,11 @@
 ** syntax: https://docs.asciidoctor.org/asciidoc/latest/syntax-quick-reference/
 ** guide: https://asciidoctor.org/docs/asciidoc-writers-guide/
 
-== usage
-
-* need a processor (ruby/JS/java)
-
 == github support
 
 * https://gist.github.com/dcode/0cfbf2699a1fe9b46ff04c41721dda74
 * file extension: adoc, ad, asciidoc
 * uses safe mode (Github Flavored Asciidoc)
-
 * only render when on github:
 
 ```
@@ -104,6 +99,10 @@ image::people/Freud-Sigmund.jpg[alt=AltText,width=200,height=100]
 . height (if this is not defined or doesn't respect the original ratio, it will be automatically scaled)
 
 === Referencing
+
+==== Links
+
+link:https://www.foo.bar[Rendered Text]
 
 ==== Internal Xrefs
 

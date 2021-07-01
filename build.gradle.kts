@@ -1,13 +1,16 @@
 import org.asciidoctor.gradle.jvm.AsciidoctorTask
 
 // https://asciidoctor.github.io/asciidoctor-gradle-plugin/development-3.x/user-guide/
+// doc: https://asciidoctor.github.io/asciidoctor-gradle-plugin/development-3.x/
+// src: https://github.com/asciidoctor/asciidoctor-gradle-plugin
+// project: https://asciidoctor.org/docs/asciidoctor-gradle-plugin/
+
 repositories {
     jcenter() // don't delete, otherwise fails
 }
 
 plugins {
     id("org.asciidoctor.jvm.convert") version "3.1.0"
-    id("org.asciidoctor.jvm.pdf") version "3.1.0"
 }
 
 
@@ -20,12 +23,6 @@ tasks {
         setOutputDir(Locations.htmlBuildOutput)
     }
 }
-
-//asciidoctorj {
-//    getModules().getPdf().version("1.2.3")
-//    getModules().getPdf().use()
-//}
-
 
 val copyImagesTask = tasks.register<Copy>("copyImages") {
     doFirst {
