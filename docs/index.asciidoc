@@ -3,3 +3,5 @@ Welcome to my psychology wiki!
 == Abstract
 
 The *purpose* of this wiki is to collect and organize all the information learned during my study at the link:https://www.ou.nl[Open University Netherlands].
+
+Also see focus questions via link:https://quizlet.com/nl/603903561/psychology-flash-cards/[quizlet].

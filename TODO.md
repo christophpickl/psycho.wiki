@@ -1,5 +1,7 @@
 # Todos
 
+* left off: summary page 7 (introduction/history)
+
 ## Technical
 
 * render some navigation menu (static?)
@@ -10,13 +12,6 @@
 * diagrams: https://asciidoctor.org/docs/asciidoctor-diagram/
 * zip and deploy static HTML somewhere
 
-## Content
-
-* [ ] overview neurotransmitter
-* [ ] overview brain regions
-* [ ] overview disorders
-* [ ] self reflection essay
-* [ ] incorporate: how to study (https://www.youtube.com/watch?v=eVlvxHJdql8)
 
 # Possible Structure
 

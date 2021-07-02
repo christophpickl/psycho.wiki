@@ -3,7 +3,7 @@
 [#img-freud]
 .Freud 1885
 [link=https://en.wikipedia.org/wiki/Sigmund_Freud]
-image::Freud-Sigmund.jpg[Sigmund Freund,200,100]
+image::freud-sigmund.jpg[Sigmund Freund,200,100]
 
 == Facts
 

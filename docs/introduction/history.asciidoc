@@ -2,6 +2,7 @@
 
 * "Know thyself", as written at the shrine of the Oracle of Apollo at Delphi, 600 BC.
 * Aristotle: "all knowledge is attained through experience" => Empiricism
+* After Greeks, nothing happened until 15th (Renaissance) and 18th (Enlightenment) century.
 
 == Fundamental Ideas
 
@@ -11,21 +12,18 @@
 .. The *environment* is modifying over time our behavior, thoughts and feelings.
 .. *Evolution* (natural selection) produces the body's machinery, which produces behavior and mental experiences.
 
-== Middle Ages
-
-* After Greeks, nothing happened until 15th (Renaissance) and 18th (Enlightenment) century.
 
 [#id-dualism]
-=== Dualism
+== Dualism
 
 * Definition:
 ** The body is like inanimate matter, can be studied scientifically.
 ** The mind is a supernatural entity, thus cannot be studied scientifically.
 * Religious doctrine forbid challenge of dualism (possibly punished by death).
 
-==== Descarte's Version
+=== Descarte's Version
 
-* link:../people/Descartes-Rene.html[René Descartes], was the first who dared to challenge this view.
+* link:../people/descartes-rene[René Descartes], was the first who dared to challenge this view.
 * He saw the body as a complex machine, not necessarily needing a soul to operate.
 ** Thus called a: "_machine-oriented version of dualism_".
 * His understanding of nerves and reflexes (threads and fluids) come very close to our current understanding.
@@ -38,9 +36,9 @@
 ** Philosophical: How can the body follow natural laws, yet be moved by a soul which does not?
 ** Psychological: Thought (and behavior guided by it) are the products by a willful soul, thus cannot be scientifically studied.
 
-=== Materialism
+== Materialism
 
-* English philosopher link:../people/Hobbes-Thomas.html[Thomas Hobbes] was going even further.
+* English philosopher link:../people/hobbes-thomas[Thomas Hobbes] was going even further.
 * He came up with the idea of *Materialism*:
 ** The soul (or "spirit" as he called it) is a meaningless concept.
 ** Nothing exists but matter and energy.
@@ -52,9 +50,9 @@
 
 [#img-humanoid_clock]
 .A 17th century mechanical, humanoid clock. Like computers today, a symbol of technological achievement, which inspired Descartes and Hobbes of their view of a mechanical human.
-image::History-humanoid_clock.jpg[Humanoid Clock,200,100]
+image::history-humanoid_clock.jpg[Humanoid Clock,200,100]
 
-=== Reflexology
+== Reflexology
 
 * Early 18th century, considerable progress in *physiology*: The study of the body's machinery.
 * Especially the nervous system and reflexes.
@@ -67,9 +65,25 @@ image::History-humanoid_clock.jpg[Humanoid Clock,200,100]
 * Simple reflexes are based on neural connections.
 ** Certain brain areas (when active) can enhance/inhibit such reflexes.
 * Reflexology: All human behavior is determined by (complex) reflexes, stimulated by the environment.
-** By russian physiologist I. M. Sechenov, who later inspired link:../people/Pavlov-Ivan.html[Pavlov]'s work.
+** By russian physiologist I. M. Sechenov, who later inspired link:../people/pavlov-ivan[Pavlov]'s work.
+
+== Brain Function Localization
+
+* 19th century another advance in physiology: Specific brain parts serve specific functions.
+** Different sensory experiences, by different sense organs, excite different parts.
+* link:../people/broca-paul[Paul Broca] found evidence, damage to an area (named after him) would lose ability to speak, but not lose other mental abilities.
+* This relationship of mind and body gave basis to the idea of a material basis for mental processes.
+** Some took it even that far (Franz Joseph Gall) that by feeling bumps on the skull, they could infer size of various areas, thus describe a person's psychological characteristics.
+
+== Empiricism
+
+* 17th century in England, the school of thought of "British empiricism" emerged by the materialist philosophy.
+* Represented by link:../people/locke-john[John Locke] as well as John Stuart Mill (utilitarianism).
+* It states: All knowledge and thought are derived from sensory experience.
+* A child's mind is blank ("_tabula rasa_"), and experience writes on it, fills the blank slate.
+** Thus: There is no "human nature", we only adapt our behavior to demands of the environment.
 
 == Scientific Revolution
 
-* Psychology became a formal, recognized, scientific disciplin 1879
+* Psychology became a formal, recognized, scientific discipline 1879
 * In Leipzig, Wilhelm Wundt opened the first university-based psychology laboratory

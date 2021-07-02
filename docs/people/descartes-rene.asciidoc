@@ -3,7 +3,7 @@
 [#img-descartes]
 .Descartes
 [link=https://en.wikipedia.org/wiki/Ren%C3%A9_Descartes]
-image::Descartes-Rene.jpg[Rene Descartes,200]
+image::descartes-rene.jpg[Rene Descartes,200]
 
 == Facts
 
@@ -16,4 +16,4 @@ image::Descartes-Rene.jpg[Rene Descartes,200]
 
 == Achievements
 
-* Paving the way for science of psychology by challenging <<../introduction/History#id-dualism, dualism>>.
+* Paving the way for science of psychology by challenging <<../introduction/history.asciidoc#id-dualism, dualism>>.
