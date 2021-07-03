@@ -1,2 +1,6 @@
 /*.iml
 /.idea/
+*.aux
+*.log
+*.synctex.gz
+self_reflection/self_reflection-pre1.pdf
