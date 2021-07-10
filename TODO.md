@@ -1,6 +1,7 @@
 # Todos
 
 * left off: summary page 7 (introduction/history)
+* quizlet question focus question 6 (including)
 
 ## Technical
 
@@ -12,11 +13,13 @@
 * diagrams: https://asciidoctor.org/docs/asciidoctor-diagram/
 * zip and deploy static HTML somewhere
 
+## Content
+
+* difference: genes, DNA, chromosomes
 
 # Possible Structure
 
 ```
-
 * overview
   - what is it?
   - ethymology
@@ -41,6 +44,7 @@
 * misc
   - stories a la jorge, witz mit 3 therapys
   - pop-psychology biases
+  - most popular experiments (prison, hans, lil albert, by-stander cathy...)
 ```
 
 ---
