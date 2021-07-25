@@ -1,3 +1,8 @@
+[#yt-history]
+.YouTube Video: "The History of Psychology: Mind, Self, Soul"
+[link=https://www.youtube.com/watch?v=pGJwP_EAumA]
+image::https://img.youtube.com/vi/pGJwP_EAumA/1.jpg[History of Psychology,200]
+
 == Ancient Greece
 
 * "Know thyself", as written at the shrine of the Oracle of Apollo at Delphi, 600 BC.
@@ -11,7 +16,6 @@
 .. *Physical causes*, which can be studied scientifically, determine behavior and mental experiences.
 .. The *environment* is modifying over time our behavior, thoughts and feelings.
 .. *Evolution* (natural selection) produces the body's machinery, which produces behavior and mental experiences.
-
 
 [#id-dualism]
 == Dualism
