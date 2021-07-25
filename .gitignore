@@ -3,4 +3,7 @@
 *.aux
 *.log
 *.synctex.gz
-self_reflection/self_reflection-pre1.pdf
+self_reflection/*.out
+self_reflection/*.pdf
+my_papers/*.out
+my_papers/*.pdf
