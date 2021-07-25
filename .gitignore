@@ -8,9 +8,8 @@
 
 *.aux
 *.log
+*.out
 *.synctex.gz
 
-self_reflection/*.out
 self_reflection/*.pdf
-my_papers/*.out
 my_papers/*.pdf
