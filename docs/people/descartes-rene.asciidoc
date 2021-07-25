@@ -1,0 +1,19 @@
+= René Descartes
+
+[#img-descartes]
+.Descartes
+[link=https://en.wikipedia.org/wiki/Ren%C3%A9_Descartes]
+image::descartes-rene.jpg[Rene Descartes,200]
+
+== Facts
+
+* French mathematician, physiologist, philosopher
+* heavy impact on the development of psychology
+* 1596-1650
+* born in La Hague
+* studied theology and science; got a law degree
+* worked as a gentleman soldier, military engineering; later meteorology, glacier formation
+
+== Achievements
+
+* Paving the way for science of psychology by challenging <<../introduction/history.asciidoc#id-dualism, dualism>>.

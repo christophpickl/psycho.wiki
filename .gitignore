@@ -1,8 +1,15 @@
 /*.iml
 /.idea/
+
+/.gradle/
+/build/
+/buildSrc/.gradle/
+/buildSrc/build/
+
 *.aux
 *.log
 *.synctex.gz
+
 self_reflection/*.out
 self_reflection/*.pdf
 my_papers/*.out

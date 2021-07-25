@@ -1,0 +1,11 @@
+= Broca Paul
+
+== Facts
+
+* 1861-1965
+* French physiologist
+
+== Achievements
+
+* Published evidence that injury to specific brain areas in the left hemisphere will lead to loss of ability to speak, but not to other mental abilities.
+Important for the concept of: "_localization of function in the brain_".

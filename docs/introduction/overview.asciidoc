@@ -9,7 +9,7 @@
 
 .Schools
 . Structuralism, Functionalism
-. link:../schools/psychodynamic[Psychodynamic]
+. link:../schools/psychodynamic.html[Psychodynamic]
 . Cognitive
 . Behavioral
-. link:../schools/humanism[Humanism]
+. link:../schools/humanism.html[Humanism]
