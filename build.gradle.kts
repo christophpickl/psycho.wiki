@@ -43,7 +43,9 @@ tasks.build {
 tasks.create<FtpDeployTask>("deploy") {
     ftpUrl = "f34-preview.awardspace.net"
     username = "3886058_cpsycho"
-    password = System.getenv("PSYWIKI_FTP_PASSWORD") as String
+    (System.getenv("PSYWIKI_FTP_PASSWORD") as? String)?.let {
+        password = it!!
+    }
     remoteUploadDirectory = "/psywiki.scienceontheweb.net"
     localBuildDirectory = Locations.htmlBuildOutput.absolutePath
 }
@@ -52,3 +54,9 @@ tasks.create<FtpDeployTask>("deploy") {
 //    dependsOn(tasks.clean, tasks.build)
 //    dependsOn("clean", "build")
 //}
+
+// ./gradlew -q linkChecker
+tasks.create<LinkCheckerTask>("linkChecker") {
+    localBuildDir = Locations.htmlBuildOutput.absolutePath
+    remoteWebsite = "http://psywiki.scienceontheweb.net"
+}
