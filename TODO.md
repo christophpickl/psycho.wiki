@@ -5,13 +5,15 @@
 
 ## Technical
 
-* render some navigation menu (static?)
-* have a look at custom styling
-  * https://asciidoctor.org/docs/produce-custom-themes-using-asciidoctor-stylesheet-factory/
-  * https://github.com/darshandsoni/asciidoctor-skins
 * automatic link checker (when moving/renaming, links still should work)
+* render internal VS external links differently
+* render Table of content; (some navigation menu (static?))
+* have a look at custom styling
+    * https://asciidoctor.org/docs/produce-custom-themes-using-asciidoctor-stylesheet-factory/
+    * https://github.com/darshandsoni/asciidoctor-skins
 * diagrams: https://asciidoctor.org/docs/asciidoctor-diagram/
-* zip and deploy static HTML somewhere
+* reusable components? (e.g. for youtube)
+* prepare presentation with asciidoc: https://docs.asciidoctor.org/reveal.js-converter/latest/converter/features/
 
 ## Content
 

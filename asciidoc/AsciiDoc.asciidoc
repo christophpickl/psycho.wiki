@@ -8,6 +8,7 @@
 ** !!! doc: https://docs.asciidoctor.org/asciidoc/latest/
 ** syntax: https://docs.asciidoctor.org/asciidoc/latest/syntax-quick-reference/
 ** guide: https://asciidoctor.org/docs/asciidoc-writers-guide/
+* userguide: https://asciidoc.org/userguide.html
 
 == github support
 
@@ -24,14 +25,22 @@ endif::[]
 
 == Samples
 
+* escape with passthrough macros:
+
+[arabic]
+.. double dollar: `$ $_italic_$$` (wihtout the spaces)
+.. tripple plus:  `+ + +_italic_+++` (wihtout the spaces)
+.. pass: pass:[<q>To be or not to be</q>]
+*** pass:attributes,quotes[<u>the '{author}'</u>]
+* comments with: `//`
+
 === Formatting
 
 [#id-formatting]
-* _italic_
-* *bold*
-* `monospace`
-* asdf
-* #highlight#
+* _italic_ by `$$_italic_$$`
+* *bold* by `$$*bold*$$`
+* `monospace` by `$$`monospace`$$`
+* #highlight# by `$$#highlight#$$`
 * hr break: ''' (three single quotes)
 
 '''
@@ -49,6 +58,27 @@ ordered:
 
 . item A
 . item B
+
+ordered customized:
+
+[lowerroman,start=10]
+. `arabic`: 1. 2. 3.
+. `loweralpha`: a. b. c.
+. `lowerroman`: i. ii. iii.
+. `upperalpha`: A. B. C.
+. `upperroman`: I. II.
+III.
+
+break lists with `//-`:
+// asdf
+
+. list one
+. list one b
+
+//-
+
+. list two
+. list two b
 
 ==== complex lists
 
@@ -103,10 +133,16 @@ image::people/Freud-Sigmund.jpg[alt=AltText,width=200,height=100]
 ==== Links
 
 link:https://www.foo.bar[Rendered Text]
+`$$link:https://www.foo.bar[Rendered Text]$$`
 
 ==== Internal Xrefs
 
 * defining IDs via `[#myId]` above the element.
 * internal xrefs via double angled brackets `<<`.
-* See image above: <<img-id>>.
-* Or use overwrite default ID caption: <<id-formatting, custom caption>>
+* See image above: `$$<<img-id>>$$`
+* Or use overwrite default ID caption: `$$<<id-formatting, custom caption>>$$`
+* For cross-site refs do a: `$$<</path/to#id-me, label>>$$`
+
+=== Misc
+
+* footnote by `$$footnote:[text]$$`: footnote:[text]

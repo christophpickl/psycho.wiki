@@ -21,6 +21,11 @@ tasks {
         doFirst {
             println("asciidoctor: source=${Locations.sourceDirectory} output=${Locations.htmlBuildOutput}")
         }
+        attributes = mapOf(
+            // https://docs.asciidoctor.org/asciidoctor/latest/html-backend/default-stylesheet/#customize-docinfo
+//            "docinfo" to "shared"
+            "stylesheet" to "custom.css"
+        )
         sourceDir(Locations.sourceDirectory)
         setOutputDir(Locations.htmlBuildOutput)
     }

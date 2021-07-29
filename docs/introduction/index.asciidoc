@@ -1,0 +1,55 @@
+== Book
+
+[#id-introduction-book]
+We use the book "Psychology" (8th edition) by Peter Gray and David F. Bjorklund (IBAN: 9781319015893).
+
+.Course book "Psychology"
+[link=https://en.wikipedia.org/wiki/Sigmund_Freud]
+image::book_psychology_gray.jpg[Psychology Book,200,100]
+
+The content (in alignment with the book) is split into 7 parts and 16 chapters in total, which are:
+
+[upperroman]
+. Foundations
+
+[arabic]
+.. link:ch1-background/index.html[Background]
+.. Methods
+. Behavior based on Biology
+
+[arabic,start=3]
+.. Genetics, Evolution
+.. Neural Control
+.. Motivation, Emotion
+. Sensation, Perception
+
+[arabic,start=6]
+.. Smell, Taste, Pain, Hearing, Psychophysics
+.. Vision
+. Learning, Thinking
+
+[arabic,start=8]
+.. Learning
+.. Memory, Attention, Consciousness
+.. Reasoning, Intelligence
+. Development
+
+[arabic,start=11]
+.. Body/Thought/Language Development
+.. Social Development
+. Social, Personality
+
+[arabic,start=13]
+.. Social Psychology
+.. Personality
+. Disorder, Treatment
+
+[arabic,start=15]
+.. Disorders
+.. Treatments
+
+== Resources
+
+You can also find the focus questions on link:https://quizlet.com/nl/603903561/psychology-flash-cards/[Quizlet].
+
+There is already a deck of 560 cards on link:https://ankiweb.net/shared/info/872250656[Anki] made by someone else.

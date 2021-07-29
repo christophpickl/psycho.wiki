@@ -1,0 +1,6 @@
+.Schools
+. Structuralism, Functionalism
+. link:../schools/psychodynamic.html[Psychodynamic]
+. Cognitive
+. Behavioral
+. link:../schools/humanism.html[Humanism]

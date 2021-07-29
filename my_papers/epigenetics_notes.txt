@@ -1,5 +1,5 @@
 
-TODO
+Open doings
 ==========================================
 % [ ] find papers
 % [ ] make tables/diagrams

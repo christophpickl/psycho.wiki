@@ -1,30 +1,15 @@
-== Courses
+= Courses
 
-=== Introduction
-
-* https://www.ou.nl/en/opleiding?sku=PB0014
-* fixed date: 1.9.21-5.11.21
-
-=== Introduction Ctd.
-
-* fixed date: 15.11.21-28.1.22
-
-=== Work & Organisational Psychology
-
-* https://www.ou.nl/en/opleiding?sku=PB0312
-* fixed date: 7.2.22-14.4.22
-
-=== Practicum
-
-* https://www.ou.nl/en/opleiding?sku=PB0212
-* fixed date: 25.4.22-1.7.22
-
-=== Social Psychology
-
-* https://www.ou.nl/en/opleiding?sku=PB0012
-* variable dates
-
-=== Development Psychology
-
-* https://www.ou.nl/en/opleiding?sku=PB0112
-* variable dates
+. link:lva1_introduction/index[Introduction]
+. Work & Organisational Psychology
+** https://www.ou.nl/en/opleiding?sku=PB0312
+** fixed date: 7.2.22-14.4.22
+. Practicum
+** https://www.ou.nl/en/opleiding?sku=PB0212
+** fixed date: 25.4.22-1.7.22
+. Social Psychology
+** https://www.ou.nl/en/opleiding?sku=PB0012
+** variable dates
+. Development Psychology
+** https://www.ou.nl/en/opleiding?sku=PB0112
+** variable dates

@@ -1,0 +1,52 @@
+= Focus Questions
+
+. What was *Descarte's* version of *dualism*?
+How did it help pave the way for a science of psychology?
+** [focusQuestionAnswer]#He separated body and mind even more.
+"Allowance" to study the body, which is detached from the "holy soul".
+Enabling experiments by relying on natural laws.#
+. What reasons can you think of for why Descarte's theory, despite its intuitive appeal, was *unsuitable* for a complete psychology?
+** [focusQuestionAnswer]#The mind still stays unaccessable by science as it is part of the "esoteric".
+Behavior by mind, mind by soul, soul unreachable.#
+. How did *Hobbe's materialism* help lay the groundwork for a science of psychology?
+** [focusQuestionAnswer]#Materialism, as a follow-up of dualism, reduced not only the body but also the mind/thoughts to a physical level.
+"There is nothing but matter", and matter can be understood in terms of physical processes.#
+. How did the nineteenth-century understanding of the *nervous system* inspire a theory of behavior called *reflexology*?
+** [focusQuestionAnswer]#???
+Nervous system consisting of afferent/efferent concluded that behavior must be a composed of "neural reflexes".#
+. How did discoveries of *localization of function* in the brain help establish the idea that the mind can be studied *scientifically*?
+** [focusQuestionAnswer]#Gives a material base (brain area) to study the immaterial aspect of our behavior.#
+. How would you explain the origin of complex ideas and thoughts according to *British empiricism*?
+What role did the law of *association by contiguity* play in this philosophy?
+** [focusQuestionAnswer]#???
+Role of a.b.c. by reducing complex ideas into "a network" of linked events.#
+. How would you describe the influence that *empiricist philosophy* has had on psychology?
+** [focusQuestionAnswer]#The approach of how we study psychology is still the same: By law of association by contiguity.#
+. Why is the ability to learn dependent on inborn knowledge?
+In Kant's nativist philosophy, what is the distinction between *a priori* and *a posteriori* knowledge?
+** [focusQuestionAnswer]#Learning itself requires some skill.
+"A priori" is something we are equipped when we were born, "a posteriori" is acquired later on (by experience).#
+. How did Darwin's theory of *natural selection* offer a scientific foundation for explaining behavior by describing its functions?
+How did it provide a basis for understanding the origin of a priori knowledge?
+** [focusQuestionAnswer]#It gives us the possibility to explain behavior based on objective criteria of survival and reproduction.#
+. How do *neural, physiological, genetic and evolutionary* explanations differ from one another?
+How would you apply these explanations toward an understanding of jealousy?
+** [focusQuestionAnswer]##
+. How do *learning and cognitive* explanations differ?
+How would you apply each of them toward an understanding of jealousy?
+** [focusQuestionAnswer]##
+. How do *social and cultural* explanations differ?
+How would you apply each of them toward an understanding of jealousy?
+** [focusQuestionAnswer]##
+. What constitutes a *developmental* explanation?
+How would you apply a developmental explanation toward an understanding of jealousy?
+** [focusQuestionAnswer]##
+. What are some *research specialities* in psychology that are not defined primarily by the *level of analysis* employed?
+** [focusQuestionAnswer]##
+
+== Think Critically
+
+. Why might a knowledge of the history of philosophical thought about human behavior benefit an understanding of modern psychology?
+. What, if anything, connects the various areas of psychology together?
+Is it reasonable to think of psychology as a single discipline or does it make more sense to view it as a collection of different scientific disciplines?
+. The biologist E.O. Wilson referred to consilience as "the intrinsic unity of knowledge ... the linkage of the sciences and humanities." How might psychology fit into Wilson's scheme for the integration of knowledge from physics to the humanities?

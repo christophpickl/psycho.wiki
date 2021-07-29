@@ -29,12 +29,15 @@ open class LinkCheckerTask : DefaultTask() {
 
         val response = requestPage(Page("/index.html"))
         println("found: $response")
-        if(response.statusCode == 200) {
+        if (response.statusCode == 200) {
             // scan html, recursive call; keep track of yet visited
         } else {
             // mark failure
         }
     }
+
+    // scan through all links online whether they are ok (internal + external)
+    // scan through all local build html files, see whether they have been linked at least once
 
     private fun requestPage(page: Page): Response {
         val url = "$remoteWebsite${page.remotePath}"

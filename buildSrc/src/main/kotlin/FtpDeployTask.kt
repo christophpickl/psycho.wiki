@@ -64,16 +64,12 @@ open class FtpDeployTask : DefaultTask() {
         println("Current local directory: ${directory.absolutePath}")
         val remoteDir =
             "$remoteUploadDirectory${directory.absolutePath.substring(localBuildDirectoryFile.absolutePath.length)}"
-        println("Remote Directory: $remoteDir")
+        println("Changing to remote Directory: $remoteDir")
         makeDirectory(remoteDir)
         require(changeWorkingDirectory(remoteDir)) { "Failed to change working directory to: $remoteDir" }
-        directory.listFiles()!!.forEach { f ->
-            if (f.isDirectory) {
-                uploadDirectory(f)
-            } else {
-                uploadFile(f)
-            }
-        }
+        val (files, dirs) = directory.listFiles()!!.partition { it.isFile }
+        files.forEach { uploadFile(it) }
+        dirs.forEach { uploadDirectory(it) }
     }
 
     private fun FTPClient.uploadFile(file: File) {

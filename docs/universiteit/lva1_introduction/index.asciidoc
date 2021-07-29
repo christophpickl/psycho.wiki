@@ -1,0 +1,10 @@
+= Introduction to Psychology
+
+Facts:
+
+* link:https://www.ou.nl/en/opleiding?sku=PB0014[OU Page]
+* link:https://youlearn.ou.nl/web/pb0014212212/[YouLearn]
+* Part1: 1.9.21-5.11.21
+* Part2: 15.11.21-28.1.22
+
+See the link:/introduction/index.html[introduction wiki page] for a summary of the whole book content.

@@ -1,0 +1,66 @@
+= Cheatsheet
+
+== Keywords
+
+- Dualism: Material body and immaterial soul (Descartes)
+-- Dichotomy: Partition of a whole into parts (two parts = bi-partition)
+- Materialism: Matter is the fundamental substance in nature
+- Empiricism: Learning by senses
+- British Empiricism: No free will, reflection of experiences (Locke, Hume)
+- Nativism: counterpart empiricism; nurture VS nature
+- Tabula Rasa: Humans are blank slates (Locke)
+- Association by Contiguity: Two consecutive events will be linked together
+- Level of Analysis: Neural, Physiological, Evolutionary, Genetic; Learning (experience), Cognitive (knowledge), Social, Cultural, Developmental
+
+== Keypeople
+
+- Descartes:
+- Pavlov:
+- Darwin:
+- Locke: Tabula Rasa
+- Hume:
+- Hobbes:
+
+== Intro
+
+. Psychology definition: Study of mind and body
+.. Etymology: From the Greek words link:https://www.etymonline.com/word/psyche[psykhē] (=breath, spirit, soul) + link:https://www.etymonline.com/word/-logy[logia] (=study of)
+. It's a *hub science*, connecting: natural sciences + social sciences + humanities
+. *Professions* include: Academic, clinical, school, business, government
+
+== Three fundamental ideas
+
+. ... on causation of behavior; which are:
+.. *Physical*: Dualism, materialism; body, matter, reflexes, localisation
+.. *Experience*: (British) Empiricism VS nativism; blank slate, sensory, association; law of association by contiguity, complex thoughts
+.. *Evolution*: Natural selection, survival/reproduction, function of behavior
+. *Dualism*
+.. Body-mind, link:/people/descartes-rene.html[Descartes], thought
+. *Materialism*
+.. link:/people/hobbes-thomas.html[Hobbes], brain/reflexes; extreme: reflexology; by pavlov
+.. Localization of function in the brain; broca('s area); extreme: phrenology
+. *Empiricism*
+.. It's all experience, blank slate; by link:/people/locke-john.html[Locke] ("furnished mind") and mill; no "human nature" but adapt
+.. *association by contiguity*: associations of two events, e.g.: child idea of apple
+.. Opposite: *Nativism*, by leibniz, inborn; kant's a priori/posteriori
+. Natural Selection
+.. Evolve gradually; survive+reproduce
+
+== Scopes
+
+Nine level of causal analysis (they complement and integrate each other), whereas the first 4 are biological, the others ain't:
+
+. *Neural*: behavioral/cognitive neuroscience, EEG/PET, brain areas (active / inhibit / damage)
+. *Physiological*: biopsychology, hormones/drugs
+. *Genetic*: behavioral genetics; modification; compare DNA (genes correlate => similar traits)
+. *Evolutionary*: natural selection; why evolved/actual routes; function (sruvive+reproduce)
+. *Learning*: modificable by experiences; learning (behavioral) psychology
+. *Cognitive*: un/conscious thoughts/beliefs/memories; never measured, only inferred (experience -> knowelege -> behavior)
+. *Social*: cooperative animals; other perception/approval; role models; social conformity/norms/pressure/cognition
+. *Cultural*: culture = group's customs/beliefs; broader then social psychology (history, economy, religion, philosophy)
+. *Developmental*: predict by age; sequence of changes; language development
+
+//-
+
+* specialities: group by topic (rather level of analysis)
+
