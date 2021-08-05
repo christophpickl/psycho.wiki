@@ -1,0 +1,41 @@
+= Focus Questions
+
+. How did Clever Hans give the appearance of answering questions, and how did Oskar Pfungst unveil Hans' methods?
+** [hiddenAnswer]#By correctly reading unconscious hints of the audience.
+By a series of field-experiments and observations which disabled Hans to see, which lead to a drop of his success rate, leading to the conclusion that Hans did not actual solve the problems himself.#
+
+. How are observations, theories and hypotheses related to one another in scientific research?
+** [hiddenAnswer]#??? many of us have different understanding of this!
+According to the book: It starts with an observation, which is an objective statement, then we develop a theory (an idea, a conceptual model), based on which a prediction is made, a so-called hypothesis.#
+
+. How does the Clever Hans story illustrate (1) the value of skepticism, (2) the value of controlled experimentation, and (3) the need for researchers to avoid communicating their expectations to subjects?
+** [hiddenAnswer]#(1) Although everyone believed Hans and there seemed to be proof, doubting and assuming one is wrong, always trying to disprove oneself, can lead to exposure of wrong believes.
+It stimulates critical thinking, although it might lead to discomfort, but as a philosopher we are in search for the truth, for knowledge, rather comfort ourselves. (2) By changing the dependent variable one-by-one, until he introduced blinders as the only changing controlled variable, so he could measure it.
+Kind of an application of an exclusion principle. (3) Because the observers (researches, audience) had an unconscious desire that Hans will know the right answer, they unconsciously communicated the right answer to him via subtle cues.
+This is known as the expectancy bias (observer/subject-expectancy effect).#
+
+. How ca
+** [hiddenAnswer]#Bar#
+
+. Foo
+** [hiddenAnswer]#Bar#
+
+. Foo
+** [hiddenAnswer]#Bar#
+
+. Foo
+** [hiddenAnswer]#Bar#
+
+. Foo
+** [hiddenAnswer]#Bar#
+
+. Foo
+** [hiddenAnswer]#Bar#
+
+. Foo
+** [hiddenAnswer]#Bar#
+
+== Think Critically
+
+. Foo
+** [hiddenAnswer]#Bar#

@@ -21,14 +21,17 @@
 - Hume:
 - Hobbes:
 
-== Intro
+== Content
 
 . Psychology definition: Study of mind and body
 .. Etymology: From the Greek words link:https://www.etymonline.com/word/psyche[psykhē] (=breath, spirit, soul) + link:https://www.etymonline.com/word/-logy[logia] (=study of)
 . It's a *hub science*, connecting: natural sciences + social sciences + humanities
 . *Professions* include: Academic, clinical, school, business, government
+. Definition:
+** Jealousy: TODO
+** Envy: TODO
 
-== Three fundamental ideas
+=== Three fundamental ideas
 
 . ... on causation of behavior; which are:
 .. *Physical*: Dualism, materialism; body, matter, reflexes, localisation
@@ -46,7 +49,7 @@
 . Natural Selection
 .. Evolve gradually; survive+reproduce
 
-== Scopes
+=== Scopes
 
 Nine level of causal analysis (they complement and integrate each other), whereas the first 4 are biological, the others ain't:
 

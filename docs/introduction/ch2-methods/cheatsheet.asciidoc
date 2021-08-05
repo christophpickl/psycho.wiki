@@ -1,0 +1,14 @@
+= Cheatsheet
+
+== Keywords
+
+* TODO
+
+== Keypeople
+
+* Oskar Pfungst
+* TODO
+
+== Content
+
+* TODO see: paper note
