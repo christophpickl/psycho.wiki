@@ -2,7 +2,20 @@
 
 == Keywords
 
-* TODO
+TODO
+
+- Bias:
+- Correlational coefficient:
+- In/dependent variable:
+- Descriptive statistics:
+- Double-blind experiment:
+- Hawthorne effect:
+- Inferential statistics:
+- Observer/Subject-expectancy effects:
+- Operational definition:
+- Reliability:
+- Statistically significant:
+- Validity:
 
 == Keypeople
 
@@ -11,4 +24,41 @@
 
 == Content
 
-* TODO see: paper note
+* Example of Oskar Pfungst's horse "Clever Hans":
+** Using blinds, prevent observers from unintentionally giving hints (head/eyebrows movement)
+* Term definitions:
+** Observation = Objective statement, agreed to be true (patterns)
+** Theory = Conceptual model, explaining existing observations
+** Hypothesis = Prediction from a theory
+** Theory-observations = Speculation; Observations-theory = Simple data
+* Good scientific research:
+.. Skepticism = Try to disprove (via testing); be genuine; test rather accept claims
+.. Control = The conditions; rule out alternative explanations
+.. Expectations = Subject/observer ("read"/perceive expectations/cues, politeness/liking)
+* Research strategies:
+.. Design:
+... Experiments: cause-effect, in/dependent variable (other constants); within-subject/between-groups (Hans/DiMascio's depresseds; random assignment)
+... Correlational studies: No manipulation, just observation; systematic relationship; can't conclude cause (vs causality)
+... Descriptive studies: No relationships/maybe numbers/no correlation (not to test!); e.g. 30 year chimps; correlational coefficient
+.. Setting:
+... Field: no control, natural environment (home, work); => corr./descr. studies
+... Laboratory (opposite of Field): designated area; control/uniform; strange/artificial (interference) => experiments
+.. Data-collection:
+... Self-report: rate/describe mind/behavior; questionnaire/interview; lose/structured; self/other
+... Introspection: subjective/unconfirmable; neural confirms introspection!
+(Wundth)
+... Observation: naturalistic abs. (not interfer) => Hawthorne
+* Statistics
+.. Descriptive: mean, median, standard deviation, variability
+*** Correlation coefficient: statistical significant (strength/direction); p<0.05 (statistical != practical significance)
+.. Inferential: chance/probability when experiement repeated, relationships)
+*** p elements: size of effect, number of subjects, variability
+* Bias = "non-random/directed effects by extraneous factors"
+** vs random variation: "bias => wrong bow" (localized cluster); "rand.var. => beginner shoots" (scattered); or both (scattered cluster)
+.. Samples: Non-random between-groups => systematic differences; false conclusions; WEIRD societies
+.. Measure: Reliability, operational definition; variability; validity; face validity/criterion
+.. Expectancy: observer/subject expectancy bias; unintentionally/unaware; observer/double-blind-studies
+.. Replicating: Reproduce same studies/results
+* Ethics
+** Humans: privacy, anonymity, consent; discomfort/pain to minimum; deceiving; can quit, debriefing
+** Animals: breed/surgical; applicable to humans; balance suffer-gain; well cared; minimum of suffering

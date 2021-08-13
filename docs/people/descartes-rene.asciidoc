@@ -16,4 +16,4 @@ image::descartes-rene.jpg[Rene Descartes,200]
 
 == Achievements
 
-* Paving the way for science of psychology by challenging <<../introduction/history.asciidoc#id-dualism, dualism>>.
+* Paving the way for science of psychology by challenging <</introduction/ch1-background/history.asciidoc#id-dualism, dualism>>.

@@ -5,7 +5,7 @@
 
 ## Technical
 
-* automatic link checker (when moving/renaming, links still should work)
+* before deploy, clean whole remote directory
 * render internal VS external links differently
 * render Table of content; (some navigation menu (static?))
 * have a look at custom styling
@@ -18,6 +18,7 @@
 ## Content
 
 * difference: genes, DNA, chromosomes
+* https://en.wikipedia.org/wiki/Abilene_paradox
 
 # Possible Structure
 

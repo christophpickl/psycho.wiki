@@ -4,7 +4,7 @@
 We use the book "Psychology" (8th edition) by Peter Gray and David F. Bjorklund (IBAN: 9781319015893).
 
 .Course book "Psychology"
-[link=https://en.wikipedia.org/wiki/Sigmund_Freud]
+[link=https://www.amazon.com/Psychology-Peter-Gray/dp/1319015891/]
 image::book_psychology_gray.jpg[Psychology Book,200,100]
 
 The content (in alignment with the book) is split into 7 parts and 16 chapters in total, which are:

@@ -6,7 +6,7 @@ How did it help pave the way for a science of psychology?
 "Allowance" to study the body, which is detached from the "holy soul".
 Enabling experiments by relying on natural laws.#
 
-. What reasons can you think of for why Descarte's theory, despite its intuitive appeal, was *unsuitable* for a complete psychology?
+. What reasons can you think of for why *Descarte's theory*, despite its intuitive appeal, was *unsuitable* for a complete psychology?
 ** [hiddenAnswer]#The mind still stays unaccessable by science as it is part of the "esoteric".
 Behavior by mind, mind by soul, soul unreachable.#
 
@@ -14,6 +14,7 @@ Behavior by mind, mind by soul, soul unreachable.#
 ** [hiddenAnswer]#Materialism, as a follow-up of dualism, reduced not only the body but also the mind/thoughts to a physical level.
 "There is nothing but matter", and matter can be understood in terms of physical processes.#
 
+// TODO ASK tutor, focus question unclear
 . How did the nineteenth-century understanding of the *nervous system* inspire a theory of behavior called *reflexology*?
 ** [hiddenAnswer]#???
 Nervous system consisting of afferent/efferent concluded that behavior must be a composed of "neural reflexes".#
@@ -21,6 +22,7 @@ Nervous system consisting of afferent/efferent concluded that behavior must be a
 . How did discoveries of *localization of function* in the brain help establish the idea that the mind can be studied *scientifically*?
 ** [hiddenAnswer]#Gives a material base (brain area) to study the immaterial aspect of our behavior.#
 
+// TODO ASK tutor, focus question unclear
 . How would you explain the origin of complex ideas and thoughts according to *British empiricism*?
 What role did the law of *association by contiguity* play in this philosophy?
 ** [hiddenAnswer]#???
@@ -29,12 +31,12 @@ Role of a.b.c. by reducing complex ideas into "a network" of linked events.#
 . How would you describe the influence that *empiricist philosophy* has had on psychology?
 ** [hiddenAnswer]#The approach of how we study psychology is still the same: By law of association by contiguity.#
 
-. Why is the ability to learn dependent on inborn knowledge?
+. Why is the ability to *learn* dependent on *inborn* knowledge?
 In Kant's nativist philosophy, what is the distinction between *a priori* and *a posteriori* knowledge?
 ** [hiddenAnswer]#Learning itself requires some skill.
 "A priori" is something we are equipped when we were born, "a posteriori" is acquired later on (by experience).#
 
-. How did Darwin's theory of *natural selection* offer a scientific foundation for explaining behavior by describing its functions?
+. How did Darwin's theory of *natural selection* offer a scientific foundation for *explaining behavior* by describing its functions?
 How did it provide a basis for understanding the origin of a priori knowledge?
 ** [hiddenAnswer]#It gives us the possibility to explain behavior based on objective criteria of survival and reproduction.#
 
@@ -49,6 +51,7 @@ Physiological: Release of certain hormones (adrenalin) by glands when cognition 
 Genetic: Something like a "jealousy gene" will be passed to children.
 Evolutionary: For example for a man the uncertainty of whether it's his child, and for a woman the chance that children are being taken care of.#
 
+// TODO ASK tutor, focus question unclear
 . How do *learning and cognitive* explanations differ?
 How would you apply each of them toward an understanding of jealousy?
 ** [hiddenAnswer]#???
@@ -70,24 +73,24 @@ By a certain age a young person will feel different "kinds of" jealousy, e.g. re
 . What are some *research specialities* in psychology that are not defined primarily by the *level of analysis* employed?
 ** [hiddenAnswer]#The 9 level of analysis rather determine the "how" research is done, whereas the other specialities mentioned, are more about the "what" (topic), such as: sensory psychology, perceptual psychology, psychology of motivation or psychology of emotion.#
 
-. What are the three main divisions of academic studies?
+. What are the three *main divisions* of academic studies?
 How does psychology link them together?
-** [hiddenAnswer]#Humanities, natural sciences, social sciences.
+** [hiddenAnswer]#Humanities, natural sciences, and social sciences.
 It links them by being the center of those three divisions as our thinking and behavior influences all the other sciences (rather philosophy as one might assume).#
 
 == Think Critically
 
-. Why might a knowledge of the history of philosophical thought about human behavior benefit an understanding of modern psychology?
+. Why might a knowledge of the *history of philosophical* thought about human behavior benefit an understanding of modern psychology?
 ** [hiddenAnswer]#Psychology originated from philosophy, it was part of it, emerged out of it.
 The early beginnings of philosophy of the mind, the thought, and Descarte's dualism, separating the body and the soul stem from philosophers and philosophical thinking of the past.
 To understand the present (why it is the way it is) it is useful (maybe even it requires) to understand the past (where it comes from and the cultural/historical background of the people where "minded" back then when modern, western psychology was developed).#
 
-. What, if anything, connects the various areas of psychology together?
-Is it reasonable to think of psychology as a single discipline or does it make more sense to view it as a collection of different scientific disciplines?
+. What, if anything, connects the various *areas of psychology* together?
+Is it reasonable to think of psychology as a *single discipline* or does it make more sense to view it as a *collection* of different scientific disciplines?
 ** [hiddenAnswer]#The different areas can be imagined as taking a different perspectives from a different angle on the very same object, which is behavior and mind (see the "teapot story").
 The separation is artificial but still very useful, to specialize, to be taught and learned.
 Underneath still it is a single discipline, as the separation is artificial in the first place.#
 
-. The biologist E.O. Wilson referred to consilience footnote:[consilience = agreement between the approaches to a topic of different academic subjects, especially science and the humanities] as "the intrinsic unity of knowledge ... the linkage of the sciences and humanities." How might psychology fit into Wilson's scheme for the integration of knowledge from physics to the humanities?
+. The biologist E.O. Wilson referred to *consilience* footnote:[consilience = agreement between the approaches to a topic of different academic subjects, especially science and the humanities] as "the intrinsic unity of knowledge ... the linkage of the sciences and humanities." How might psychology fit into Wilson's scheme for the integration of knowledge from *physics to the humanities*?
 ** [hiddenAnswer]#The brain is physical, it uses electricity, down below it's chemistry and physics (like layers on top of each other).
 Based on the physical brain, we have thoughts and behavior, which are studied by psychology/humanities and therefor integrating the two.#

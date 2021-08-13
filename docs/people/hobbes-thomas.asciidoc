@@ -7,4 +7,4 @@
 
 == Achievements
 
-* Came up with the philosophical theory of *materialism*, in extension to link:../people/descartes-rene[Descartes]' materialism.
+* Came up with the philosophical theory of *materialism*, in extension to link:/people/descartes-rene[Descartes]' materialism.

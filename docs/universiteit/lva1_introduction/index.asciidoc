@@ -8,3 +8,11 @@ Facts:
 * Part2: 15.11.21-28.1.22
 
 See the link:/introduction/index.html[introduction wiki page] for a summary of the whole book content.
+
+== Tasks
+
+*Mandatory*:
+* Snuffeldage
+
+*Optional*:
+* some exercises...

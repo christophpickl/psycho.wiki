@@ -1,6 +1,3 @@
-import org.asciidoctor.gradle.jvm.AsciidoctorTask
-
-
 // https://asciidoctor.github.io/asciidoctor-gradle-plugin/development-3.x/user-guide/
 // doc: https://asciidoctor.github.io/asciidoctor-gradle-plugin/development-3.x/
 // src: https://github.com/asciidoctor/asciidoctor-gradle-plugin
@@ -62,6 +59,8 @@ tasks.create<FtpDeployTask>("deploy") {
 
 // ./gradlew -q linkChecker
 tasks.create<LinkCheckerTask>("linkChecker") {
-    localBuildDir = Locations.htmlBuildOutput.absolutePath
-    remoteWebsite = "http://psywiki.scienceontheweb.net"
+    localBuildDirAbsPath = Locations.htmlBuildOutput.absolutePath
+    websiteBaseUrl = "http://psywiki.scienceontheweb.net"
+    websiteHomePagePath = "/index.html"
+    linkCheckIgnore = setOf("https://quizlet.com/nl/603903561/psychology-flash-cards/")
 }

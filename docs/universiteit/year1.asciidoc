@@ -1,6 +1,6 @@
 = Courses
 
-. link:lva1_introduction/index[Introduction]
+. link:lva1_introduction/index.html[Introduction]
 . Work & Organisational Psychology
 ** https://www.ou.nl/en/opleiding?sku=PB0312
 ** fixed date: 7.2.22-14.4.22
