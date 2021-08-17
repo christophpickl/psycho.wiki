@@ -64,43 +64,48 @@ TODO rephrase#
 ** [hiddenAnswer]#(1) large effect-size more likely to be significant, less chance (2) in case there is significance, increasing the number will lead to more statistical significance, less chance; also will be more accurate (3) comparing groups with each other with an index of variability (e.g. standard deviation) the less, the more significant.#
 
 . What is the difference between random variation in behavior and bias, and why is bias the more serious problem?
-** [hiddenAnswer]#Bar#
+** [hiddenAnswer]#Random variation is a natural phenomena on average correct, the bias whereas is a fault in the approach/method being used.
+Random variation can, but bias cannot be identified and corrected by statistical techniques and also can lead to false conclusions.#
 
 . How can a non-representative selection of research subjects introduce bias ino (a) an experiment and (b) a descriptive study?
-** [hiddenAnswer]#Bar#
+** [hiddenAnswer]#(a) Biased results can result because of **preexisting differences** in people's choices. (b) The description will not represent the **larger population**.#
 
-. What is the difference between the reliability and the validity of a measurement procedure?
-How can lack of validity contribute to bias?
-** [hiddenAnswer]#Bar#
+. (a) What is the difference between the **reliability** and the **validity** of a measurement procedure?
+(b) How can lack of validity contribute to bias?
+** [hiddenAnswer]#(a) Reliability is about being reproducable (a measurement error, not bias), whereas validity is about doing what it meant to do.
+(b) As the wrong measurement (invalid) lead to wrong conclusions (bias).#
 
-. How can we assess the validity of a measurement procedure?
-** [hiddenAnswer]#Bar#
+. How can we assess the **validity** of a **measurement procedure**?
+** [hiddenAnswer]#By **correlating its scores** with another, more direct index (criterion) of the characteristic that we wish to measure/predict (criterion validity).
+E.g.: statement IQ=success, one successful, other not; if IQ differs, then valid.#
 
-. How can the supposed phenomenon of facilitated communication by people with autism be explained as an observer-expectancy effect?
-** [hiddenAnswer]#Bar#
+. How can the supposed phenomenon of **facilitated communication** by people with autism be explained as an **observer-expectancy effect**?
+** [hiddenAnswer]#Unconscious influence, due to motivation to believe/expectations, of facilitators.#
 
-. What are two ways by which an observer's expectations can bias results in a typical experiment?
-How does blind observation prevent such bias?
-** [hiddenAnswer]#Bar#
+. (a) What are two ways by which an **observer's expectations** can bias results in a typical experiment?
+(b) How does **blind observation** prevent such bias?
+** [hiddenAnswer]#The observer's behavior is unconsciously different and influencing the subject's behavior, or the observer's expectation can influence perception/judgement.
+Because where there is no knowledge about aspects of the study's design, there can't be expectations.#
 
-. How can subjects' expectancies bias the results of an experiment?
-How does a double-blind procedure control both subjects' and observers' expectancies?
-** [hiddenAnswer]#Bar#
+. (a) How can **subjects' expectancies** bias the results of an experiment?
+(b) How does a **double-blind** procedure control both subjects' and observers' expectancies?
+** [hiddenAnswer]#(a) By knowing about aspects of the study (e.g. treatment type), the subject's believes changes, thus the behavior, feeling and judgement.
+(b) By not telling neither party, keeping them blind, the study's design, there will be no expectation.#
 
-. What are the ehtical concerns pertaining to privacy, discomfort, deception, and animal welfare in psychological research?
-How do researchers strive to minimize problems related to these concerns?
-** [hiddenAnswer]#Bar#
+. (a) What are the **ethical concerns** pertaining footnote:[pertaining = betreffend] to privacy, discomfort, deception, and animal welfare in psychological research?
+(b) How do researchers strive to minimize problems related to these concerns?
+** [hiddenAnswer]#(a) Privacy: Ensure anonymity, not sharing any information.
+Discomfort: Really necessary; outweights benefit; free to quit.
+Deception: Sometimes lying is necessary; benign "white lies", clear up in debriefing.
+Animal welfare: Balance suffering from benefit; nothing unnecessary.
+(b) Proper de/briefing, inform as much as possible, inflict only as much suffering as necessary and justified.#
 
 == Think Critically
 
-. If we know that correlation does not imply causality, is there any scientific benefit of correlational research?
-** [hiddenAnswer]#Bar#
+. If we know that correlation does not imply causality, is there any scientific benefit of **correlational research**?
+** [hiddenAnswer]#Yes, it gives us at least a hint.
+It gives us numbers in order to be at least bit more of a natural science, thus better base for arguments.#
 
-. Thomas Jefferson stated, "An educated citizenry is a vital requisite for our survival as a free people." How might an understanding of research methodology play a role in today's "educated citizenry"?
-** [hiddenAnswer]#Bar#
-
-. Foo
-** [hiddenAnswer]#Bar#
-
-. Foo
-** [hiddenAnswer]#Bar#
+. Thomas Jefferson stated, "_An educated citizenry is a vital requisite for our survival as a free people_." How might an understanding of research methodology play a role in today's "**educated citizenry**"?
+** [hiddenAnswer]#It makes us able to question/challenge anything given to us by critical thinking, whether by authorities like the government, the church or science.
+We have the ability to freely choose what to believe in, rather than to blindly follow like sheep.#

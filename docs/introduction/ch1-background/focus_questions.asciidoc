@@ -2,10 +2,15 @@
 
 . What was *Descarte's* version of *dualism*?
 How did it help pave the way for a science of psychology?
-** [hiddenAnswer]#He separated body and mind even more.
-"Allowance" to study the body, which is detached from the "holy soul".
-Enabling experiments by relying on natural laws.#
+** [hiddenAnswer]#Original dualism is the strict separation of body (scientific, as inanimate matter) and mind (supernatural entity).
 
+Descarte gave more power to the body, he saw it as a complex machine which does not need the soul to, for example, move around or generate its own heat.
+His view resembles our current understanding of reflexes.
+He based his conclusions on the assumption that animals have no soul, still animals and humans perform some of the same actions, thus these activities can occur without a soul.
+
+This "allowed" us to study the body with experiments relying on natural laws, which was now a bit more detached from the "holy" soul.#
+
+// TODO refine from here
 . What reasons can you think of for why *Descarte's theory*, despite its intuitive appeal, was *unsuitable* for a complete psychology?
 ** [hiddenAnswer]#The mind still stays unaccessable by science as it is part of the "esoteric".
 Behavior by mind, mind by soul, soul unreachable.#
