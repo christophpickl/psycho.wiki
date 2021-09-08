@@ -31,7 +31,7 @@ NOTE:  repetition, continuity, personal, motivation, pressure
 * Bigger picture:
 * First present, *next week repeat* with questions
 * Remarks:
-* Watch out for "rabbit holes"!
-* Stay with content, only slight derail.
-* It's already enough material.
-* Maybe dedicated extra meetings for that?
+** Watch out for "rabbit holes"!
+** Stay with content, only slight derail.
+** It's already enough material.
+** Maybe dedicated extra meetings for that?

@@ -5,8 +5,8 @@
 By a series of field-experiments and observations which disabled Hans to see, which lead to a drop of his success rate, leading to the conclusion that Hans did not actual solve the problems himself.#
 
 . How are *observations, theories and hypotheses* related to one another in scientific research?
-** [hiddenAnswer]#??? many of us have different understanding of this!
-According to the book: It starts with an observation, which is an objective statement, then we develop a theory (an idea, a conceptual model), based on which a prediction is made, a so-called hypothesis.#
+// TODO many of us have different understanding of observations/theories/hypotheses!
+** [hiddenAnswer]#According to the book: It starts with an observation, which is an objective statement, then we develop a theory (an idea, a conceptual model), based on which a prediction is made, a so-called hypothesis.#
 
 . How does the Clever Hans story illustrate (1) the value of *skepticism*, (2) the value of *controlled experimentation*, and (3) the need for researchers to avoid communicating their *expectations* to subjects?
 ** [hiddenAnswer]#(1) Although everyone believed Hans and there seemed to be proof, doubting and assuming one is wrong, always trying to disprove oneself, can lead to exposure of wrong believes.
@@ -92,7 +92,7 @@ Because where there is no knowledge about aspects of the study's design, there c
 ** [hiddenAnswer]#(a) By knowing about aspects of the study (e.g. treatment type), the subject's believes changes, thus the behavior, feeling and judgement.
 (b) By not telling neither party, keeping them blind, the study's design, there will be no expectation.#
 
-. (a) What are the **ethical concerns** pertaining footnote:[pertaining = betreffend] to privacy, discomfort, deception, and animal welfare in psychological research?
+. (a) What are the **ethical concerns** regarding privacy, discomfort, deception, and animal welfare in psychological research?
 (b) How do researchers strive to minimize problems related to these concerns?
 ** [hiddenAnswer]#(a) Privacy: Ensure anonymity, not sharing any information.
 Discomfort: Really necessary; outweights benefit; free to quit.

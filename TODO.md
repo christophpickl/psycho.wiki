@@ -3,6 +3,15 @@
 * left off: summary page 7 (introduction/history)
 * quizlet question focus question 6 (including)
 
+## Per chapter
+
+* Read and mark
+* Create cheatsheet
+* Answer focus questions (with daiana)
+* Rework focus questions (alone)
+* Summarize whole content
+* Do tasks in YouLearn
+
 ## Technical
 
 * before deploy, clean whole remote directory

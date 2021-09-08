@@ -1,0 +1,17 @@
+= Cheatsheet
+
+== Keywords
+
+- TODO
+
+== Keypeople
+
+- TODO
+
+== Content
+
+.Anatomy of a neuron
+image::neuron.jpg[Neuron Anatomy,500]
+
+.Long-term potentiation
+image::LTP.jpg[LTP,400]

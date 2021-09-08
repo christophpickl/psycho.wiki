@@ -10,8 +10,8 @@ He based his conclusions on the assumption that animals have no soul, still anim
 
 This "allowed" us to study the body with experiments relying on natural laws, which was now a bit more detached from the "holy" soul.#
 
-// TODO refine from here
 . What reasons can you think of for why *Descarte's theory*, despite its intuitive appeal, was *unsuitable* for a complete psychology?
+// TODO refine from here
 ** [hiddenAnswer]#The mind still stays unaccessable by science as it is part of the "esoteric".
 Behavior by mind, mind by soul, soul unreachable.#
 
@@ -19,17 +19,17 @@ Behavior by mind, mind by soul, soul unreachable.#
 ** [hiddenAnswer]#Materialism, as a follow-up of dualism, reduced not only the body but also the mind/thoughts to a physical level.
 "There is nothing but matter", and matter can be understood in terms of physical processes.#
 
-// TODO ASK tutor, focus question unclear
 . How did the nineteenth-century understanding of the *nervous system* inspire a theory of behavior called *reflexology*?
+// TODO ASK tutor, focus question unclear
 ** [hiddenAnswer]#???
 Nervous system consisting of afferent/efferent concluded that behavior must be a composed of "neural reflexes".#
 
 . How did discoveries of *localization of function* in the brain help establish the idea that the mind can be studied *scientifically*?
 ** [hiddenAnswer]#Gives a material base (brain area) to study the immaterial aspect of our behavior.#
 
-// TODO ASK tutor, focus question unclear
 . How would you explain the origin of complex ideas and thoughts according to *British empiricism*?
 What role did the law of *association by contiguity* play in this philosophy?
+// TODO ASK tutor, focus question unclear
 ** [hiddenAnswer]#???
 Role of a.b.c. by reducing complex ideas into "a network" of linked events.#
 
@@ -56,9 +56,9 @@ Physiological: Release of certain hormones (adrenalin) by glands when cognition 
 Genetic: Something like a "jealousy gene" will be passed to children.
 Evolutionary: For example for a man the uncertainty of whether it's his child, and for a woman the chance that children are being taken care of.#
 
-// TODO ASK tutor, focus question unclear
 . How do *learning and cognitive* explanations differ?
 How would you apply each of them toward an understanding of jealousy?
+// TODO ASK tutor, focus question unclear
 ** [hiddenAnswer]#???
 Learning, in this context, has to do with stimulation from external events, whereas the cognitive explanation only relies on internal mental processes.
 Learning: By reinforcement of the experience of being successful to avoid pain inflicted by jealousy triggering stimulus.
