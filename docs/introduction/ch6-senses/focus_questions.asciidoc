@@ -1,0 +1,99 @@
+= Focus Questions
+
+. How can the process of sensation be described as a chain of **three different** kids of **events**?
+** [hiddenAnswer]#(1) **Physical Stimulus**: energy of the physical world interact with sensory organs (2) **Physiological Response**: Chemial/electrical activity in organs/nerves (3) **Sensory Experience**: Subjective sensation/perception.#
+
+. In general, how do **physical stimuli** produce **action potentials** in sensory neurons?
+// TODO https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Book%3A_General_Biology_(Boundless)/36%3A_Sensory_Systems/36.1%3A_Sensory_Processes/36.1B%3A_Transduction_and_Perception
+** [hiddenAnswer]#**Transduction** translates sensory signals into action potentials, by compressing/bending dendrites, opening ion gates changing the receptor's electrical potential.#
+
+. In general, how do sensory systems code information about the amount and kind of stimulus energy?
+** [hiddenAnswer]#**Amount** (quantity) by stronger stimuli, thus larger receptor potentials and finally **faster** action potential rates.
+**Kind** (quality) by having different receptors which activate neurons.#
+
+. (a) What is the value of **sensory adaptation**? (b) How can you demonstrate that adaptation can occur in neurons in the **brain**, not just in receptors?
+** [hiddenAnswer]#(a) It makes us more sensitive/aware to changes which might be dangerous, rather than steady (non-dangerous) states. (b) The sensory experience produce activity in the cortex which can be measured.
+By exposing a constant stimuli, because of sensory adaption, the measured brain activity will be lower.#
+
+. (a) How did Weber derive a law from data on just-noticeable differences? (b) How can Weber's law be used to predict the degree to which two stimuli must differ for a person to tell them apart?
+** [hiddenAnswer]#(a) By letting subjects weight two different objects and let them guess which one is heaver.
+Thus figuring out when people can feel the difference. (b) By knowing the exact constant proportion number; for weight 1/30, for vision 1/100. #
+
+. How do (a) transduction, (b) qualitative coding (type), and (c) quantitative coding (intensity) occur for the sense of smell?
+** [hiddenAnswer]#(a) Transduction is via molecules binding to odorants (odorous substances) at a receptor site, changing the cell membrane, which leads to electrical change which triggers an action potential. (b) Quantity coding is done by activating a different pattern of our 400 types of olfactory sensory neurons, leading to a different **ratio**. (c) Quality coding is done by the total **amount of activity**.
+#
+
+. (a) How do we smell foods that are already in our mouths, and (b) what evidence indicates that smell contributes greatly to flavor?
+** [hiddenAnswer]#(a) Odorants reach through nostrils but also another route enters the mouth (nasal pharynx); also chewing pushes air up to the nasal cavity. (b) By closing the nose, the ability to taste is negatively impacted.#
+
+. How do sex, age, genetic differences, and experience affect sensitivity to smells?
+** [hiddenAnswer]#Women are more sensitive (esp. during pregnancy).
+Declines by age, starting by 30, noticable 70. Genetical differences affect production of receptors (e.g. androstenone, a testosterone derivative, which can be smelled in different quality/quantity; ultimately avoiding incest).
+By practicing smelling smells it can be improved.#
+
+. What is the evidence that (a) people can identify other individuals by smell; (b) that mothers can identify the scents of their infants very soon after birth; and (c) that infants quickly learn to identify their mother's scent?
+** [hiddenAnswer]#Bar.#
+
+. (a) From an evolutionary perspective, why might mice prefer to mate with others that smell most different from themselves? (b) What evidence suggests that the same might be true of humans?
+** [hiddenAnswer]#Bar.#
+
+. (a) What human anatomical characteristics are consistent with the possibility that we produce and respond to pheromones? (b) What observations and reasoning suggest that we do not produce sex-attractant pheromones?
+** [hiddenAnswer]#Bar.#
+
+. How does transduction generally occur in taste?
+** [hiddenAnswer]#Bar.#
+
+. (a) What are the six primary tastes? (b) How, in general, does transduction occur in taste receptor cells?
+** [hiddenAnswer]#Bar.#
+
+. From an evolutionary perspective, (a) what is the function of each the primary tastes, (b) why do so many chemically diverse substances taste bitter, and (c) why does bitter sensation increase in women during pregnancy?
+** [hiddenAnswer]#Bar.#
+
+. (a) In what ways is pain a "body" sense, an emotion, and a drive? (b) How does observation of people born without pain sensitivity illustrate pain's value?
+** [hiddenAnswer]#Bar.#
+
+. What is the anatomical basis for a distinction between first and second pain?
+** [hiddenAnswer]#Bar.#
+
+. What are three different components of pain experience, and what evidence links these to three different portions of the brain?
+** [hiddenAnswer]#Bar.#
+
+. How does illness produce a general increase in pain sensitivity, and how does injury produce a localized increase in pain sensitivity?
+** [hiddenAnswer]#Bar.#
+
+. How can pain input be inhibited at its entry into the central nervous system, and how might endorphins be involved in this process?
+** [hiddenAnswer]#Bar.#
+
+. What is some evidence that stress-induced analgesia is at least partly mediated by endorphins?
+** [hiddenAnswer]#Bar.#
+
+. What is some evidence that pain can be reduced by belief?
+** [hiddenAnswer]#Bar.#
+
+. What are the functions of the outer ear, middle ear, and inner ear?
+** [hiddenAnswer]#Bar.#
+
+. How does transduction occur in the inner ear??
+** [hiddenAnswer]#Bar.#
+
+. How do two kinds of deafness differ in their physiological bases and possible treatment??
+** [hiddenAnswer]#Bar.#
+
+. How does the travelling-wave theory explain the pattern of hearing loss that occurs as we get older??
+** [hiddenAnswer]#Bar.#
+
+. How does the timing of action potential code for sound frequency?
+How do cochlear implants produce perception of pitch??
+** [hiddenAnswer]#Bar.#
+
+. How is tone frequency represented in the primary auditory cortex?
+What evidence suggests a close relationship between musical pitch perception and visual space perception??
+** [hiddenAnswer]#Bar.#
+
+== Think Critically
+
+. (a) What might psychophysics be good for? (b) How might an underestanding of psychophysics techniques be useful in the food or cosmetic industries?
+** [hiddenAnswer]#Bar.#
+
+. (a) Are all senses equally important for humans? (b) Why might the senses of humans and nonhuman animals differ in sensitivity? (c) Why don't all animals have "eagle-eye vision" or the keen sense of smell that dogs do?
+** [hiddenAnswer]#Bar.#

@@ -1,1 +1,9 @@
-TODO
+= Study Tips
+
+. Watch out not to get lost in "rabbit holes".
+
+== Cognitive Psychology says
+
+. Actively process over passively rereading.
+. Understand the meaning, question it.
+. Build up new associations, connect to other knowledge.

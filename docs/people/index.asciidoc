@@ -1,0 +1,11 @@
+= People
+
+A list of some people good to know in the area of psychology:
+
+. Broca Paul
+. Descartes Rene
+. Freud Sigmund
+. Hobbes Thomas
+. Locke John
+. Pavlov Ivan
+. link:wundt-wilhelm.html[Wundt Wilhelm]

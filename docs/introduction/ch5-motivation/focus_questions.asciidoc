@@ -87,59 +87,58 @@ Bats sleep 20 hours, no need to be awake to eat high-calorie insects and rather 
 ** [hiddenAnswer]#The longer one sleeps, the greater the proportion of REM sleep (REM is said to be to exercise synapses as they otherwise degenerate without active; thus fetuses also dream).#
 
 . How might dreams be explained as inevitable consequences of the state of the brain during REM sleep?
-** [hiddenAnswer]#Bar.#
+** [hiddenAnswer]#During REM sleep **visual and motor** areas of the brain are active, by trying to make sense out of these sensations, but without proper mental capacity, making sense out of these hallucinations is less logical, hence the dream.#
 
-. How does insomnia differ from nonsomnia?
-What negative consequences occur when people fail to satisfy their sleep drive?
-** [hiddenAnswer]#Bar.#
+. (a) How does **insomnia** differ from **nonsomnia**? (b) What negative consequences occur when people fail to satisfy their sleep drive?
+** [hiddenAnswer]#(a) Both sleep less as common people, but insomnia feel tired (disorder) whereas nonsomnia feel not tired during the day. (b) People are tired, miserable, ineffective at mental tasks and cognitive decline (can't understand/think properly).#
 
-. What is some evidence that the sleep drive is affected by an internal clock, located in the hypothalamus, that can operate even without external time cues?
-** [hiddenAnswer]#Bar.#
+. What is some evidence that the sleep drive is affected by an **internal clock**, located in the hypothalamus, that can operate even **without external time cues**?
+** [hiddenAnswer]#Removal of the circadian rhythm generator located in the hypothalamus, will lead to sleeping at random times.
+Experiments have also shown that this rhythm stays stable (for animals and humans) in "time-free environments".#
 
-. What is some evidence that the internal clock is continuously reset by daily changes in light?
-Through what pathways does that resetting occur?
-** [hiddenAnswer]#Bar.#
+. (a) What is some evidence that the internal clock is continuously reset by daily changes in light?
+(b) Through what pathways does that resetting occur?
+** [hiddenAnswer]#(a) By artificially changing the light duration in experiments with animals, the sleep-wake cycle can be lengthened/shortened. (b) Through the visual pathway by using bright, fluorescent lights (especially blue rather white light).#
 
-. According to the definitions used here, how does emotion differ from affect and from mood?
-** [hiddenAnswer]#Bar.#
+. According to the definitions used here, how does **emotion** differ from **affect** and from **mood**?
+** [hiddenAnswer]#Emotion: Subjective feeling directed an object.
+Affect: Independent from object.
+Mood: Also independent from object but lasts longer.#
 
-. Through what strategy did Plutchik arrive at his model of eight primary emotions?
-** [hiddenAnswer]#Bar.#
+. Through what strategy did Plutchik arrive at his model of **eight primary emotions**?
+** [hiddenAnswer]#By analyzing language, what people say how words/labels of emotions can be grouped by similarity.#
 
-. How can emotions promote adaptive ends through their motivating and communicative effects?
-** [hiddenAnswer]#Bar.#
+. How can emotions promote **adaptive ends** through their motivating and communicative effects?
+** [hiddenAnswer]# Ultimately it's about survival and reproduction by: Communicate intentions/needs to others.
+Avoid poisonous substances through disgust.
+Same to behave appropriately and preserve self-esteem.
+Love to be faithful.
+Submission to prevent fights or call for help.
+Personal comment: Anger is an expression of pain, helps us to protect ourselves.#
 
-. Foo?
-** [hiddenAnswer]#Bar.#
+. (a) What is James' theory of emotion? (b) What evidence did James supply for the theory, and what modern evidence is consistent with the theory?
+** [hiddenAnswer]#(a) Opposite what common-sense would tell us: first there is the bodily reaction, and then the interpretation of it will lead to an emotion. (b) By looking inward at his own emotions, introspection ("weak evidence").
+Modern evidence comes from brain imaging, sensing the body activates the same areas as sensing emotional state.#
 
-. Foo?
-** [hiddenAnswer]#Bar.#
+. (a) What does Schachter's theory differ from James'? (b) How did Schachter support his theory with experiments?
+** [hiddenAnswer]#(a) It's more like the common-sense theory, where cognition changes the emotion's quality, and the bodily perception only changes the intensity/quantity. (b) By injecting epinephrine (=adrenaline), heart-beat was increased, but no emotion arised, just a feeling of "jumpy".
+Only by emotion-inducing situation, insulted or horror or comedy, people expressed more anger/fear/hilarity, than when given a placebo instead.#
 
-. Foo?
-** [hiddenAnswer]#Bar.#
+. What is some evidence supporting Ekman's theory that a person's facial response (a) influences the person's **feeling of an emotion** and also (b) influences the person's **bodily responses** to the emotional situation?
+** [hiddenAnswer]#(a) By holding a pencil in the mouth, leading to a forced smile, there was more enjoyment watching happy movies, than without a pencil. (b) For example by either real experiencing or faking an angry face, both will lead to an increase in skin temperature.
+Meaning: Reliving or mimicking, both lead to the same pattern.#
 
-. Foo?
-** [hiddenAnswer]#Bar.#
-
-. Foo?
-** [hiddenAnswer]#Bar.#
-
-. Foo?
-** [hiddenAnswer]#Bar.#
-
-. Foo?
-** [hiddenAnswer]#Bar.#
-
-. Foo?
-** [hiddenAnswer]#Bar.#
-
-. Foo?
-** [hiddenAnswer]#Bar.#
-
-. Foo?
+. What is some evidence that the amygdala initiates emotional reactions to stimuli and that this effect can occur even without conscious awareness of the emotion-eliciting stimuli?
 ** [hiddenAnswer]#Bar.#
 
 == Think Critically
 
-. Foo?
-** [hiddenAnswer]#Bar.#
+. How might an understanding of the **neural** mechanisms of **motivation** help you get a (a) better night's **sleep**, (b) stay on a **diet**, or (c) kick your **gambling** habit?
+** [hiddenAnswer]#Motivation stems from the neurotransmitters like dopamine (wanting) and endorphin (liking) and is highly related with parts of the hypothalamus as the "hub of the central drive systems". (a) By knowing that for example the effect on blue, bright, fluorescent light in the evening will negatively impact my light-dark cycle, and rather do such "light treatment" in the morning.
+Or potentially a melanin treatment (suprachiasmatic nucleus). (b) By decreasing the effectiveness of endorphin as it decreases the enjoyment of food.
+By learning how cues affect our behavior and impulses, and "reprogram" these cues, e.g. figuring out noon is lunch time, and prepare have an apple instead a cookie. (c) By knowing that the novelity is part of getting a higher dopamine burst, one can choose to avoid addictive games.
+Or maybe also a dopamine blocker so it won't have that big of an impact on the nucleus accumbens.#
+
+. (a) Are **emotions**, even negative ones, **useful**? (b) How might the various emotions be seen as **adaptions evolved** to solve **everyday problems**?
+** [hiddenAnswer]#(a) Yes of course, as otherwise evolution would have gotten rid of them.
+E.g.: Disgust to avoid dangerous substances/food, shame to preserve self esteem, fear to submit/prevent a fight, anger to correct a relationship. (b) Emotions communicate intentions and needs, to ultimately serve survival and reproduction.#

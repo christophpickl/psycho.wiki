@@ -1,5 +1,7 @@
 = Introduction to Psychology
 
+Go to the link:/introduction/index.html[introduction chapter] for a summary of the whole book.
+
 Facts:
 
 * link:https://www.ou.nl/en/opleiding?sku=PB0014[OU Page]
@@ -7,19 +9,19 @@ Facts:
 * Part1: 1.9.21-5.11.21
 * Part2: 15.11.21-28.1.22
 
-See the link:/introduction/index.html[introduction wiki page] for a summary of the whole book content.
-
 == Timetable
 
 See: link:https://youlearn.ou.nl/web/pb0014212212/rooster[YouLearn Rooster]
 
 .Rooster Timetable
+[%autowidth]
 |===================
 | **Week** | **Date**  | **Topic**
-| 1    | 6.9.   | Background
+
+| 1    | 6.9.   | link:/introduction/ch1-background/index.html[Background]
 | 2    | 13.9.  | Methods
 | 3    | 20.9.  | Genetics
-| 4    | 27.9.  | Neurons
+| 4    | 27.9.  | Neural
 | 5    | 4.10.  | Motivation
 | 6    | 11.10. | Senses
 | 7    | 18.10. | Vision
@@ -40,10 +42,10 @@ See: link:https://youlearn.ou.nl/web/pb0014212212/rooster[YouLearn Rooster]
 
 *Mandatory*:
 
-* Snuffeldage (can also be done AFTER exam)
-* 2 Exams
-* 2.-23. November
-* 17.-31. January
+* link:snuffelstage.html[Snuffelstage] (can also be done AFTER exam)
+* 2 Exams:
+** First: 2.-23. November
+** Second: 17.-31. January
 
 *Optional*:
 

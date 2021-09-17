@@ -45,6 +45,13 @@ endif::[]
 
 '''
 
+* hard line breaks using `+` at the end of the line:
+
+```
+line one +
+second line
+```
+
 === Structure
 
 ==== simple lists
@@ -91,20 +98,26 @@ Some description.
 ==== Tables
 
 ```
-[width="15%"]
+[width="70%"]
+[cols="1,5,10"]
 |=======
 |1 |2 |A
+
 |3 |4 |B
 |5 |6 |C
 |=======
 ```
 
-[width="15%"]
+[width="70%"]
+[cols="1,5,10"]
 |=======
 |1 |2 |A
+
 |3 |4 |B
 |5 |6 |C
 |=======
+
+=> see: https://docs.asciidoctor.org/asciidoc/latest/tables/build-a-basic-table/
 
 === Styling
 
