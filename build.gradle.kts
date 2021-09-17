@@ -3,6 +3,9 @@
 // src: https://github.com/asciidoctor/asciidoctor-gradle-plugin
 // project: https://asciidoctor.org/docs/asciidoctor-gradle-plugin/
 
+// -Ptarget=local
+val target = Target.byId(project.property("target") as String)
+
 repositories {
 //    jcenter() // don't delete, otherwise fails
     mavenCentral()
@@ -42,15 +45,26 @@ tasks.build {
     dependsOn("asciidoctor")
 }
 
-tasks.create<FtpDeployTask>("deploy") {
-    ftpUrl = "f34-preview.awardspace.net"
-    username = "3886058_cpsycho"
-    (System.getenv("PSYWIKI_FTP_PASSWORD") as? String)?.let {
-        password = it!!
+when (target) {
+    Target.Local -> tasks.register<Copy>("deploy") {
+        doFirst {
+            println("Local deploy to: ${Locations.localWebRoot}")
+        }
+        from(Locations.htmlBuildOutput)
+        //include("**/*.jpg")
+        into(Locations.localWebRoot)
     }
-    remoteUploadDirectory = "/psywiki.scienceontheweb.net"
-    localBuildDirectory = Locations.htmlBuildOutput.absolutePath
+    Target.Remote -> tasks.create<FtpDeployTask>("deploy") {
+        ftpUrl = "f34-preview.awardspace.net"
+        username = "3886058_cpsycho"
+        (System.getenv("PSYWIKI_FTP_PASSWORD") as? String)?.let {
+            password = it!!
+        }
+        remoteUploadDirectory = "/psywiki.scienceontheweb.net"
+        localBuildDirectory = Locations.htmlBuildOutput.absolutePath
+    }
 }
+
 
 //TODO tasks.named("deploy") {
 //    dependsOn(tasks.clean, tasks.build)
@@ -60,7 +74,7 @@ tasks.create<FtpDeployTask>("deploy") {
 // ./gradlew -q linkChecker
 tasks.create<LinkCheckerTask>("linkChecker") {
     localBuildDirAbsPath = Locations.htmlBuildOutput.absolutePath
-    websiteBaseUrl = "http://psywiki.scienceontheweb.net"
     websiteHomePagePath = "/index.html"
     linkCheckIgnore = setOf("https://quizlet.com/nl/603903561/psychology-flash-cards/")
+    checkTarget = target.id
 }

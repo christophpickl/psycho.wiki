@@ -1,5 +1,6 @@
 package linkCheck
 
+import SampleConfig
 import org.jsoup.Jsoup
 import org.jsoup.nodes.Document
 import java.io.BufferedReader
@@ -13,10 +14,10 @@ import java.net.URL
 fun main() {
     val repo = PageRepo()
     val errors = LinkTargetValidChecker(
-        repo,
-        SampleConfig.websiteBase,
-        SampleConfig.websiteHomePagePath,
-        emptySet()
+        repo = repo,
+        websiteBase = SampleConfig.websiteBase,
+        websiteHomePagePath = SampleConfig.websiteHomePagePath,
+        linkCheckIgnore = emptySet(),
     ).check()
     if (errors.isEmpty()) {
         println("OK")
@@ -32,6 +33,10 @@ class LinkTargetValidChecker(
     private val websiteHomePagePath: String,
     private val linkCheckIgnore: Set<String>
 ) {
+    object EnableCheck {
+        val images = false // TODO website hoster makes it difficult to fetch images alone ;)
+        val externalLinks = false
+    }
 
     fun check(): List<CheckError> {
         val errors = mutableListOf<CheckError>()
@@ -58,8 +63,7 @@ class LinkTargetValidChecker(
         if (response.isOk) {
             val doc = Jsoup.parse(response.body)
             checkLinks(errors, url, doc, currentBase)
-            // TODO website hoster makes it difficult to fetch images alone ;)
-            // checkImages(errors, doc, currentBase, currentPage)
+            checkImages(errors, doc, currentBase, currentPage)
         } else {
             errors += CheckError("Page fail for $currentPage: ${response.url} (${response.statusCode})")
         }
@@ -68,11 +72,11 @@ class LinkTargetValidChecker(
     private fun checkLinks(errors: MutableList<CheckError>, url: URL, doc: Document, currentBase: String) {
         doc.select("a").forEach { a ->
             val href = a.attr("href")
-//            log { "Found href: [$href]"}
-            if (href.isHttpLink) {
-                if (!linkCheckIgnore.contains(href) && !request(URL(href)).isOk) {
-                    errors += CheckError("External link not found: $href")
-                }
+            log { "Found href: [$href]" }
+            if (href.startsWith("#")) {
+                // anchor, skip
+            } else if (href.isHttpLink) {
+                checkExternalLink(errors, href)
             } else {
                 val cleanedHrefPath = if (href.startsWith("/")) href else "$currentBase/$href"
                 checkPage(errors, cleanedHrefPath, url)
@@ -80,7 +84,19 @@ class LinkTargetValidChecker(
         }
     }
 
+    private fun checkExternalLink(errors: MutableList<CheckError>, href: String) {
+        if (!EnableCheck.externalLinks) {
+            return
+        }
+        if (!linkCheckIgnore.contains(href) && !request(URL(href)).isOk) {
+            errors += CheckError("External link not found: $href")
+        }
+    }
+
     private fun checkImages(errors: MutableList<CheckError>, doc: Document, currentBase: String, currentPage: URL) {
+        if (!EnableCheck.images) {
+            return
+        }
         doc.select("img").forEach { img ->
             val src = img.attr("src")
             if (src.isHttpLink) {

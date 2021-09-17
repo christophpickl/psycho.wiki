@@ -8,7 +8,7 @@ import java.net.URL
 fun main() {
     LinkCheckerTask().apply {
         localBuildDirAbsPath = SampleConfig.localBuildDirAbsPath
-        websiteBaseUrl = SampleConfig.websiteBaseUrl
+        checkTarget = Target.Local.id
         websiteHomePagePath = SampleConfig.websiteHomePagePath
         runCommand()
     }
@@ -16,7 +16,6 @@ fun main() {
 
 object SampleConfig {
     val localBuildDirAbsPath = "/Users/wu/workspace/psycho.wiki/build/output/html"
-    val localBuildDirAbsFile = File(localBuildDirAbsPath)
     val websiteBaseUrl = "http://psywiki.scienceontheweb.net"
     val websiteBase = URL(websiteBaseUrl)
     val websiteHomePagePath = "/index.html"
@@ -29,21 +28,22 @@ open class LinkCheckerTask : DefaultTask() {
     lateinit var localBuildDirAbsPath: String
 
     @Input
-    lateinit var websiteBaseUrl: String
-
-    @Input
     lateinit var websiteHomePagePath: String
 
     @Input
     lateinit var linkCheckIgnore: Set<String>
 
+    @Input
+    lateinit var checkTarget: String
+
     @TaskAction
     fun runCommand() {
-        println("Checking links for: localBuildDir=[$localBuildDirAbsPath]; remoteWebsite=[$websiteBaseUrl]")
+        val target = Target.byId(checkTarget)
+        println("Checking links for: target=$target localBuildDir=[$localBuildDirAbsPath]")
         val errors =
             CompoundWebsiteChecker(
                 File(localBuildDirAbsPath),
-                URL(websiteBaseUrl),
+                URL(target.websiteBaseUrl),
                 websiteHomePagePath,
                 linkCheckIgnore
             ).check()

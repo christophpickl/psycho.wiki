@@ -27,4 +27,6 @@ class CompoundWebsiteChecker(
 
 data class CheckError(
     val message: String
-)
+) : Comparable<CheckError> {
+    override fun compareTo(other: CheckError) = this.message.compareTo(other.message)
+}

@@ -18,3 +18,5 @@ NOTES
 	2) Histone modification
 	3) Non-coding RNA
 	// see: https://www.cdc.gov/genomics/disease/epigenetics.htm
+
+* @epigentics: read book "epigenetics - a graphic guide" in my library

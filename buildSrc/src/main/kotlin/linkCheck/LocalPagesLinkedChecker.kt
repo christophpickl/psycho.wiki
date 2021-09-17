@@ -12,24 +12,26 @@ class LocalPagesLinkedChecker(
 ) {
     fun check(): List<CheckError> {
         val filesByRelativePath = collectAllHtmlFiles().associateBy { it.relativePath }
-        val pagesByRelativeUrl = allStoredRelativePages()
-
-        val notLinkedFiles = filesByRelativePath.toMutableMap()
+        val pagesByRelativeUrl: List<String> = allStoredRelativePages().distinct()
+        val customErrors = mutableListOf<CheckError>()
+        val notLinkedFiles: MutableMap<String, HtmlFile> = filesByRelativePath.toMutableMap()
         pagesByRelativeUrl.forEach { pageRelativeUrl ->
-            require(notLinkedFiles.contains(pageRelativeUrl))
+            if (!notLinkedFiles.containsKey(pageRelativeUrl)) {
+                customErrors += CheckError("Linked file not found locally: $pageRelativeUrl")
+            }
             notLinkedFiles.remove(pageRelativeUrl)
         }
 
-        return notLinkedFiles.map {
+        return (notLinkedFiles.map {
             CheckError("Not linked local file: ${it.key}")
-        }
+        } + customErrors).distinct().sorted()
     }
 
     private fun allStoredRelativePages(): List<String> {
-//        repo.store(Page(URL(SampleConfig.websiteBaseUrl + "/index.html")))
         val pages = repo.allPages()
         val baseLength = websiteBase.toString().length
-        return pages.map { it.url.toString().substring(baseLength) }
+        fun String.removeAnchor() = if (contains("#")) substringBefore("#") else this
+        return pages.map { it.url.toString().substring(baseLength).removeAnchor() }
     }
 
     private fun collectAllHtmlFiles(): List<HtmlFile> {
