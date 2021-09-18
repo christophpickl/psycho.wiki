@@ -32,31 +32,42 @@ Declines by age, starting by 30, noticable 70. Genetical differences affect prod
 By practicing smelling smells it can be improved.#
 
 . What is the evidence that (a) people can identify other individuals by smell; (b) that mothers can identify the scents of their infants very soon after birth; and (c) that infants quickly learn to identify their mother's scent?
-** [hiddenAnswer]#Bar.#
+** [hiddenAnswer]#(a) By asking people to wear T-shirts, not using deos or perfumes, and let others identify who was worn that shirt. (b) Same here, even after 10-60 minutes mothers were able to identify their baby's undershirt. (c) Babies turn their heads towards their mothers cotton breast pads (even after 6 days).#
 
 . (a) From an evolutionary perspective, why might mice prefer to mate with others that smell most different from themselves? (b) What evidence suggests that the same might be true of humans?
-** [hiddenAnswer]#Bar.#
+** [hiddenAnswer]#(a) Ultimately to prevent incest, someone with a different immune system, adding genetic variation. (b) Yet again, by T-shirts, and rating the pleasantness/sexiness of them, and comparing it the the assessed MHC (major histocompatibility complex) difference.#
 
 . (a) What human anatomical characteristics are consistent with the possibility that we produce and respond to pheromones? (b) What observations and reasoning suggest that we do not produce sex-attractant pheromones?
-** [hiddenAnswer]#Bar.#
+** [hiddenAnswer]#(a) We have a rudimentary vomeronasal organ, in nasal cavities, which responds to pheromones.
+We also have glands in skin to secrete odorous substances (hair to improve its effect).
+Still, evidence is inconclusive wether pheromones function in our species or it's entirely vestigial. (b) Human mating is not tied to a specific season, that's why we don't need pheromones to indicate when it's time to do it.
+Also experiments have failed that sex-attractant pheromones work (despite promises of the industry).#
 
 . How does transduction generally occur in taste?
-** [hiddenAnswer]#Bar.#
+** [hiddenAnswer]#Chemical substances dissolve in saliva, contact with appropriate taste receptors, trigger electrical change resulting in action potential, by synaptic transmission in sensory neurons to brain.
+(Anatomically: Taste receptor cells exist in fungiform papillae containing taste buds.) #
 
 . (a) What are the six primary tastes? (b) How, in general, does transduction occur in taste receptor cells?
-** [hiddenAnswer]#Bar.#
+// TODO @TUTOR - is this a mistake in the book?
+** [hiddenAnswer]#(a) Sweet, salty, sour, bitter, umami (delicious) and fat. (b) See above.#
 
 . From an evolutionary perspective, (a) what is the function of each the primary tastes, (b) why do so many chemically diverse substances taste bitter, and (c) why does bitter sensation increase in women during pregnancy?
-** [hiddenAnswer]#Bar.#
+** [hiddenAnswer]#(a) Pleasant tastes help us to get enough amounts of necessary nutrients, whereas unpleasant tastes prevent us from eating what is bad for us (bitter = toxic, bacterial decay produces acid). (b) Because we have about 25 different receptor types for bitterness. (c) Human fetuses are highly subject to damage by poison..#
 
 . (a) In what ways is pain a "body" sense, an emotion, and a drive? (b) How does observation of people born without pain sensitivity illustrate pain's value?
-** [hiddenAnswer]#Bar.#
+** [hiddenAnswer]#It's even called "somatosense" (like touch or proprioception) as it can originate from all over the body, rather a specialized organ; also pain feels like coming from within the body (like injury from a cut), rather from the outside (like light).
+It's an emotion as it makes it harder to think, overwhelm our conscious mind and even has a facial expression.
+It's a drive to motivate us to reduce/avoid pain producing behavior (careless knie handling). (b) It's important for survival, to remove hand from a hot stove, refrain chewing on ones tongue, change body position regularly, relieve strain muscle/joint.
+They usually die young because of tissue deterioration and infections from wounds.#
 
 . What is the anatomical basis for a distinction between first and second pain?
-** [hiddenAnswer]#Bar.#
+** [hiddenAnswer]#C fibers from thin/unmyelinated/slow-conducting, and A-delta fibers from thicker/myelinatedfaster-conducting neurons.
+Both respond to strong pressure and extreme temperatures, whereas C fibers also the chemicals on the skin.
+First pain is sharp and highly localized A-delta fibers, second pain is 1-2 seconds later a dull, burning, diffuse, longer-lasting from C fibers.#
 
 . What are three different components of pain experience, and what evidence links these to three different portions of the brain?
-** [hiddenAnswer]#Bar.#
+** [hiddenAnswer]#(1) Sensory component is in the somatosensory cortex (processing touch/heat), quality/intensity/location of pain. (2) Primary emotional/motivational component is experienced immediately, in the cingulate/insular cortices.
+Damage here leads to "asymbolia for pain", perceive pain but not bother, lack of escaping pain (3) Secondary emotional/motivational component, worry caused by pain, concern meaning of pain and its future; by prefrontal cortex (planning, future); damage here feel pain, but oblivious meanings of pain.#
 
 . How does illness produce a general increase in pain sensitivity, and how does injury produce a localized increase in pain sensitivity?
 ** [hiddenAnswer]#Bar.#
