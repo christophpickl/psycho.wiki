@@ -36,7 +36,7 @@ val copyImagesTask = tasks.register<Copy>("copyImages") {
         println("copyImages: from=${Locations.sourceDirectory} to=${Locations.htmlBuildOutput}")
     }
     from(Locations.sourceDirectory)
-    include("**/*.jpg")
+    include("**/*.jpg", "**/*.png")
     into(Locations.htmlBuildOutput)
 }
 
@@ -46,15 +46,15 @@ tasks.build {
 }
 
 when (target) {
-    Target.Local -> tasks.register<Copy>("deploy") {
+    LocalTarget -> tasks.register<Copy>("deploy") {
         doFirst {
-            println("Local deploy to: ${Locations.localWebRoot}")
+            println("Local deploy to: ${LocalTarget.localWebRoot}")
         }
         from(Locations.htmlBuildOutput)
         //include("**/*.jpg")
-        into(Locations.localWebRoot)
+        into(LocalTarget.localWebRoot)
     }
-    Target.Remote -> tasks.create<FtpDeployTask>("deploy") {
+    RemoteTarget -> tasks.create<FtpDeployTask>("deploy") {
         ftpUrl = "f34-preview.awardspace.net"
         username = "3886058_cpsycho"
         (System.getenv("PSYWIKI_FTP_PASSWORD") as? String)?.let {

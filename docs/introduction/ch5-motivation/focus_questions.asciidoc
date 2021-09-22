@@ -128,8 +128,14 @@ Only by emotion-inducing situation, insulted or horror or comedy, people express
 ** [hiddenAnswer]#(a) By holding a pencil in the mouth, leading to a forced smile, there was more enjoyment watching happy movies, than without a pencil. (b) For example by either real experiencing or faking an angry face, both will lead to an increase in skin temperature.
 Meaning: Reliving or mimicking, both lead to the same pattern.#
 
-. What is some evidence that the amygdala initiates emotional reactions to stimuli and that this effect can occur even without conscious awareness of the emotion-eliciting stimuli?
-** [hiddenAnswer]#Bar.#
+. (a) What is some evidence that the amygdala initiates emotional reactions to stimuli and (b) that this effect can occur even without conscious awareness of the emotion-eliciting stimuli?
+** [hiddenAnswer]#(a) People without/with a damaged amygdala did not show any signs of fear/disconcern in studies when showed unsettling images.
+Also neural activity strongly correlates with physical cues of emotions. (b) People with damaged/destroyed visual/auditory cortices could still physically respond to unsettling images/sounds.#
+
+. (a) What is some evidence that the prefrontal cortex is involved in the conscious feeling of emotions, and (b) that the right and left prefrontal cortices are differentially involved with different types of emotional responses?
+** [hiddenAnswer]#(a) In the past, prefrontal lobotomy destroyed the connection between amygdala and the PFC, which was considered a cure for crippling emotions. (b) Brain imaging studies showed that positive emotions lead to more activity in the left PFC (negative right).
+Left is approaching, right withdrawal.
+It's more about neural connections, rather actual experience of emotions.#
 
 == Think Critically
 

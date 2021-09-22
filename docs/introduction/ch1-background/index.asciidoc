@@ -1,9 +1,27 @@
-Content:
+Content::
 
-. link:foundations.html[Foundations]
-. link:history.html[History]
+* link:summary.html[Summary]
+* link:cheatsheet.html[Cheatsheet]
+* link:focus_questions.html[Focus Questions]
 
-Summaries and more:
+== Definitions
 
-. link:cheatsheet.html[Cheatsheet]
-. link:focus_questions.html[Focus Questions]
+Psychology::
+Science of _behavior_ and _mind_.
+
+Behavior::
+Observable actions (of a person/animal).
+
+Mind::
+Individual's subjective experiences, such as: Sensations, perceptions, memories, thoughts, dreams, motives, emotions...
+
+Science::
+Systematic collection and logical analysis of objectively observable data. (plus inference of them)
+
+== Mindmap
+
+.Mindmap of content of chapter 1
+[link=https://app.wisemapping.com/c/maps/1201227/edit]
+image::mindmap.png[Mind Map,100%,100]
+
+

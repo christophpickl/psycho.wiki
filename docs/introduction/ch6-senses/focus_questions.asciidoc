@@ -69,42 +69,54 @@ First pain is sharp and highly localized A-delta fibers, second pain is 1-2 seco
 ** [hiddenAnswer]#(1) Sensory component is in the somatosensory cortex (processing touch/heat), quality/intensity/location of pain. (2) Primary emotional/motivational component is experienced immediately, in the cingulate/insular cortices.
 Damage here leads to "asymbolia for pain", perceive pain but not bother, lack of escaping pain (3) Secondary emotional/motivational component, worry caused by pain, concern meaning of pain and its future; by prefrontal cortex (planning, future); damage here feel pain, but oblivious meanings of pain.#
 
-. How does illness produce a general increase in pain sensitivity, and how does injury produce a localized increase in pain sensitivity?
-** [hiddenAnswer]#Bar.#
+. (a) How does *illness* produce a *general* increase in pain sensitivity, (b) and how does *injury* produce a *localized* increase in pain sensitivity?
+** [hiddenAnswer]#(a) Not sure, but maybe the immune system is acting on pain-enhancing neurons. (b) Chemicals from damaged cells released and acting on free nerve endings of C/A-delta fiber, making them more sensitive (respond to weaker stimuli).
+Additionally, second-order pain neurons (minutes-weeks) become sensitized by intense activation; even light touch intense pain.#
 
-. How can pain input be inhibited at its entry into the central nervous system, and how might endorphins be involved in this process?
-** [hiddenAnswer]#Bar.#
+. (a) How can *pain* input be *inhibited* at its entry into the central nervous system, and (b) how might *endorphins* be involved in this process?
+** [hiddenAnswer]#(a) The PAG (periaqueductal gray), a neural center, has an analgesic (pain-reducing) effect by inhibiting pain input at lower brainstem/spinal cord. (b) Endorphins are like morphine (endogenous morphine-like substance), bind on neurons in the PAG, and also the lower brainstem/spinal cord to inhibit pain.#
 
-. What is some evidence that stress-induced analgesia is at least partly mediated by endorphins?
-** [hiddenAnswer]#Bar.#
+. What is some evidence that *stress-induced analgesia* is at least partly mediated by *endorphins*?
+** [hiddenAnswer]#One experiment with rats, first stressing them out (electroshocks), then pain induced (heat on feet), with/without endorphin blocker: with blocker, they don't show stress-induced analgesia behavior.
+Another example is the "runner's high", after running very long distance, pain is notperceived anymore, but by endorphin blocker's that high is not experienced.#
 
-. What is some evidence that pain can be reduced by belief?
-** [hiddenAnswer]#Bar.#
+. What is some evidence that pain can be *reduced by belief*?
+** [hiddenAnswer]#Best shown by placebo effect, still endorphins released, but with endorphin-blockers no analgesia is happening.
+Also meditating is partly based on release of endorphins.#
 
-. What are the functions of the outer ear, middle ear, and inner ear?
-** [hiddenAnswer]#Bar.#
+. What are the *functions* of the outer *ear*, middle ear, and inner ear?
+** [hiddenAnswer]#Outer: Receive (funnel for sound waves) and transport (inwards).
+Middle: Amplify (by increase pressure o fsound waves on inner ear).
+Inner: Transduction ("translate from physical to electrical").#
 
-. How does transduction occur in the inner ear??
-** [hiddenAnswer]#Bar.#
+. How does *transduction* occur in the inner *ear*?
+** [hiddenAnswer]#(1) *Bone* (ossicles) vibration leads to (2) *vibration* in the *fluid* (in outer duct of cochlea).
+*Hairs* (cell) are *sandwiched* between membranes (basilar and tectorial) which (3) move in a wave motion. (4) Hairs *bend* when wave comes (as membranes are partly flexible).
+Because of the bending, (5) *channels open*, and (6) electrical charge changes. (7) *Neurotransmitter* are released by hair cells (upon auditory neurons), (8) increasing rate of action potentials.#
 
-. How do two kinds of deafness differ in their physiological bases and possible treatment??
-** [hiddenAnswer]#Bar.#
+. How do two kinds of *deafness* differ in their physiological bases and possible treatment?
+** [hiddenAnswer]#*Conduction deafness* ossicles of middle ear are too rigid, sounds can't move inward to the cochlea and can be treated by a conventional *hearing aid* magnifying the pressure.
+*Sensori-neural* deafness is damage to hair cells/auditory neurons and can be treated by a *cochlear implant* which does the transduction (sound wave to electrical impulse to stimulate auditory neurons).#
 
-. How does the travelling-wave theory explain the pattern of hearing loss that occurs as we get older??
-** [hiddenAnswer]#Bar.#
+. How does the *travelling-wave theory* explain the pattern of hearing *loss* that occurs as we get *older*?
+** [hiddenAnswer]#As low frequency travels the whole way through the cochlea, and high frequency only the first part, the first part hair cells get used more often and wear out earlier.
+Thus, elderly lose ability to hear higher frequency sounds.#
 
-. How does the timing of action potential code for sound frequency?
-How do cochlear implants produce perception of pitch??
-** [hiddenAnswer]#Bar.#
+. (a) How does the *timing* of action potential code for sound *frequency*? (b) How do *cochlear implants* produce perception of *pitch*?
+** [hiddenAnswer]#(a) For frequency below 4kHz (voice), every time a sound wave peaks, there will be an additional burst of action potentials.
+Each burst contributes to pitch perception. (b) Sound signal is broken into several frequency ranges, each sending an electrical pulse to portion of basilar membrane.#
 
-. How is tone frequency represented in the primary auditory cortex?
-What evidence suggests a close relationship between musical pitch perception and visual space perception??
-** [hiddenAnswer]#Bar.#
+. (a) How is tone *frequency* represented in the primary auditory *cortex*? (b) What evidence suggests a close relationship between *musical pitch perception* and *visual space* perception?
+** [hiddenAnswer]#(a) Neurons are responsive for a specific frequency, and are *tonotopically* organized (systematically arranged), high on one, low on the other end. (b) There is a brain part (intraparietal sulcus) which receives input from primary auditory cortex, and also is involved in music and visual space perception.
+A tone deaf person badly performs at musical notes as well as visual-spatial (rotate objects inner eye) tests.
+Note: In language, we also say "high/low" notes (as we would for spatial objects; coincidence?!)#
 
 == Think Critically
 
-. (a) What might psychophysics be good for? (b) How might an underestanding of psychophysics techniques be useful in the food or cosmetic industries?
-** [hiddenAnswer]#Bar.#
+. (a) What might psychophysics be good for? (b) How might an understanding of psychophysics techniques be useful in the food or cosmetic industries?
+** [hiddenAnswer]#(a) To understand gives ability to treat in case of injury. (b) To be able to sell products better.
+Which texture, which smells lead to what kind of sensory experiences, in order to manipulate people at a much lower level.#
 
 . (a) Are all senses equally important for humans? (b) Why might the senses of humans and nonhuman animals differ in sensitivity? (c) Why don't all animals have "eagle-eye vision" or the keen sense of smell that dogs do?
-** [hiddenAnswer]#Bar.#
+** [hiddenAnswer]#(a) No, vision is the most important (maybe that's even visible by involved brain parts for this single sense).
+Others might also be less evolved (smelling compared to dogs, hearing compared to bats). (b) Humans can reason about sensory experience, therefore not relying so much on superb senses. (c) Better senses mean higher maintenance costs (keep it simple/minimum, energy preservation, optimizing not maximizing, survival of the fittest).#

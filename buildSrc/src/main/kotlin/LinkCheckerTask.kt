@@ -8,7 +8,7 @@ import java.net.URL
 fun main() {
     LinkCheckerTask().apply {
         localBuildDirAbsPath = SampleConfig.localBuildDirAbsPath
-        checkTarget = Target.Local.id
+        checkTarget = LocalTarget.id
         websiteHomePagePath = SampleConfig.websiteHomePagePath
         runCommand()
     }

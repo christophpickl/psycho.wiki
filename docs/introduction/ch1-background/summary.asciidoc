@@ -49,7 +49,7 @@
 
 [#img-humanoid_clock]
 .A 17th century mechanical, humanoid clock. Like computers today, a symbol of technological achievement, which inspired Descartes and Hobbes of their view of a mechanical human.
-image::history-humanoid_clock.jpg[Humanoid Clock,200,100]
+image::summary-humanoid_clock.jpg[Humanoid Clock,200,100]
 
 == Reflexology
 

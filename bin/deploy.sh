@@ -1,7 +1,16 @@
 #!/bin/zsh
 
-TARGET="local"
-#TARGET="remote"
+ARG=$1
+case $ARG in
+  "local") TARGET="local"
+  ;;
+  "remote") TARGET="remote"
+  ;;
+  *)
+    echo "Wrong/no argument passed. Valid arguments: 'local' or 'remote'"
+    exit 1
+esac
+
 TARGET_PARAM="-Ptarget=$TARGET"
 
 echo "Building website ..."
