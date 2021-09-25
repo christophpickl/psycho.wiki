@@ -1,7 +1,7 @@
 # Todos
 
-* left off: summary page 7 (introduction/history)
 * quizlet question focus question 6 (including)
+* google full index search
 
 ## Per chapter
 

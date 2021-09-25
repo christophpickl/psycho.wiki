@@ -1,6 +1,6 @@
 = Focus Questions
 
-. Foo?
+. How might sophisticated eyes like ours may have evolved from primitive beginnings?
 ** [hiddenAnswer]#(1) Specialized light-detecting cells called *photoreceptors*, chemicals responding to light; e.g. earthworms have them on their skin to move away from light. (2) Circadian rhythms. (3) Respond to shadows (possible predators). (4) Eyespots moving inwards, fluid-filled pits under transparent skin (reduce glare, enable direction detection). (5) Lens created by membrane thickening. (6) Lens projecting image onto photoreceptors lining. (7) Ability to see shapes of things. (8) The present.#
 
 . Foo?
@@ -15,40 +15,55 @@ Rods are everywhere except at the fovea. (b) Cones for color and bright light.
 Rods for dim light/black-white vision.#
 
 . Foo?
-** [hiddenAnswer]#Bar.#
+** [hiddenAnswer]#Cone (photopic-) vision is for color perception, bright-light vision and acuity (accurate, fine details).
+Rod (scotopic-) vision is for dim-light vision, high sensitive, lacking acuity/color perception.#
 
 . Foo?
-** [hiddenAnswer]#Bar.#
+** [hiddenAnswer]#(a) The time needed to adapt when entering dark/bright environment is due to the break down of photochemicals (rhodopsin for rods, and also cone photochemicals contribute a bit) with light, making the rods not working, being able to see in light but not in darkness.
+When in dark, rhodopsin (slowly) regenerates, making the rods being able to see again. (b) Adaption of them is different to dim/bright light based on underlying photochemicals involved for them.#
 
 . Foo?
-** [hiddenAnswer]#Bar.#
+** [hiddenAnswer]#Three-primaries law: Any color can be made out of RGB. (a) Three different cones are sensitive to different range of wavelenghts. (b) By phsyiological studies which showed three cone types in human retina, each with different photochemical being sensitive to different light.#
 
 . Foo?
-** [hiddenAnswer]#Bar.#
+** [hiddenAnswer]#(a) They have "dichromats", having only two types of cone photochemicals.
+They are bad at picking cherries because they can't find them as easily as we can, as the red doesn't stand out from the green of the leaves, only the shape does.
+Additionally they can't distinguish red and green, ripe and not ripe fruits (b) Most nonprimate mammals (cats, dogs) have only two type cones (blue, green), similar as human red-green color blind.
+Birds have even four cone types, one for ultraviolet (shorter than 400nm), to see mouths of babies which reflect UV light to feed them better.#
+
+. How does the opponent-process theory explain (a) the law of complementarity in color mixing and (b) the complementarity of afterimages?
+** [hiddenAnswer]# (a) Opponent colors cancel each other out, two colors becoming white. (b) Complementarity of afterimages is when the afterimage is visible with inverted colors.
+The neurons get exhausted, when looking at a specific color.
+When looking back at white surface (reflecting all wavelenghts), everyone gets excited but the exhausted ones.#
 
 . Foo?
-** [hiddenAnswer]#Bar.#
+** [hiddenAnswer]#Some ganglion cells get excited, some get inhibited from different cones.#
 
 . Foo?
-** [hiddenAnswer]#Bar.#
+** [hiddenAnswer]#(a) You show the same thing to a baby multiple times, based on the time duration changes they are looking at it, we can infer they can see the object. (b) By showing two slightly different objects, this should represent a new stimulus, thus longer watching period, if the baby is able to see acurate enough.#
 
 . Foo?
-** [hiddenAnswer]#Bar.#
+** [hiddenAnswer]#(a) Synapses are formed when species-typical experiences gained. (b) If that environment is not given, (vision) development will not take place properly.
+E.g. a baby born and raised in a completely dark room.#
 
 . Foo?
-** [hiddenAnswer]#Bar.#
+** [hiddenAnswer]#Shape (edge or bar detectors, meaning orientation of stimuli), color and rate of movement.
+E.g. one neuron might respond better for a yellow bar, on blue background, tilted 15 degrees, moving slowly to the right.#
 
 . Foo?
-** [hiddenAnswer]#Bar.#
+** [hiddenAnswer]#(a) Parallel (simultaneous), everything at the same time.
+Serial, sequentially one after the other. (b) Detection and integration occur sequentially.
+Stage 1, primitive feature are registered in parallel (and automatically).
+Stage 2, visual information processing, is done serially.#
 
 . Foo?
-** [hiddenAnswer]#Bar.#
+** [hiddenAnswer]#(a) The pop-out phenomena works because the object being asked for is different in a "primitive feature", which is processed in parallel.
+Whereas when the objects share that feature, we need to go through sequentially.
+E.g. red/green lines being straight/diagonal. (b) Conjoined features make detection harder as it requires serial processing.
+E.g. UK railroad signal system, where two features have to be detected for.#
 
 . Foo?
-** [hiddenAnswer]#Bar.#
-
-. Foo?
-** [hiddenAnswer]#Bar.#
+** [hiddenAnswer]#Proximity (closeness grouped), similarity (similar grouped), closure (fill gap, although overlap), good continuation (imagine meaningful line), common movement (like animated proximity, different standing out), good form (elegant/meaningful belongs together; example not even have a word for it; culturally biased? chinese kanji).#
 
 . Foo?
 ** [hiddenAnswer]#Bar.#

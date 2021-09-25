@@ -13,42 +13,41 @@ The **content** (in alignment with the book) is split into 7 parts and 16 chapte
 
 [upperroman]
 . Foundations
-
 [arabic]
 .. link:ch1-background/index.html[Background]
-.. Methods
+.. link:ch2-methods/index.html[Methods]
 . Behavior based on Biology
 
 [arabic,start=3]
-.. Genetics, Evolution
-.. Neural Control
-.. Motivation, Emotion
+.. link:ch3-genetics/index.html[Genetics, Evolution]
+.. link:ch4-neural/index.html[Neural Control]
+.. link:ch5-motivation/index.html[Motivation, Emotion]
 . Sensation, Perception
 
 [arabic,start=6]
-.. Smell, Taste, Pain, Hearing, Psychophysics
-.. Vision
+.. link:ch6-senses/index.html[Smell, Taste, Pain, Hearing, Psychophysics]
+.. link:ch7-vision/index.html[Vision]
 . Learning, Thinking
 
 [arabic,start=8]
-.. Learning
-.. Memory, Attention, Consciousness
-.. Reasoning, Intelligence
+.. link:ch8-learning/index.html[Learning]
+.. link:ch9-memory/index.html[Memory, Attention, Consciousness]
+.. link:ch10-intelligence/index.html[Reasoning, Intelligence]
 . Development
 
 [arabic,start=11]
-.. Body/Thought/Language Development
-.. Social Development
+.. link:ch11-development/index.html[Body/Thought/Language Development]
+.. link:ch12-social_development/index.html[Social Development]
 . Social, Personality
 
 [arabic,start=13]
-.. Social Psychology
-.. Personality
+.. link:ch13-social_psychology/index.html[Social Psychology]
+.. link:ch14-personality/index.html[Personality]
 . Disorder, Treatment
 
 [arabic,start=15]
-.. Disorders
-.. Treatments
+.. link:ch15-disorders/index.html[Disorders]
+.. link:ch16-treatment/index.html[Treatments]
 
 == Fuzzy Introduction
 
@@ -99,7 +98,7 @@ After this course you are able to:
 
 See: link:https://youlearn.ou.nl/web/pb0014212212/leerdoelen[Leerdoelen]
 
-== Resources
+== Further Resources
 
 You can also find the focus questions on link:https://quizlet.com/nl/603903561/psychology-flash-cards/[Quizlet].
 

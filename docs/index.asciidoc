@@ -4,10 +4,11 @@ Welcome to the Psychology Wiki ❤️🤓
 
 The *purpose* of this wiki is to collect and organize all the information learned during my study at the link:https://www.ou.nl[Open University Netherlands].
 
-So mainly the content is driven by whatever the link:/universiteit/index.html[university dictates].
+Currently most of the content is being written for the link:/introduction/index.html[Introduction to Psychology] class.
+Everything else is mostly link:/universiteit/index.html[university related] content, besides a list of link:/people/index.html[important people] as well as a list of link:/bias/index.html[biases].
 
 "_Science is my religion, logic my god._"
 
-== Misc
+== Other Stuff
 
 * Buy student discounted hard-/software: https://www.surfspot.nl

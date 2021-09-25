@@ -1,0 +1,6 @@
+= Genetics
+
+Content::
+
+* link:cheatsheet.html[Cheatsheet]
+* link:focus_questions.html[Focus Questions]
