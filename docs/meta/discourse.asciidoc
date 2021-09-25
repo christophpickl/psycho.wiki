@@ -1,3 +1,5 @@
+= Discourse
+
 On how to do a proper, sophisticated, fruitful, fair discourse about a topic:
 
 * philosophical

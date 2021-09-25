@@ -1,9 +1,13 @@
 = Study Tips
 
-. Watch out not to get lost in "rabbit holes".
+== General Remarks
 
-== Cognitive Psychology says
+* Watch out not to go to deep into those "_rabbit holes_".
+** Meaning, not get lost in details which are not related to the *topic* at hand
+** It might be interesting sometimes, but *focus* and time-efficiency are more important.
 
-. Actively process over passively rereading.
-. Understand the meaning, question it.
-. Build up new associations, connect to other knowledge.
+== Cognitive Psychology says...
+
+* *Actively process* over passively rereading.
+* Understand the *meaning*, question it.
+* Build up new *associations*, connect to other knowledge and personal experiences.

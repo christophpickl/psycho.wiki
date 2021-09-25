@@ -1,0 +1,7 @@
+= Meta
+
+Stuff that is beyond and not fitting to the other content:
+
+* The link:glossary.html[glossary] holds a list of terms which should not be confused.
+* On link:learn_strategies.html[how to learn] contains some general study tips.
+* link:discourse.html[How to argument], reason, debate and have a discussion, based on logic and fairness.

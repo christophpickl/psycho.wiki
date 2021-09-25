@@ -1,7 +1,9 @@
+import linkCheck.CheckError
 import linkCheck.CompoundWebsiteChecker
 import org.gradle.api.DefaultTask
 import org.gradle.api.tasks.Input
 import org.gradle.api.tasks.TaskAction
+import org.gradle.tooling.BuildException
 import java.io.File
 import java.net.URL
 
@@ -38,24 +40,33 @@ open class LinkCheckerTask : DefaultTask() {
 
     @TaskAction
     fun runCommand() {
+        val errors = validateLinks()
+        if (errors.isEmpty()) {
+            reportSuccess()
+        } else {
+            reportError(errors)
+        }
+    }
+
+    private fun validateLinks(): List<CheckError> {
         val target = Target.byId(checkTarget)
         println("Checking links for: target=$target localBuildDir=[$localBuildDirAbsPath]")
-        val errors =
-            CompoundWebsiteChecker(
-                File(localBuildDirAbsPath),
-                URL(target.websiteBaseUrl),
-                websiteHomePagePath,
-                linkCheckIgnore
-            ).check()
-        if (errors.isEmpty()) {
-            println("\u001B[32mAll good\u001B[0m ✅")
-        } else {
-            println("\u001B[31mErrors occurred\u001B[0m ❌")
-            println()
-            errors.forEach {
-                println("* ${it.message}")
-            }
-            println()
-        }
+        return CompoundWebsiteChecker(
+            File(localBuildDirAbsPath),
+            URL(target.websiteBaseUrl),
+            websiteHomePagePath,
+            linkCheckIgnore
+        ).check()
+    }
+
+    private fun reportSuccess() {
+        println("\u001B[32mAll good\u001B[0m ✅")
+    }
+
+    private fun reportError(errors: List<CheckError>) {
+        throw BuildException("Check errors occured! See logs for details.\n" +
+                "\n\u001B[31mErrors occurred\u001B[0m ❌\n\n" +
+                errors.joinToString("\n") { "- ${it.message}" }, null
+        )
     }
 }

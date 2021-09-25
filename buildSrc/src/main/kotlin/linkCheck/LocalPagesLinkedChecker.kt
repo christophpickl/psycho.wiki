@@ -1,58 +1,63 @@
 package linkCheck
 
-import SampleConfig
+import log
 import java.io.File
 import java.net.URL
 
-// scan through all local build html files, see whether they have been linked at least once
+/**
+ * Scan through all local build html files, see whether they have been linked at least once.
+ */
 class LocalPagesLinkedChecker(
-    private val repo: PageRepo,
+    private val repo: LinkedResourcesRepository,
     private val localBuildDir: File,
     private val websiteBase: URL,
 ) {
+    private val includedFileExtensions = if (Constants.EnableCheck.images) {
+        Constants.includedNonHtmlFileExtensions + "html"
+    } else {
+        setOf("html")
+    }
+
     fun check(): List<CheckError> {
-        val filesByRelativePath = collectAllHtmlFiles().associateBy { it.relativePath }
-        val pagesByRelativeUrl: List<String> = allStoredRelativePages().distinct()
+        val localFiles: MutableMap<String, File> = collectAllLocalFilesInBuildDir()
+            .associateBy { it.relativePath }.toMutableMap()
         val customErrors = mutableListOf<CheckError>()
-        val notLinkedFiles: MutableMap<String, HtmlFile> = filesByRelativePath.toMutableMap()
-        pagesByRelativeUrl.forEach { pageRelativeUrl ->
-            if (!notLinkedFiles.containsKey(pageRelativeUrl)) {
+        allLinkedPagesByCleanedRelativePath().distinct().forEach { pageRelativeUrl ->
+            if (!localFiles.containsKey(pageRelativeUrl)) {
                 customErrors += CheckError("Linked file not found locally: $pageRelativeUrl")
             }
-            notLinkedFiles.remove(pageRelativeUrl)
+            localFiles.remove(pageRelativeUrl)
         }
 
-        return (notLinkedFiles.map {
+        return (localFiles.map {
             CheckError("Not linked local file: ${it.key}")
         } + customErrors).distinct().sorted()
     }
 
-    private fun allStoredRelativePages(): List<String> {
-        val pages = repo.allPages()
+    private fun allLinkedPagesByCleanedRelativePath(): List<String> {
+        val pages = repo.allLinkedPages()
         val baseLength = websiteBase.toString().length
         fun String.removeAnchor() = if (contains("#")) substringBefore("#") else this
         return pages.map { it.url.toString().substring(baseLength).removeAnchor() }
     }
 
-    private fun collectAllHtmlFiles(): List<HtmlFile> {
-        val files = mutableListOf<HtmlFile>()
+    private fun collectAllLocalFilesInBuildDir(): List<File> {
+        val files = mutableListOf<File>()
         scanFolder(files, localBuildDir)
         return files
     }
 
-    private fun scanFolder(files: MutableList<HtmlFile>, folder: File) {
-        folder.listFiles().forEach {
+    private fun scanFolder(files: MutableList<File>, folder: File) {
+        folder.listFiles()!!.forEach {
             if (it.isDirectory) {
                 scanFolder(files, it)
-            } else if (it.isFile && it.extension == "html") {
-                files += HtmlFile(it)
+            } else if (it.isFile && includedFileExtensions.contains(it.extension)) {
+                files += it
+            } else {
+                log { "Going to ignore file: ${it.absolutePath}" }
             }
         }
     }
 
-    private val HtmlFile.relativePath: String get() = file.absolutePath.substring(localBuildDir.absolutePath.length)
+    private val File.relativePath: String get() = absolutePath.substring(localBuildDir.absolutePath.length)
 }
-
-data class HtmlFile(
-    val file: File
-)

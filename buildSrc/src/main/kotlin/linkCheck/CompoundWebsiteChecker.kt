@@ -3,10 +3,6 @@ package linkCheck
 import java.io.File
 import java.net.URL
 
-fun log(msg: () -> String) {
-    println("[LOG] ${msg()}")
-}
-
 class CompoundWebsiteChecker(
     private val localBuildDir: File,
     private val websiteBase: URL,
@@ -15,7 +11,7 @@ class CompoundWebsiteChecker(
 ) {
 
     fun check(): List<CheckError> {
-        val repo = PageRepo()
+        val repo = LinkedResourcesRepository()
         LinkTargetValidChecker(repo, websiteBase, websiteHomePagePath, linkCheckIgnore).check().also { errors ->
             if (errors.isNotEmpty()) {
                 return errors

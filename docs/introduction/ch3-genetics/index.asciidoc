@@ -1,4 +1,4 @@
-= Genetics
+= Chapter 3 - Genetics
 
 Content::
 

@@ -36,7 +36,7 @@ val copyImagesTask = tasks.register<Copy>("copyImages") {
         println("copyImages: from=${Locations.sourceDirectory} to=${Locations.htmlBuildOutput}")
     }
     from(Locations.sourceDirectory)
-    include("**/*.jpg", "**/*.png")
+    include(*Constants.includedNonHtmlFileExtensions.map { "**/*.$it" }.toList().toTypedArray())
     into(Locations.htmlBuildOutput)
 }
 

@@ -1,3 +1,4 @@
+
 sealed class Target(
     val id: String,
     val websiteBaseUrl: String
@@ -13,17 +14,16 @@ sealed class Target(
 
 object LocalTarget : Target(
     id = "local",
-//    websiteBaseUrl = "http://localhost/~cpickl/psywiki",
     websiteBaseUrl = "http://localhost",
 ) {
-    val localWebRoot = "/Users/cpickl/Sites/psywiki"
-//    val localWebRoot = "/Library/WebServer/Documents/"
-}
+    @Suppress("MayBeConstant") // used in build.gradle.kts
+    const val localWebRoot = "/Users/cpickl/Sites/psywiki"
 
+    //    val localWebRoot = "/Library/WebServer/Documents/"
+    override fun toString(): String = javaClass.simpleName
+}
 
 object RemoteTarget : Target(
     id = "remote",
     websiteBaseUrl = "http://psywiki.scienceontheweb.net",
 )
-
-// ./gradlew -q linkChecker -Ptarget=local --stacktrace

@@ -1,6 +1,7 @@
 package linkCheck
 
 import SampleConfig
+import log
 import org.jsoup.Jsoup
 import org.jsoup.nodes.Document
 import java.io.BufferedReader
@@ -12,7 +13,7 @@ import java.net.URI
 import java.net.URL
 
 fun main() {
-    val repo = PageRepo()
+    val repo = LinkedResourcesRepository()
     val errors = LinkTargetValidChecker(
         repo = repo,
         websiteBase = SampleConfig.websiteBase,
@@ -26,23 +27,20 @@ fun main() {
     }
 }
 
-// scan through all links online whether they are ok (internal + external)
+/**
+ * Scan through all links online whether they are ok (internal + external).
+ */
 class LinkTargetValidChecker(
-    private val repo: PageRepo,
+    private val repo: LinkedResourcesRepository,
     private val websiteBase: URL,
     private val websiteHomePagePath: String,
     private val linkCheckIgnore: Set<String>
 ) {
-    object EnableCheck {
-        val images = false // TODO website hoster makes it difficult to fetch images alone ;)
-        val externalLinks = false
-    }
 
     fun check(): List<CheckError> {
         val errors = mutableListOf<CheckError>()
         checkPage(errors, websiteHomePagePath, websiteBase)
         return errors
-//        return emptyList()
     }
 
     private fun checkPage(errors: MutableList<CheckError>, path: String, currentPage: URL) {
@@ -53,7 +51,7 @@ class LinkTargetValidChecker(
         }
 
         val response = request(url)
-        repo.store(Page(url))
+        repo.store(LinkedResource(url))
         log { "Check page: $response" }
 
         val responseUrl = response.url.toString()
@@ -73,19 +71,26 @@ class LinkTargetValidChecker(
         doc.select("a").forEach { a ->
             val href = a.attr("href")
             log { "Found href: [$href]" }
-            if (href.startsWith("#")) {
-                // anchor, skip
-            } else if (href.isHttpLink) {
-                checkExternalLink(errors, href)
-            } else {
-                val cleanedHrefPath = if (href.startsWith("/")) href else "$currentBase/$href"
-                checkPage(errors, cleanedHrefPath, url)
+            when {
+                href.isEmpty() -> {
+                    // skip
+                }
+                href.startsWith("#") -> {
+                    // anchor, skip
+                }
+                href.isHttpLink -> {
+                    checkExternalLink(errors, href)
+                }
+                else -> {
+                    val cleanedHrefPath = if (href.startsWith("/")) href else "$currentBase/$href"
+                    checkPage(errors, cleanedHrefPath, url)
+                }
             }
         }
     }
 
     private fun checkExternalLink(errors: MutableList<CheckError>, href: String) {
-        if (!EnableCheck.externalLinks) {
+        if (!Constants.EnableCheck.externalLinks) {
             return
         }
         if (!linkCheckIgnore.contains(href) && !request(URL(href)).isOk) {
@@ -94,7 +99,7 @@ class LinkTargetValidChecker(
     }
 
     private fun checkImages(errors: MutableList<CheckError>, doc: Document, currentBase: String, currentPage: URL) {
-        if (!EnableCheck.images) {
+        if (!Constants.EnableCheck.images) {
             return
         }
         doc.select("img").forEach { img ->
@@ -106,6 +111,7 @@ class LinkTargetValidChecker(
             } else {
                 val cleanedSrcPath = if (src.startsWith("/")) src else "$currentBase/$src"
                 val fullImageUrl = URI("$websiteBase$cleanedSrcPath").normalize().toURL()
+                repo.store(LinkedResource(fullImageUrl))
                 if (!request(fullImageUrl).isOk) {
                     errors += CheckError("Internal image not found on $currentPage: $fullImageUrl")
                 }
@@ -114,7 +120,7 @@ class LinkTargetValidChecker(
     }
 
     private fun request(url: URL): Response {
-//        log { "Request: $url" }
+        log { "Request: $url" }
         return try {
             val connection = url.openConnection() as HttpURLConnection
             val responseBody = BufferedReader(InputStreamReader(connection.inputStream)).use { reader ->

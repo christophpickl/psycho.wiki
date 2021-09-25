@@ -35,5 +35,5 @@ echo "[36m./gradlew -q linkChecker $TARGET_PARAM[0m"
 echo
 ./gradlew -q linkChecker $TARGET_PARAM || exit 1
 
-echo "All done ✅"
+echo "All done and successful ✅"
 exit 0

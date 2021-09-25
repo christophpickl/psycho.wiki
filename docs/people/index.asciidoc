@@ -2,19 +2,19 @@
 
 A list of some people good to know in the area of psychology:
 
-. Broca Paul
-. Descartes Rene
-. Freud Sigmund
-. Hobbes Thomas
-. Locke John
-. Pavlov Ivan
-. link:wundt-wilhelm.html[Wundt Wilhelm]
-. immanual kant
-. leibniz
-. broca
-. carl gustav jung
-. alfred adler
-. viktor frankl
-. charles darwin
-. carl rogers
-. BF skinner
+* Adler, Alfred
+* link:broca-paul.html[Broca, Paul]
+* Darwin, Charles
+* link:descartes-rene.html[Descartes, Rene]
+* Frankl, Viktor
+* link:freud-sigmund.html[Freud, Sigmund]
+* link:hobbes-thomas.html[Hobbes, Thomas]
+* James, William
+* Jung, Carl Gustav
+* Leibniz, Gottfried Wilhelm
+* link:locke-john.html[Locke, John]
+* link:pavlov-ivan.html[Pavlov, Ivan]
+* Rogers, Carl
+* Skinner, Burrhus Frederic
+* link:wundt-wilhelm.html[Wundt, Wilhelm]
+* link:kant-immanuel.html[Kant, Immanual]

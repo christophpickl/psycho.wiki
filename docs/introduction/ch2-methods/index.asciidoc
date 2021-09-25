@@ -1,4 +1,4 @@
-= Methods
+= Chapter 2 - Methods
 
 Content::
 
