@@ -1,6 +1,20 @@
 = Resources
 
-Further reading can be found here.
+Further reading, material, videos and self-prepared resources can be found here.
+
+== Internal Pages
 
 * A summary of a set of 3x30 minute videos of the link:history_video.html[History of Psychology]
 
+== External Websites
+
+* link:https://psychology.wikia.org/wiki/Psychology_Wiki[Psychology Wiki]
+
+== YouTube
+
+* link:https://www.youtube.com/watch?v=P3FKHH2RzjI&list=PL6A08EB4EEFF3E91F[Yale University] published recordings of their "Introduction to Psychology" classes; 20 lectures each an hour
+* link:https://www.youtube.com/watch?v=2fbrl6WoIyo&list=PL44ABC9278E2EE706[MIT] did the same; 24 lectures each an hour
+* link:https://www.youtube.com/watch?v=eal4-A89IWY&list=PL8dPuuaLjXtOPRKzVLY0jJY-uHOH9KVU6[CrashCourse] has a 40 series of each 10min of a nice overview of psychology
+* link:https://www.youtube.com/c/SproutsVideos/videos[Sprouts] provides short, animated clips (<10min) for some basic psychological concepts
+* link:https://www.youtube.com/channel/UCAxD-HZ7VQT3NhsU5Ky99CQ/videos[Biophily2] contains lots of interviews with very famous people and audio recordings
+* link:https://www.youtube.com/watch?v=GOwJKbJxVUM&list=PLGxWe5jW0BizVjYs0kliNrLCDWR0_74CI[Psychoanalysis Lecture] by Aleksandar Dimitrijevic, 6 parts each about 2 hours

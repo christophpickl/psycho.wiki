@@ -3,6 +3,7 @@ From the corner of "pop-psychology", biases useful to know for everyone.
 Some biases:
 
 * Confirmation Bias
-* Transparency Illusion
-* Sunk Cost Fallacy
 * Cognitive Dissonance
+* Sunk Cost Fallacy
+* Transparency Illusion
+* Dunning Kruger Effect

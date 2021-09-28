@@ -1,122 +1,139 @@
 = Focus Questions
 
-. Foo?
+. What is a reflex, and how can it change through habituation?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. How did Pavlov discover the conditioned response?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. After his initial discovery, how did Pavlov systematize the process of conditioning, and what names did he give to the relevant stimuli and responses?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. How can a conditioned response be extinguished?
+What evidence led Pavlov and others to conclude that extinction does not return the animal to its original, untrained state?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. How can generalization in classical conditioning be abolished through discrimination training?
+How can discrimination training be used to assess an animal’s sensory capacities?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. How do we know that generalization in classical conditioning can be based on the meaning of a stimulus, not just on its physical characteristics?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. What were the characteristics of early, North American behaviorism?
+Why were Pavlov’s findings on conditioning particularly appealing to behaviourists?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. How did Pavlov’s S-S theory of classical conditioning differ from Watson’s S-R theory?
+How does an experiment involving habituation of the unconditioned stimulus support the S-S theory?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. How does the cognitive construct of expectancy help explain the ways in which conditioned responses differ from unconditioned responses?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. What are three conditions in which the pairing of a new stimulus with an unconditioned stimulus does not result in classical conditioning?
+How do these observations support the idea that classical conditioning is a process of learning to predict the onset of the unconditioned stimulus?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. How did Watson demonstrate that the emotion of fear can be conditioned?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. How can the appetizer effect and sudden cravings for specific foods be explained in terms of classical conditioning?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. How has sexual arousal been conditioned in humans and other animals?
+What is the evidence, from experiments with nonhuman animals, that such conditioning promotes success in reproduction?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. Why is conditioned response to a drug-related stimulus often the opposite of the direct effect of the drug?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. How does classical conditioning contribute to the development of drug tolerance?
+Why is it dangerous for a drug addict to take his or her usual drug dose in an unusual environment?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. How does classical conditioning help explain drug relapse after an addict returns home from a treatment center?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. How did Thorndike train cats to escape from a puzzle box?
+How did this research contribute to Thorndike’s formulation of the law of effect?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. How did Skinner’s method for studying learning differ from Thorndike’s, and why did he prefer the term reinforcement to Thorndike’s satisfaction?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. How do we know that people can be conditioned to make an operant response without awareness of the conditioning process?
+How is this relevant for understanding how people acquire motor skills?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. How can we use operant conditioning to get an animal to do something that it currently doesn’t do?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. In what ways is extinction in operant conditioning similar to extinction in classical conditioning?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. How do the four types of partial-reinforcements schedules differ from one another, and why do responses generally occur faster to ratio schedules than to interval schedules?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. How do variable-ratio and variable-interval schedules produce behaviour that is highly resistant to extinction?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. How does negative reinforcement differ from positive reinforcement?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. How does punishment differ from reinforcement, and how do the two kinds of punishment parallel the two kinds of reinforcement?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. How can an animal be trained to produce an operant response only when a specific cue is present?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. How was discrimination training used to demonstrate that pigeons understand the concept of a tree?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. Why might a period of reward lead to a subsequent decline in response rate when the reward is no longer available?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. How are Skinner’s techniques of operant conditioning being used to deal with problem behaviours?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. What is Groos's theory about the evolutionary function of animals' play, and what are five lines of evidence supporting that theory?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. How does exploration differ from play in its evolutionary function?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. How do rats explore a novel environment?
+How did Tolman and subsequent researchers show that rats learn useful information in their exploration?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. How does observation of skilled performers help animals learn new operant tasks?
+How does imitation differ from stimulus enhancement, goal enhancement, and emulation?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. What is evidence that chimpanzees transmit cultural traditions from generation to generation?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. What are two ways in which food-aversion learning differs from typical examples of classical conditioning?
+How do these differences make sense in terms of the function of such learning?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. How has flavor-preference learning been demonstrated in humans?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. How do rats and people learn food preferences by attending to others of their kind?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. In sum, what has natural selection imparted to young omnivores about food selection?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. What is some evidence that people and monkeys are biologically predisposed to learn to fear some things more easily than other things?
 ** [hiddenAnswer]#Bar.#
 
+. What aspects of a young fowl’s ability to follow its mother depend on learning, and how is that learning guided by inborn biases?
+** [hiddenAnswer]#Bar.#
+
+. What is the Westermarck effect, and what evidence is there that it is based on early cohabitation?
+** [hiddenAnswer]#Bar.#
 
 == Think Critically
 

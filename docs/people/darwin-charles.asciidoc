@@ -1,1 +1,21 @@
 = Charles Darwin
+
+[#img-darwin]
+.Charles Darwin himself
+image::darwin-charles.png[Charles Darwin,200,100]
+
+== Facts
+
+* 1809-1882
+* England
+* Biologist, naturalist, geologist
+
+== Achievements
+
+* Father of evolution theory, one of the most influential figures in human history.
+** First published 1859 in this book On the "_Origin of Species_".
+** Natural selection as nature's version of selective breeding (artificial selection).
+
+== Links
+
+* https://en.wikipedia.org/wiki/FOO_BAR

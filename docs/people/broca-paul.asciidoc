@@ -1,11 +1,21 @@
-= Broca Paul
+= Paul Broca
+
+[#img-broca]
+.Paul Broca himself
+image::broca-paul.png[Paul Broca,200,100]
 
 == Facts
 
-* 1861-1965
-* French physiologist
+* 1824-1880
+* France
+* Physician, anatomist, anthropologist
 
 == Achievements
 
-* Published evidence that injury to specific brain areas in the left hemisphere will lead to loss of ability to speak, but not to other mental abilities.
+* Region of the (usually left) frontal lobe is called after him, the link:https://en.wikipedia.org/wiki/Broca%27s_area[Broca's area], which is responsible for speech production.
+** Published evidence that injury to specific brain areas in the left hemisphere will lead to loss of ability to speak (_Broca's/expressive aphasia_), but not to other mental abilities.
 Important for the concept of: "_localization of function in the brain_".
+
+== Links
+
+* https://en.wikipedia.org/wiki/Paul_Broca
