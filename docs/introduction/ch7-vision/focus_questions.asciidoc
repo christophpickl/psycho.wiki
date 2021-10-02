@@ -71,61 +71,69 @@ E.g. UK railroad signal system, where two features have to be detected for.#
 ** [hiddenAnswer]#Proximity (closeness grouped), similarity (similar grouped), closure (fill gap, although overlap), good continuation (imagine meaningful line), common movement (like animated proximity, different standing out), good form (elegant/meaningful belongs together; example not even have a word for it; culturally biased? chinese kanji).#
 
 . How do reversible figures illustrate the visual system’s strong tendency to separate figure and ground, even in the absence of sufficient cues for deciding which is which?
-** [hiddenAnswer]#Bar.#
+** [hiddenAnswer]#By enabling us to see the picture in both ways: figure and ground can be alternating, and due to the lack of visual cues, we can switch between those two views.
+Like the mind is somehow forced to see one as back and the other as front, and in case there are no hints which oen is which, we will simply make the difference up.#
 
-. How do illusory contours illustrate the idea that the whole influences the perception of parts?
-How are illusory contours explained in terms of unconscious inference?
-** [hiddenAnswer]#Bar.#
+. (a) How do *illusory contours* illustrate the idea that the *whole* influences the perception of *parts*?
+(b) How are illusory contours explained in terms of *unconscious inference*?
+** [hiddenAnswer]#(a) By showing that the brain tries to infer meaning from unusual elements, which in turn also changes the parts (e.g. the stamped out triangle becomes whiter then the rest). (b) Perceptual system infers/creates shapes/lines where are none in order to make sense of what is being seen and lacks sense.#
 
-. How is unconscious inference described as top-down control within the brain?
-What is the difference between top-down and bottom-up control?
-** [hiddenAnswer]#Bar.#
+. (a) How is unconscious inference described as *top-down* control within the brain?
+(b) What is the *difference* between top-down and *bottom-up* control?
+** [hiddenAnswer]#(a) Because the inferred perceived objects are created by *higher brain areas* (cortex, cognition). (b) Top-down is control by *higher brain areas*, bottom-up is directly from *sensory input*.#
 
-. How does the existence of two types of visual deficits caused by brain damage provide support for the idea that the human brain does indeed process objects as distinct entities?
-** [hiddenAnswer]#Bar.#
+. How does the existence of *two types of visual deficits* caused by *brain damage* provide support for the idea that the human brain does indeed process objects as *distinct entities*?
+** [hiddenAnswer]#The two types are "visual form agnosia" (no shape) and visual object agnosia (no identification).
+Because of the first, people cannot perceive shape and outlines of entities, thus when healthy the brain does indeed see distinct (outlined) entities.#
 
-. What are the anatomical and functional distinctions between two different visual pathways in the cerebral cortex?
-** [hiddenAnswer]#Bar.#
+. What are the *anatomical and functional* distinctions between two different visual *pathways* in the cerebral cortex?
+** [hiddenAnswer]#The "what" pathway, located lower temporal, and it's for identifying objects.
+The "where" pathway, located upper, parietal, and it's for 3D space mapping.#
 
 . What abilities are preserved in people with damage to the "what" pathway but lost in people with damage to the "where-and-how" pathway?
-** [hiddenAnswer]#Bar.#
+** [hiddenAnswer]#They still can reach out for objects and act on them (even though they don't know what it is).#
 
 . In sum, what are the distinct functions of the "what" and "where-and-how" visual pathways?
-** [hiddenAnswer]#Bar.#
+** [hiddenAnswer]#"What" is for conscious vision, memories, identifying, talking and planning about them (cognitive).
+"Where" is for automatic, rapid, unconscious movements with those objects (practical).#
 
 . What evidence is there that people use different psychological mechanisms to recognize faces than they use to recognise nonface objects?
-** [hiddenAnswer]#Bar.#
+** [hiddenAnswer]#Performance!
+Just the fact that we able to recognize and memorize thousands faces, compared to other objects (even to other species), along with the superior speed and capabilities (Thatcherized pictures, inanimate objects) when it comes to face recognition.#
 
 . How does the own-race bias and its development support the idea that learning is involved in recognizing faces?
-** [hiddenAnswer]#Bar.#
+** [hiddenAnswer]#A very young baby will look at different racial faces the same amount of time (same interest), but one which it is used to (habituation), will look shorter.
+Also when babies are shown certian racial faces over some time (learned), it will be better able to distinguish faces of that race.#
 
-. How did Helmholtz describe perception as a problem-solving process?
-** [hiddenAnswer]#Bar.#
+. How did *Helmholtz* describe perception as a *problem-solving* process?
+** [hiddenAnswer]#Unconsciously (quickly and automatically) we solve a mathemtical calculation, based on reflections, concluding about position, size and shape.#
 
-. How does binocular disparity serve as a cue for depth?
-** [hiddenAnswer]#Bar.#
+. How does *binocular disparity* serve as a cue for depth?
+** [hiddenAnswer]#Because the eyes are a few centimeters apart, they will see slightly different views on the same object.
+The further the object is away, the less "jumping" happens.#
 
-. How do stereoscopes provide an illusion of depth?
-** [hiddenAnswer]#Bar.#
+. How do *stereoscopes* provide an illusion of depth?
+** [hiddenAnswer]#The eyes are fed with slightly different images through this device (e.g. red-blue paper glasses when watching 3D movies), and they are fused together perceptually, creating one image with depth; just as it would happen in real life.#
 
-. How does motion parallax serve as a cue for depth, and how is it similar to binocular disparity?
-** [hiddenAnswer]#Bar.#
+. (a) How does *motion parallax* serve as a cue for depth and (b) how is it *similar* to *binocular disparity*?
+** [hiddenAnswer]#(a) When the head is moving, and the view on the object is changed more, it most be closer than when it is far. (b) It's about different vintage point (viewpoint, standpoint, perspective), coming from movement from head or seperation of eyes.#
 
 . What are some cues for depth that exist in pictures as well as in the actual, three-dimensional world?
-** [hiddenAnswer]#Bar.#
+** [hiddenAnswer]#Occlusion (near occlude farther objects), relative familiar objects' size (people smaller than mountains), linear perspective (rows converge), texture gradient (smaller, densed, pixelized), relative horizon position (closer is farther), differential surface lighting (reflections for direction/orientation).#
 
 . Why does size perception depend on distance perception?
-** [hiddenAnswer]#Bar.#
+** [hiddenAnswer]#Because they are inversely proportional to each other.
+Double far away and double size, retina image will still be the same size.#
 
-. How might the unconscious assessment of depth provide a basis for the Ponzo, Müller-Lyer, and moon illusions?
-** [hiddenAnswer]#Bar.#
+. How might the *unconscious* assessment of *depth* provide a basis for the (a) Ponzo, (b) Müller-Lyer, and (c) moon illusions?
+** [hiddenAnswer]#(a) Because of linear perspective, the closer line looks smaller, due to the parallel lines assessed as distance (cues). (b) Looking from bottom, meaning farther away, than looking from top, meaning closer and smaller. (c) Objects closer to the horizon should be judged closer, but moon has always same size and same distance.
+We are also not evolved to assess such huge distances.#
 
-. What is the McGurk effect and how does it demonstrate visual dominance?
-** [hiddenAnswer]#Bar.#
+. What is the *McGurk* effect and how does it demonstrate *visual dominance*?
+** [hiddenAnswer]#Hearing one sound, but seeing speaking another, we usually go more for the sound we see (rather hear).#
 
-. What are the defining features of synesthesia?
-Might synesthesia have any adaptive value?
-** [hiddenAnswer]#Bar.#
+. (a) What are the defining features of *synesthesia*? (b) Might synesthesia have any *adaptive value*?
+** [hiddenAnswer]#(a) One senses will lead to sensation in another sense, e.g. music as colors, or tasting music, monday is blue. (b) Seeing connections between higher-order concepts, metaphors like "juliet is the sun" or "soft blue", as seen in artists being more synthesiasts.#
 
 == Think Critically
 

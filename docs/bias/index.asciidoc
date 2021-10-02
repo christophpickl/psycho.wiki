@@ -1,9 +1,14 @@
-From the corner of "pop-psychology", biases useful to know for everyone.
+= Biases
 
-Some biases:
+From the corner of "pop-psychology", biases useful to know for everyone.
 
 * Confirmation Bias
 * Cognitive Dissonance
 * Sunk Cost Fallacy
 * Transparency Illusion
 * Dunning Kruger Effect
+
+== Resources
+
+* books (kluges denken/handeln, ich denke also irre)
+* websites

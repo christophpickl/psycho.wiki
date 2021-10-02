@@ -1,130 +1,130 @@
 = Focus Questions
 
-. Foo?
+. Foo
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. Foo
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. Foo
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. Foo
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. Foo
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. Foo
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. Foo
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. Foo
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. Foo
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. Foo
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. Foo
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. Foo
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. Foo
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. Foo
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. Foo
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. Foo
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. Foo
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. Foo
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. Foo
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. Foo
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. Foo
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. Foo
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. Foo
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. Foo
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. Foo
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. Foo
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. Foo
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. Foo
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. Foo
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. Foo
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. Foo
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. Foo
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. Foo
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. Foo
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. Foo
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. Foo
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. Foo
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. Foo
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. Foo
 ** [hiddenAnswer]#Bar.#
 
 
 == Think Critically
 
-. Foo?
+. Foo
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. Foo
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. Foo
 ** [hiddenAnswer]#Bar.#

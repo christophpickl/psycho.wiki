@@ -1,130 +1,153 @@
 = Focus Questions
 
-. Foo?
+. What are the main components of the information-processing model of the mind presented here?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. What is the function of the sensory memory?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. What are the basic functions of short-term store, and how is this memory store equated with consciousness?
+How does working memory resemble the central processing unit of a computer?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. In the information-processing model, what are the functions of attention, encoding and retrieval?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. What are the major features of "fast" and "slow" thinking?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. What two competing needs are met by our attentional system?
+How do the concepts of preattentive processing and top-down control of the attentive gate pertain to these two needs?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. What evidence from research shows that people very effectively screen out irrelevant sounds and sights when focusing on a difficult perceptual task?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. How does sensory memory permit us to hear or see, retroactively, what we were not paying attention to?
+How have experimenters measured the duration of auditory and visual sensory memory?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. What is some evidence that concepts stored in long-term memory can be primed by stimuli that are not consciously perceived?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. How is the concept of automatic, unconscious processing of stimuli used to help explain (a) people’s ability to do more than one task at once, and (b) the Stroop interference effect?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. What three general conclusions have emerged from studies of brain mechanisms of preattentive processing and attention?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. What is some evidence that people keep information in the phonological loop through subvocal repetition?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. Why is working-memory span usually two items less than memory span?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. What are three subcomponents of executive functions?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. What four general conclusions have been discerned for executive functions?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. How does the case of Phineas Gage show that the prefrontal cortex is related to executive functions?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. What general roles does the prefrontal cortex play in working memory?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. What are the differences between explicit and implicit memory, and how is each memory type assessed?
+In what sense are implicit memories more context-dependent than explicit memories?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. How do the two subclasses of explicit memory differ from one another?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. What sorts of experimental results was Collins and Loftus’s spreading-activation model designed to explain?
+How does the model expand on the idea that mental associations provide a basis for memory and thought?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. What are some examples of procedural memory, and why are such memories classed as implicit?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. Why is priming considered to be implicit memory?
+What function does priming play in a person's everyday thought?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. How does the case of H.M. support the idea of a sharp distinction between working memory and long-term memory?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. What evidence indicates that the hippocampus and temporal-lobe structures near it are involved in encoding explicit long-term memories?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. Why does infantile amnesia cease around the age of 4?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. How might a relative lack of episodic memory in early childhood and old age be explained?
+How does episodic memory seem to distinguish humans from other species?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. What is some evidence, from the laboratory and from the classroom, that the more deeply a person thinks about an item of information, the more likely it is to be encoded into long-term memory?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. How can chunking be used to increase the amount of information that can be maintained in short-term memory or encoded into long-term memory?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. How does chunking figure into experts' excellent memories for information that is within their realm of expertise?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. What is hierarchical organization, and how can such an organization facilitate encoding into long-term memory?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. How might visualization help improve memory for verbally presented information?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. What evidence supports the theory that long-term memories first exist in a labile (unstable), hippocampal-dependent state – and if then, if not lost, that they are gradually consolidated into a more stable form that doesn't depend on the hippocampus?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. What might be the value of the increased modifiability of long-term memories that occurs during retrieval?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. What is some evidence that sleep promotes the durability and quality of long-term memory?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. What do the principles of association by contiguity and association by similarity say about retrieval from long-term memory?
+According to James, how does the second principle depend on the first?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. How might elaborative encoding facilitate retrieval?
+How is the idea supported by a memory testing experiment?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. How is the effect of context on memory adaptive?
+What is some evidence that retrieval is best when the retrieval context is similar to the encoding context?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. What does it mean to say that memories are constructed?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. How did Bartlett demonstrate that culture-specific schemas affect the way that people remember a story?
 ** [hiddenAnswer]#Bar.#
 
+. What is some evidence that eye-witnesses' memories, even when very confidently expressed, are not always reliable?
+What is some evidence that suggestions made after the event can influence eye-witnesses' memories?
+** [hiddenAnswer]#Bar.#
+
+. How have false memories for childhood experiences been implanted in experiments?
+What evidence indicates that imagination can facilitate false-memory construction?
+** [hiddenAnswer]#Bar.#
+
+. How might source confusion and social pressure contribute to false-memory construction?
+** [hiddenAnswer]#Bar.#
+
+. Why might differences in executive functions affect one’s prospective memory abilities?
+** [hiddenAnswer]#Bar.#
 
 == Think Critically
 
-. Foo?
+. Foo
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. Foo
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. Foo
 ** [hiddenAnswer]#Bar.#

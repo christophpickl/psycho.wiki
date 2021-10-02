@@ -1,130 +1,132 @@
 = Focus Questions
 
-. Foo?
+. How would you construct a test to assess a person’s ability to perceive analogies?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. What is some evidence concerning the usefulness of analogies in scientific reasoning?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. How are analogies useful in judicial and political reasoning?
+What distinguishes a useful analogy from a misleading one?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. What is inductive reasoning, and why is it also called hypothesis construction?
+Why is reasoning by analogy inductive?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. What kinds of false inferences are likely to result from the availability bias?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. What are two different ways by which researchers have demonstrated the confirmation bias?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. How does a die-tossing game demonstrate the predictable-world bias?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. How does deductive reasoning differ from inductive reasoning?
+How is it illustrated by series problems and syllogisms?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. What is evidence that the tendency to rely on real-world knowledge can overwhelm our deductive-reasoning ability?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. To what extent is the design stance with respect to tools a limitation to human cognition or an adaptation?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. What evidence suggests that solving insight problems is qualitatively different from deductive reasoning?
+How might mental priming be involved in achieving insight?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. What evidence suggests that happiness or playfulness helps to solve insight problems?
+According to "broaden-and-build" theory, how do positive emotions differ from negative emotions in their effects on perception and thought?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. How do unschooled members of non-Western cultures typically perform on classification problems?
+Why might we conclude that differences in classification are based more on preference than on ability?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. How have researchers documented a general difference between Westerners and East Asians in perception and memory?
+How might this difference affect reasoning?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. What sorts of subtests make up modern IQ tests, such as the Wechsler tests, and how is IQ determined?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. How have psychologists assessed the validity of IQ tests?
+What are the general results of such assessments?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. What was Spearman’s concept of general intelligence, or g?
+Why did Spearman think that g is best measured with a battery of tests rather than with any single test?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. What evidence led Cattell to distinguish between fluid intelligence and crystallized intelligence?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. What findings have revived Galton’s idea of mental quickness as a basis for general intelligence?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. How might executive functions provide a basis for individual differences in intelligence, and how might mental quickness affect that capacity?
+What evidence supports this logical possibility?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. What reasoning suggests that general intelligence is an adaptation for dealing with evolutionarily novel problems?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. What is the difference between the absurd form of the nature-nurture question and the reasonable form?
+Why is one absurd and the other reasonable?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. How is heritability defined?
+Why would we expect heritability to be higher in a population that shares a similar environment than in an environmentally diverse population?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. What is the logic of comparing identical and fraternal twins to study the heritability of traits?
+What difference is observed between identical and fraternal twins in IQ correlation?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. How can IQ heritability be estimated using the correlation coefficients for the IQs of identical and fraternal twins raised together?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. How can IQ heritability be estimated by studying identical twins who were adopted into different homes?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. How can a person's rearing environment influence the heritability of IQ?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. What is the evidence that the effect of a shared family environment on IQ correlations is lost in adulthood?
+How might this loss be explained?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. What evidence suggests that intellectual involvement can increase a person’s fluid intelligence over time?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. Why can't heritability coefficients found within groups be used to infer the source of differences between groups?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. What evidence suggests that the average IQ difference between black and white Americans derives from the environment, not genes?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. What is stereotype threat, and how does it explain differences in IQ between white and black Americans?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. What evidence suggests that the status of being an involuntary minority may be particularly detrimental to IQ development?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. How does history provide further evidence that IQ is highly susceptible to cultural influence?
+On which measures has IQ increased the most?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. How might the historical increase in fluid intelligence scores be explained?
 ** [hiddenAnswer]#Bar.#
-
-. Foo?
-** [hiddenAnswer]#Bar.#
-
-. Foo?
-** [hiddenAnswer]#Bar.#
-
-. Foo?
-** [hiddenAnswer]#Bar.#
-
-. Foo?
-** [hiddenAnswer]#Bar.#
-
 
 == Think Critically
 
-. Foo?
+. Foo
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. Foo
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. Foo
 ** [hiddenAnswer]#Bar.#
