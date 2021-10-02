@@ -31,9 +31,9 @@ tasks {
     }
 }
 
-val copyImagesTask = tasks.register<Copy>("copyImages") {
+val copyResourcesTask = tasks.register<Copy>("copyResources") {
     doFirst {
-        println("copyImages: from=${Locations.sourceDirectory} to=${Locations.htmlBuildOutput}")
+        println("Copying resources from ${Locations.sourceDirectory} to ${Locations.htmlBuildOutput}")
     }
     from(Locations.sourceDirectory)
     include(*Constants.includedNonHtmlFileExtensions.map { "**/*.$it" }.toList().toTypedArray())
@@ -41,7 +41,7 @@ val copyImagesTask = tasks.register<Copy>("copyImages") {
 }
 
 tasks.build {
-    dependsOn(copyImagesTask)
+    dependsOn(copyResourcesTask)
     dependsOn("asciidoctor")
 }
 

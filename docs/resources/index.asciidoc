@@ -8,13 +8,23 @@ Further reading, material, videos and self-prepared resources can be found here.
 
 == External Websites
 
-* link:https://psychology.wikia.org/wiki/Psychology_Wiki[Psychology Wiki]
+* link:https://psychology.wikia.org/wiki/Psychology_Wiki[Psychology Wiki] the official one, containing huge amount of information.
+* link:https://www.coursera.org/learn/introduction-psychology/[Online class] at coursera "Introduction to Psychology" with the famous Yale professor Paul Bloom.
 
 == YouTube
 
-* link:https://www.youtube.com/watch?v=P3FKHH2RzjI&list=PL6A08EB4EEFF3E91F[Yale University] published recordings of their "Introduction to Psychology" classes; 20 lectures each an hour
-* link:https://www.youtube.com/watch?v=2fbrl6WoIyo&list=PL44ABC9278E2EE706[MIT] did the same; 24 lectures each an hour
-* link:https://www.youtube.com/watch?v=eal4-A89IWY&list=PL8dPuuaLjXtOPRKzVLY0jJY-uHOH9KVU6[CrashCourse] has a 40 series of each 10min of a nice overview of psychology
-* link:https://www.youtube.com/c/SproutsVideos/videos[Sprouts] provides short, animated clips (<10min) for some basic psychological concepts
-* link:https://www.youtube.com/channel/UCAxD-HZ7VQT3NhsU5Ky99CQ/videos[Biophily2] contains lots of interviews with very famous people and audio recordings
-* link:https://www.youtube.com/watch?v=GOwJKbJxVUM&list=PLGxWe5jW0BizVjYs0kliNrLCDWR0_74CI[Psychoanalysis Lecture] by Aleksandar Dimitrijevic, 6 parts each about 2 hours
+=== General
+
+* link:https://www.youtube.com/watch?v=P3FKHH2RzjI&list=PL6A08EB4EEFF3E91F[Yale University] published recordings of their "Introduction to Psychology" classes; 20 *lectures* each an hour
+* link:https://www.youtube.com/watch?v=2fbrl6WoIyo&list=PL44ABC9278E2EE706[MIT] did the same; 24 *lectures* each an hour
+* link:https://www.youtube.com/watch?v=eal4-A89IWY&list=PL8dPuuaLjXtOPRKzVLY0jJY-uHOH9KVU6[CrashCourse] has a 40 *series* of each 10min of a nice overview of psychology
+* link:https://www.youtube.com/c/SproutsVideos/videos[Sprouts] provides animated *short-clips* (<10min) for some basic psychological concepts
+* link:https://www.youtube.com/channel/UCAxD-HZ7VQT3NhsU5Ky99CQ/videos[Biophily2] contains lots of *interviews* with very famous people and audio recordings
+
+=== Specific
+
+* link:https://www.youtube.com/watch?v=GOwJKbJxVUM&list=PLGxWe5jW0BizVjYs0kliNrLCDWR0_74CI[Psychoanalysis lecture] 6 parts each about 2 hours
+
+== Other
+
+* link:https://www.surfspot.nl[surfspot.nl] to buy student discounted hard-/software

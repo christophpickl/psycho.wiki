@@ -1,0 +1,37 @@
+= Neurotransmitter
+
+== About
+
+Chemical substances/molecules produced by neurons to carry messages across synaptic space to other neurons/muscles/glands.
+From electrical, to chemical, to electrical.
+
+
+[#img-freud]
+.Overview of a synapses.
+image::neurotransmitters_synapses.png[Synapses,500,100]
+
+== Listing
+
+A list of some neurotransmitter you might be interested in:
+
+* *Serotonin*
+** Function: Mood regulation/arousal, sleep/eat/dream (maybe also pleasure/pain).
+** Disorders: Depression, sleep/eat (under-production); OCD (over-production).
+* *Dopamine*
+** Function: Smooth move, postural stability, mood, emotional arousal (relation to disorders), learn, memory, pleasure/pain (reward)
+** Disorders: Parkinson's, depression (under-production); schizophrenia (over-production).
+* *Endorphin*
+** Function: Natural painkillers.
+* *Adrenalin*
+** Function: Fight-flight, wake/alert; learning, memory, eating.
+** Also called "(nor)epinephrine", when produced in lab or in USA.
+** Disorders: Depression (under-production); stress, panic (over-production).
+* *Acetylcholine* (ACh)
+** Function: Voluntary muscle control, memory parasympathicus, attention, alertness.
+** Disorders: Alzheimer's (under-production); paralysis, spasm (over-production).
+* *GABA*
+** Function: Main brain inhibitor (synthesized from glutamate).
+* *Glutamate* ("glutamic acid")
+** Function: Most abundant excitatory amino acids in brain.
+
+PS: *Oxytocin* is a hormone!

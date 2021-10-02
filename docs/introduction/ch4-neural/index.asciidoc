@@ -4,4 +4,8 @@ Content::
 
 * link:cheatsheet.html[Cheatsheet]
 * link:focus_questions.html[Focus Questions]
+
+Additional Resources::
+
 * link:brain_parts.html[Brain Parts]
+* link:neurotransmitters.html[Neurotransmitters]

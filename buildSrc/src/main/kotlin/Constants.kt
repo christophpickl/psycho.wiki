@@ -6,5 +6,5 @@ object Constants {
         const val externalLinks = false
     }
 
-    val includedNonHtmlFileExtensions = setOf("jpg", "png")
+    val includedNonHtmlFileExtensions = setOf("jpg", "png", "pdf")
 }
