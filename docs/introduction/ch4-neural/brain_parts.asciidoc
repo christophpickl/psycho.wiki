@@ -106,4 +106,4 @@ image::brain_homunculus.png[Homunculus,600,100]
 
 .YouTube Video: "Limbic System" by Robert Sapolsky, Stanford University
 [link=https://www.youtube.com/watch?v=CAOnSbDSaOw]
-image::https://img.youtube.com/vi/CAOnSbDSaOw/1.jpg[Limbic System 3,300]
+image::https://img.youtube.com/vi/CAOnSbDSaOw/0.jpg[Limbic System 3,300]

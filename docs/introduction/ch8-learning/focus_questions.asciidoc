@@ -1,21 +1,23 @@
 = Focus Questions
 
-. What is a reflex, and how can it change through habituation?
-** [hiddenAnswer]#Bar.#
+. (a) What is a *reflex*, and (b) how can it change through *habituation*?
+** [hiddenAnswer]#Automatic, involuntarily response by the nervous system (spinal chord). (b) By learning/practice, we gain experience, and *get used to it*, that lessens the reflex (response).#
 
-. How did Pavlov discover the conditioned response?
-** [hiddenAnswer]#Bar.#
+. How did *Pavlov* discover the *conditioned response*?
+** [hiddenAnswer]#Dogs started to salivate when the heard a bell in expectation of getting food.
+Although he actually initial saw it as an experimental error he wanted to get rid of.#
 
-. After his initial discovery, how did Pavlov systematize the process of conditioning, and what names did he give to the relevant stimuli and responses?
-** [hiddenAnswer]#Bar.#
+. (a) After his initial discovery, how did Pavlov *systematize* the process of conditioning, and (b) what *names* did he give to the relevant *stimuli and responses*?
+** [hiddenAnswer]#(a) A neutral stimulus (bell) doesn't lead to a response.
+After pairing with an unconditioned stimulus (food), it becomes a conditioned one, and leads to a response. (b) Neutral stimulus and un-/conditioned stimulus/response.#
 
-. How can a conditioned response be extinguished?
-What evidence led Pavlov and others to conclude that extinction does not return the animal to its original, untrained state?
-** [hiddenAnswer]#Bar.#
+. (a) How can a conditioned response be *extinguished*? (b) What evidence led Pavlov and others to conclude that extinction does *not return* the animal to its *original*, untrained state?
+** [hiddenAnswer]#(a) By stopping providing the expected unconditioned response (food) when exposing the conditioned stimulus (bell).
+PS: It's not really extinct, but inhibited, and can be disinhibited. (b) After a while, the extinction is being forgot, as a "spontaenous recovery" can occur (experiment with dogs and food again).#
 
-. How can generalization in classical conditioning be abolished through discrimination training?
-How can discrimination training be used to assess an animal’s sensory capacities?
-** [hiddenAnswer]#Bar.#
+. (a) How can generalization in classical conditioning be abolished through *discrimination training*? (b) How can discrimination training be used to assess an animal’s *sensory capacities*?
+** [hiddenAnswer]#(a) Generalization = Not only conditioned stimulus, but also similar stimuli; e.g. black vs gray square.
+Discrimination training is reinforcing one, but not the other (yet similar) stimulus; training to be more precise, rather "general" (imprecise). (b) The response shows which stimuli was identified as the "right one", thus proving the precision of senses.#
 
 . How do we know that generalization in classical conditioning can be based on the meaning of a stimulus, not just on its physical characteristics?
 ** [hiddenAnswer]#Bar.#

@@ -10,6 +10,7 @@ Further reading, material, videos and self-prepared resources can be found here.
 
 * link:https://psychology.wikia.org/wiki/Psychology_Wiki[Psychology Wiki] the official one, containing huge amount of information.
 * link:https://www.coursera.org/learn/introduction-psychology/[Online class] at coursera "Introduction to Psychology" with the famous Yale professor Paul Bloom.
+* link:https://www.studeersnel.nl/[studeersnel.nl] summaries and other documents (also from Dutch universities)
 
 == YouTube
 

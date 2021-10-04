@@ -9,3 +9,8 @@ Additional Resources::
 
 * link:brain_parts.html[Brain Parts]
 * link:neurotransmitters.html[Neurotransmitters]
+
+
+.YouTube Video: About Lateralization - "Why Do We Have Two Brains?"
+[link=https://www.youtube.com/watch?v=yz4AQY580o4]
+image::https://img.youtube.com/vi/yz4AQY580o4/0.jpg[Lateralization 3,300]

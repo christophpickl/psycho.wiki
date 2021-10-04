@@ -9,4 +9,4 @@ Content::
 
 .YouTube Video: "Why Do We See Colors?", 9min
 [link=https://www.youtube.com/watch?v=-Oo7W0TB-iI]
-image::https://img.youtube.com/vi/-Oo7W0TB-iI/1.jpg[Why Do We See Colors 3,300]
+image::https://img.youtube.com/vi/-Oo7W0TB-iI/0.jpg[Why Do We See Colors 3,300]
