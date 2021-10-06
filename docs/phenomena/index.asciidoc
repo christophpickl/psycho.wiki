@@ -1,12 +1,13 @@
 = Biases
 
-From the corner of "pop-psychology", biases useful to know for everyone.
+From the corner of "pop-psychology", biases, effects, illusions & co, useful to know for everyone.
 
 * Confirmation Bias
 * Cognitive Dissonance
 * Sunk Cost Fallacy
 * Transparency Illusion
 * Dunning Kruger Effect
+* McGurk Effect
 
 == Resources
 

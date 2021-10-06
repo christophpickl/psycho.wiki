@@ -2,9 +2,9 @@
 
 Further reading, material, videos and self-prepared resources can be found here.
 
-== Internal Pages
+Subpages::
 
-* A summary of a set of 3x30 minute videos of the link:history_video.html[History of Psychology]
+* A summary of a set of 3x30 minute videos of: "link:history_video.html[The History of Psychology]"
 
 == External Websites
 

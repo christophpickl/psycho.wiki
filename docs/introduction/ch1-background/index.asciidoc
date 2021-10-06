@@ -1,11 +1,118 @@
 = Chapter 1 - Introduction
 
-Content::
+Subpages::
 
-* link:summary.html[Summary]
 * link:cheatsheet.html[Cheatsheet]
 * link:focus_questions.html[Focus Questions]
 
 .Mindmap of chapter 1 (link:https://app.wisemapping.com/c/maps/1201227/edit[Source])
 [link=mindmap.png]
 image::mindmap.png[Mind Map,100%,100]
+
+== Ancient Greece
+
+* "Know thyself", as written at the shrine of the Oracle of Apollo at Delphi, 600 BC.
+* Aristotle: "all knowledge is attained through experience" => Empiricism
+* After Greeks, nothing happened until 15th (Renaissance) and 18th (Enlightenment) century.
+
+== Definitions
+
+Psychology::
+Science of _behavior_ and _mind_.
+
+Behavior::
+Observable actions (of a person/animal).
+
+Mind::
+Individual's subjective experiences, such as: Sensations, perceptions, memories, thoughts, dreams, motives, emotions...
+
+Science::
+Systematic collection and logical analysis of objectively observable data. (plus inference of them)
+
+== Fundamental Ideas
+
+* Before there were formal psychologist, there were: philosophers, physicists, physiologists, naturalists
+* The 3 fundamental ideas:
+.. *Physical causes*, which can be studied scientifically, determine behavior and mental experiences.
+.. The *environment* is modifying over time our behavior, thoughts and feelings.
+.. *Evolution* (natural selection) produces the body's machinery, which produces behavior and mental experiences.
+
+[#id-dualism]
+== Dualism
+
+* Definition:
+** The body is like inanimate matter, can be studied scientifically.
+** The mind is a supernatural entity, thus cannot be studied scientifically.
+* Religious doctrine forbid challenge of dualism (possibly punished by death).
+
+=== Descarte's Version
+
+* link:/people/descartes-rene.html[René Descartes], was the first who dared to challenge this view.
+* He saw the body as a complex machine, not necessarily needing a soul to operate.
+** Thus called a: "_machine-oriented version of dualism_".
+* His understanding of nerves and reflexes (threads and fluids) come very close to our current understanding.
+* He concluded, if a dog can do human activities (eat, sleep, drink, occasionally going in circles), and a dog has no soul, then some of our activities are purely mechanically as well.
+* BUT: Humans have one essential ability, which is *thinking*, a là: "_Cogito, ergo sum_".
+* Thinking soul was located in a small organ in the brain (nowadays called the pineal gland).
+* His theory is still popular today, as it doesn't violate with religious beliefs and intuitive feelings.
+* BUT: It has serious *limitations*:
+** Philosophical: How can a non-material entity (soul) have an effect on a material one (body)?
+** Philosophical: How can the body follow natural laws, yet be moved by a soul which does not?
+** Psychological: Thought (and behavior guided by it) are the products by a willful soul, thus cannot be scientifically studied.
+
+== Materialism
+
+* English philosopher link:/people/hobbes-thomas.html[Thomas Hobbes] was going even further.
+* He came up with the idea of *Materialism*:
+** The soul (or "spirit" as he called it) is a meaningless concept.
+** Nothing exists but matter and energy.
+* The consequences of this are:
+** All human behavior can be understood in terms of physical processes in the body (brain).
+** Everything is subject to natural laws.
+** There is no (theoretical) limit to psychological scientific studies.
+* This lead to the inspiration to a next school of thought: *Empiricism*
+
+[#img-humanoid_clock]
+.A 17th century mechanical, humanoid clock. Like computers today, a symbol of technological achievement, which inspired Descartes and Hobbes of their view of a mechanical human.
+image::humanoid_clock.jpg[Humanoid Clock,200,100]
+
+== Reflexology
+
+* Early 18th century, considerable progress in *physiology*: The study of the body's machinery.
+* Especially the nervous system and reflexes.
+** Understanding of reflexes was important for the emergence of psychology.
+** CNS (Central Nervous System) consisting of brain and spinal cord.
+** PNS (Peripheral Nervous System) connecting the CNS with sense organs and muscles.
+** Spinal cord containing two pathways:
+*** Afferent/Sensory: From sensory receptors to the CNS.
+*** Efferent/Motor: From CNS to the muscles.
+* Simple reflexes are based on neural connections.
+** Certain brain areas (when active) can enhance/inhibit such reflexes.
+* Reflexology: All human behavior is determined by (complex) reflexes, stimulated by the environment.
+** By russian physiologist I. M. Sechenov, who later inspired link:/people/pavlov-ivan.html[Pavlov]'s work.
+
+== Brain Function Localization
+
+* 19th century another advance in physiology: Specific brain parts serve specific functions.
+** Different sensory experiences, by different sense organs, excite different parts.
+* link:/people/broca-paul.html[Paul Broca] found evidence, damage to an area (named after him) would lose ability to speak, but not lose other mental abilities.
+* This relationship of mind and body gave basis to the idea of a material basis for mental processes.
+** Some took it even that far (Franz Joseph Gall) that by feeling bumps on the skull, they could infer size of various areas, thus describe a person's psychological characteristics.
+
+== Empiricism
+
+* 17th century in England, the school of thought of "British empiricism" emerged by the materialist philosophy.
+* Represented by link:/people/locke-john.html[John Locke] as well as John Stuart Mill (utilitarianism).
+* It states: All knowledge and thought are derived from sensory experience.
+* A child's mind is blank ("_tabula rasa_"), and experience writes on it, fills the blank slate.
+** Thus: There is no "human nature", we only adapt our behavior to demands of the environment.
+
+== Scientific Revolution
+
+* Psychology became a formal, recognized, scientific discipline 1879
+* In Leipzig, Wilhelm Wundt opened the first university-based psychology laboratory
+
+
+[#img-science_hub]
+.Psychology as a Science Hub
+image::science_hub.png[Science Hub,500,100]

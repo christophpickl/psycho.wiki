@@ -1,6 +1,6 @@
-= Chapter 4 - Neural
+= Chapter 4 - Neural Control
 
-Content::
+Subpages::
 
 * link:cheatsheet.html[Cheatsheet]
 * link:focus_questions.html[Focus Questions]

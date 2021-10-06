@@ -1,6 +1,6 @@
-= Disorders
+= Chapter 15 - Disorders
 
-Content::
+Subpages::
 
 * link:cheatsheet.html[Cheatsheet]
 * link:focus_questions.html[Focus Questions]

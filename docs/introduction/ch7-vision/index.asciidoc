@@ -1,12 +1,28 @@
 = Chapter 7 - Vision
 
-Content::
+Subpages::
 
 * link:cheatsheet.html[Cheatsheet]
 * link:focus_questions.html[Focus Questions]
 
-== Additional Resources
+== Physiology
 
-.YouTube Video: "Why Do We See Colors?", 9min
+How it works.
+
+== Colors
+
+Electromagnetic waves (or particles?).
+
+.YouTube Video: "Why Do We See Colors?", 9mins
 [link=https://www.youtube.com/watch?v=-Oo7W0TB-iI]
 image::https://img.youtube.com/vi/-Oo7W0TB-iI/0.jpg[Why Do We See Colors 3,300]
+
+== Development
+
+== Identification
+
+== Three Dimensions
+
+== Multisensory
+
+* link:/phenomena/mcgurk_effect.html[McGurk Effect]

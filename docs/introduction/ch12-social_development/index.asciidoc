@@ -1,6 +1,6 @@
-= Social Development
+= Chapter 12 - Social Development
 
-Content::
+Subpages::
 
 * link:cheatsheet.html[Cheatsheet]
 * link:focus_questions.html[Focus Questions]

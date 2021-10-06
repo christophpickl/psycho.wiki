@@ -71,6 +71,3 @@ Nine level of causal analysis (they complement and integrate each other), wherea
 
 * specialities: group by topic (rather level of analysis)
 
-[#img-science_hub]
-.Psychology as a Science Hub
-image::science_hub.png[Science Hub,500,100]

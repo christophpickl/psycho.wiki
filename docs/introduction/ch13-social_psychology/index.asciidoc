@@ -1,6 +1,6 @@
-= Social Psychology
+= Chapter 13 - Social Psychology
 
-Content::
+Subpages::
 
 * link:cheatsheet.html[Cheatsheet]
 * link:focus_questions.html[Focus Questions]

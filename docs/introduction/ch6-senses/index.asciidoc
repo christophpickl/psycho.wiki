@@ -1,6 +1,8 @@
 = Chapter 6 - Senses
 
-Content::
+Including: Smell, Taste, Pain, Hearing, Psychophysics.
+
+Subpages::
 
 * link:cheatsheet.html[Cheatsheet]
 * link:focus_questions.html[Focus Questions]

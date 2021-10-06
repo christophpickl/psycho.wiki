@@ -1,6 +1,6 @@
-= Intelligence
+= Chapter 10 - Reasoning, Intelligence
 
-Content::
+Subpages::
 
 * link:cheatsheet.html[Cheatsheet]
 * link:focus_questions.html[Focus Questions]

@@ -1,6 +1,10 @@
 = Chapter 2 - Methods
 
-Content::
+Subpages::
 
 * link:cheatsheet.html[Cheatsheet]
 * link:focus_questions.html[Focus Questions]
+
+.Mindmap of chapter 2 (link:https://app.wisemapping.com/c/maps/1207485/edit[Source])
+[link=mindmap.png]
+image::mindmap.png[Mind Map,100%,100]

@@ -1,6 +1,6 @@
-= Memory
+= Chapter 9 - Memory, Attention, Consciousness
 
-Content::
+Subpages::
 
 * link:cheatsheet.html[Cheatsheet]
 * link:focus_questions.html[Focus Questions]

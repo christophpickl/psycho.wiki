@@ -1,6 +1,6 @@
-= Treatment
+= Chapter 16 - Treatment
 
-Content::
+Subpages::
 
 * link:cheatsheet.html[Cheatsheet]
 * link:focus_questions.html[Focus Questions]

@@ -1,6 +1,6 @@
-= Development
+= Chapter 11 - Body/Thought/Language Development
 
-Content::
+Subpages::
 
 * link:cheatsheet.html[Cheatsheet]
 * link:focus_questions.html[Focus Questions]

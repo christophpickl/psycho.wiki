@@ -1,6 +1,6 @@
-= Chapter 5 - Motivation, Emotions
+= Chapter 5 - Motivation, Emotion
 
-Content::
+Subpages::
 
 * link:cheatsheet.html[Cheatsheet]
 * link:focus_questions.html[Focus Questions]
