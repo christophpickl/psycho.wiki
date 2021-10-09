@@ -1,5 +1,7 @@
 = People
 
+== VIP
+
 A list of some people good to know in the area of psychology:
 
 * Adler, Alfred
@@ -14,7 +16,18 @@ A list of some people good to know in the area of psychology:
 * Leibniz, Gottfried Wilhelm
 * link:locke-john.html[Locke, John]
 * link:pavlov-ivan.html[Pavlov, Ivan]
+* Piaget
 * Rogers, Carl
 * Skinner, Burrhus Frederic
+* Thorndike
+* Vygotsky
+* Watson
 * link:wundt-wilhelm.html[Wundt, Wilhelm]
 * link:kant-immanuel.html[Kant, Immanual]
+
+== Contemporary
+
+* Robert Sapolsky, Evolutionary Behaviorism
+* Paul Bloom, Yale University
+* Manfred Spitzer, https://www.youtube.com/watch?v=pHOIdOG9oJM
+* Jordan Peterson, Show-off Guy

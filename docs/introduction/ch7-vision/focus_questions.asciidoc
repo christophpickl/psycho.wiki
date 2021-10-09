@@ -136,12 +136,14 @@ We are also not evolved to assess such huge distances.#
 ** [hiddenAnswer]#(a) One senses will lead to sensation in another sense, e.g. music as colors, or tasting music, monday is blue. (b) Seeing connections between higher-order concepts, metaphors like "juliet is the sun" or "soft blue", as seen in artists being more synthesiasts.#
 
 == Think Critically
+// TODO think critically ch7
 
-. Foo?
+. Is vision/seeing automatic, or must we "learn" to see?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. How might the visual system have been shaped by natural selection to foster social relationships?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
+. In appreciating or creating works of visual art, would you say we rely more on top-down processing or bottom-up processing, or equally on both?
+Explain your answer.
 ** [hiddenAnswer]#Bar.#

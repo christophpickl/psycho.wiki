@@ -19,81 +19,101 @@ PS: It's not really extinct, but inhibited, and can be disinhibited. (b) After a
 ** [hiddenAnswer]#(a) Generalization = Not only conditioned stimulus, but also similar stimuli; e.g. black vs gray square.
 Discrimination training is reinforcing one, but not the other (yet similar) stimulus; training to be more precise, rather "general" (imprecise). (b) The response shows which stimuli was identified as the "right one", thus proving the precision of senses.#
 
-. How do we know that generalization in classical conditioning can be based on the meaning of a stimulus, not just on its physical characteristics?
-** [hiddenAnswer]#Bar.#
+. How do we know that *generalization* in classical conditioning can be based on the *meaning* of a stimulus, not just on its *physical characteristics*?
+** [hiddenAnswer]#Subjective similarity is an index for generalization as shown in the experiment where people were given lemon juice in their mouths while given words like "style, urn, freeze, surf", and when presented similar words like "fashion, vase, chill, wave" (similar meaning) they salivated even more than with "stile, earn, frieze, serf" (similar physical).#
 
-. What were the characteristics of early, North American behaviorism?
-Why were Pavlov’s findings on conditioning particularly appealing to behaviourists?
-** [hiddenAnswer]#Bar.#
+. (a) What were the characteristics of early North American *behaviorism*?
+(b) Why were *Pavlov*’s findings on conditioning particularly *appealing* to behaviourists?
+** [hiddenAnswer]#(a) Focused on observables (environment/stimuli and reactions/responses, rather mental entities (which can't be observed). (b) Pavlov provided the foundation of observable behavior, through showing that learning can be objectively studied through stimulus-response.#
 
-. How did Pavlov’s S-S theory of classical conditioning differ from Watson’s S-R theory?
-How does an experiment involving habituation of the unconditioned stimulus support the S-S theory?
-** [hiddenAnswer]#Bar.#
+. (a) How did Pavlov’s S-S theory of classical conditioning differ from Watson’s S-R theory?
+(b) How does an experiment involving habituation of the unconditioned stimulus support the S-S theory?
+** [hiddenAnswer]#Watson claimed that a conditioned stimulus elicits a conditioned response (S-R), a direct connection.
+Whereas Pavlov claimed that there is an intermediate mental representation of a stimulus (bell triggers idea of food).#
 
-. How does the cognitive construct of expectancy help explain the ways in which conditioned responses differ from unconditioned responses?
-** [hiddenAnswer]#Bar.#
+. How does the cognitive construct of *expectancy* help explain the ways in which conditioned differ from unconditioned responses?
+** [hiddenAnswer]#The mental construct of expecting the unconditioned stimulus ("there will be food soon most likely") is the thing we respond to, rather the stimulus itself.
+E.g. the conditioned is salivating, tail wagging, whereas unconditioned is salivating, chewing and swallowing.
+Conditioning is not just a stupid process, but an a-priori, built-in neuronal, automatic information seeking one, building up logical and perceptual relations.#
 
-. What are three conditions in which the pairing of a new stimulus with an unconditioned stimulus does not result in classical conditioning?
-How do these observations support the idea that classical conditioning is a process of learning to predict the onset of the unconditioned stimulus?
-** [hiddenAnswer]#Bar.#
+. (a) What are three conditions in which the pairing of a new stimulus with an unconditioned stimulus does not result in classical conditioning? (b) How do these observations support the idea that classical conditioning is a process of learning to predict the onset of the unconditioned stimulus?
+** [hiddenAnswer]#(a) Conditioned comes right after unconditioned stimulus.
+The ratio is too low between pairing and non-pairing.
+If there is another stimulus already, called then "blocking effect". (b) All three classes include the concept of time and probability, automatic computations for expectation/prediction.
+See: good, poor and redundant predictor.#
 
-. How did Watson demonstrate that the emotion of fear can be conditioned?
-** [hiddenAnswer]#Bar.#
+. How did Watson demonstrate that the emotion of *fear* can be *conditioned*?
+** [hiddenAnswer]#By the most famous, yet ethically doubtable, experiment called "Little Albert".
+Whenever he was presented a furry object, they would sound a big noise (banging on a metal stick), until he was afraid to get even close to any furry object (rat, rabbit, teddy).#
 
-. How can the appetizer effect and sudden cravings for specific foods be explained in terms of classical conditioning?
-** [hiddenAnswer]#Bar.#
+. How can the appetizer effect and *sudden cravings* for specific foods be explained in terms of classical conditioning?
+** [hiddenAnswer]#Appetizer effects through dinner bell, clock, smell of food induces a state of hunger: digestive juices, hormones, and so on.
+Sudden cravings occur by pairing through sounds (jingles) or symbols (golden McDonald's arch).#
 
-. How has sexual arousal been conditioned in humans and other animals?
-What is the evidence, from experiments with nonhuman animals, that such conditioning promotes success in reproduction?
-** [hiddenAnswer]#Bar.#
+. (a) How has sexual arousal been conditioned in humans and other animals? (b) What is the evidence, from experiments with nonhuman animals, that such conditioning promotes success in reproduction?
+** [hiddenAnswer]#(a) By showing porn and using vibrators, and pairing them with neutral stimulus, like pictures of pennies, it was shown that sexual arousal happens, by measuring penile erection and vaginal blood flow increase. (b) Presenting a female would increase sperm production and thus ejaculation afterwards, increasing offspring.#
 
 . Why is conditioned response to a drug-related stimulus often the opposite of the direct effect of the drug?
-** [hiddenAnswer]#Bar.#
+** [hiddenAnswer]#Because of a reflexive, compensatory reaction of the body, to counteract the direct effect of the drug, and restore normal bodily state.
+Counteract even before it happened.#
 
-. How does classical conditioning contribute to the development of drug tolerance?
-Why is it dangerous for a drug addict to take his or her usual drug dose in an unusual environment?
-** [hiddenAnswer]#Bar.#
+. (a) How does classical conditioning contribute to the development of drug tolerance? (b) Why is it dangerous for a drug addict to take his or her usual drug dose in an unusual environment?
+** [hiddenAnswer]#(a) Again the compensatory reaction, counteracting the direct effect, effectively building up tolerance, through conditioning. (b) Because the compensatory does not happen.
+The usual location creates expectation, thus the body can prepare, but in an unusual location, the body won't prepare and will not be able to deal with the "regular" dose.#
 
 . How does classical conditioning help explain drug relapse after an addict returns home from a treatment center?
-** [hiddenAnswer]#Bar.#
+** [hiddenAnswer]#A treatment center lacks the cues they are usually exposed to when at home, thus when at home, they start to take the drug again.
+Interesting, when American soldiers got heroin addicted in Vietnam, they weren't anymore when they were back home.#
 
-. How did Thorndike train cats to escape from a puzzle box?
-How did this research contribute to Thorndike’s formulation of the law of effect?
-** [hiddenAnswer]#Bar.#
+. (a) How did Thorndike train cats to escape from a *puzzle box*? (b) How did this research contribute to Thorndike’s formulation of the *law of effect*?
+** [hiddenAnswer]#(a) By putting food outside of the box to a food deprived cat, with an openable door through stepping on a tab. (b) It showed that once put in a situation, acting in a specific way leading to a desirable outcome, that behavior will be strengthened and more likely to reoccur the next time when being in the same situation.#
 
-. How did Skinner’s method for studying learning differ from Thorndike’s, and why did he prefer the term reinforcement to Thorndike’s satisfaction?
-** [hiddenAnswer]#Bar.#
+. (a) How did Skinner’s method for studying learning differ from Thorndike’s, and (b) why did he prefer the term reinforcement to Thorndike’s satisfaction?
+** [hiddenAnswer]#(a) Skinner boxes were superior, as the animal stayed inside the box, whereas with Thorndike's puzzle boxes, the animal had to be put in after it solved the puzzle.
+Additionally, Skinner's vocabulary was more sophisticated as he coined many new terms. (b) As reinforcer has no assumptions about happenings in the mind (no good/bad judgement), over satisfaction or reward.#
 
-. How do we know that people can be conditioned to make an operant response without awareness of the conditioning process?
-How is this relevant for understanding how people acquire motor skills?
-** [hiddenAnswer]#Bar.#
+. (a) How do we know that people can be *conditioned* to make an operant response *without awareness* of the conditioning process? (b) How is this relevant for understanding how people acquire *motor skills*?
+** [hiddenAnswer]#(a) Because of experiments, such as people hearing static over music, and be thumb twitching they could stop the static noise, but when being asked, they wouldn't be able to explain doing this. (b) It happens to all of us, for example when learning riding the bicyle, we also don't know exactly how it works, still we can do it.
+Or the neophyte carpenter, after hours of practicing hammering said: "_The nails you're giving me now don't bend as easily as the ones you were giving me before._"#
 
 . How can we use operant conditioning to get an animal to do something that it currently doesn’t do?
-** [hiddenAnswer]#Bar.#
+** [hiddenAnswer]#By using *shaping*, reinforcing step-by-step getting closer to the desired response until it finally occurs.#
 
 . In what ways is extinction in operant conditioning similar to extinction in classical conditioning?
-** [hiddenAnswer]#Bar.#
+** [hiddenAnswer]#In both there is no true unlearning, and the phenomena of spontaneous recovery can occur.#
 
-. How do the four types of partial-reinforcements schedules differ from one another, and why do responses generally occur faster to ratio schedules than to interval schedules?
-** [hiddenAnswer]#Bar.#
+. (a) How do the four types of partial-reinforcements *schedules* differ from one another, and (b) why do responses generally occur *faster* to *ratio* schedules than to interval schedules?
+** [hiddenAnswer]#(a) Fixed-ratio: Every n-th response.
+Variable-ratio: Random n-th response.
+Fixed-interval: Fixed n-th time-unit.
+Variable-interval: Random n-th time-unit.
+Variable schedules are not truly random, but rather are around an unpredictable average. (b) Ratio schedules can be affected by the subject, they have an *influence*, thus leading a more rapid response, thus more addictive.#
 
 . How do variable-ratio and variable-interval schedules produce behaviour that is highly resistant to extinction?
-** [hiddenAnswer]#Bar.#
+** [hiddenAnswer]#When reward drops abruptly, there will be a burst and then they quit.
+But if slowly lower the variability, there will be hundreds attempts before quitting.
+They learned to be persistent.#
 
 . How does negative reinforcement differ from positive reinforcement?
-** [hiddenAnswer]#Bar.#
+** [hiddenAnswer]#Negative: Stimulus removed (shock turned off).
+Positive: Stimulus presented (food given).#
 
-. How does punishment differ from reinforcement, and how do the two kinds of punishment parallel the two kinds of reinforcement?
-** [hiddenAnswer]#Bar.#
+. (a) How does punishment differ from reinforcement, and (b) how do the two kinds of punishment parallel the two kinds of reinforcement?
+** [hiddenAnswer]#(a) Punishment decreases likelihood of a response. (b) They are parallel as stimulus are presented/removed the same way, but just pleasant and unpleasant are oppositional (food given VS shock on. shock off VS remove food)#
 
 . How can an animal be trained to produce an operant response only when a specific cue is present?
-** [hiddenAnswer]#Bar.#
+** [hiddenAnswer]#By using discrimination training, which uses a discriminative stimulus (which gets rid of generalization).
+E.g. only when a tone sounds, the rat will get food.#
 
 . How was discrimination training used to demonstrate that pigeons understand the concept of a tree?
-** [hiddenAnswer]#Bar.#
+** [hiddenAnswer]#By pecking a key for grain whenever a picture of a tree was shown.
+They even got it right when it was not green, or had no leaves on it.
+They didn't peck when it was only a bunch of leaves for example.#
 
 . Why might a period of reward lead to a subsequent decline in response rate when the reward is no longer available?
-** [hiddenAnswer]#Bar.#
+** [hiddenAnswer]#Because we do it for the reward, rather for the sake of doing it.
+So reward gone, there is no motivation in doing it.
+Also called: Overjustification effect.#
 
 . How are Skinner’s techniques of operant conditioning being used to deal with problem behaviours?
 ** [hiddenAnswer]#Bar.#
@@ -139,11 +159,11 @@ How do these differences make sense in terms of the function of such learning?
 
 == Think Critically
 
-. Foo?
+. Can research on conditioning using rats and pigeons as subjects really tell us anything about how humans learn?
+Why, or why not?
 ** [hiddenAnswer]#Bar.#
 
-. Foo?
-** [hiddenAnswer]#Bar.#
-
-. Foo?
+. Is play "childish" and essentially useless other than for keeping children amused?
+Modenr schools are increasingly reducing opportunities to play during the day.
+From an educational perspective, why might this be a good or not so good thing?
 ** [hiddenAnswer]#Bar.#

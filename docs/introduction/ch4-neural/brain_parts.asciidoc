@@ -102,6 +102,10 @@ image::brain_homunculus.png[Homunculus,600,100]
 * *Wernicke's area*: Speech recognization; close to ear
 * *Basal Ganglia*: Nerve clusters around Thalamus; initiating/integrating movements (see Parkinson's)
 
+// TODO See Chapter 4:
+// Arcuate Nucelus: Hunger
+// Suprachiasmatic Nucelus: sleep
+
 == Resources
 
 .YouTube Video: "Limbic System" by Robert Sapolsky, Stanford University
