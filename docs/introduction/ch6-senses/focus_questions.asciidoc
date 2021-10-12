@@ -86,7 +86,7 @@ Also meditating is partly based on release of endorphins.#
 
 . What are the *functions* of the outer *ear*, middle ear, and inner ear?
 ** [hiddenAnswer]#Outer: Receive (funnel for sound waves) and transport (inwards).
-Middle: Amplify (by increase pressure o fsound waves on inner ear).
+Middle: Amplify (by increase pressure of sound waves on inner ear).
 Inner: Transduction ("translate from physical to electrical").#
 
 . How does *transduction* occur in the inner *ear*?

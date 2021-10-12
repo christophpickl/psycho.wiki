@@ -57,6 +57,8 @@ image::brain_hindbrain.png[Hindbrain,300,100]
 
 . *Reticular Formation*: A gate keeper, allowing stimulus/messages go forward/block through brain stem; e.g. stimulation of sleep/arousal
 . *Substantia nigra*: for reward/movement
+. *Colliculi*: Superior and inferior part
+. *PAG*: Peri-Aqueductal Gray, a neural center in the midbrain for pain inhibition.
 
 === Forebrain
 
@@ -71,7 +73,7 @@ image::brain_forebrain.png[Lobes,500,100]
 . *Hypothalamus*: motivation/emotion (aggression); regulate basic biological needs (eat/drink, sleep, sex, body temperature); controls hormones, metabolism
 .. *Nucleus Accumbens*: Motivationally-relevant stimuli (reward; limbic-motor interface); function still not fully understood
 . *Pituitary Gland*: The "master gland" (organizing others), store/release (hypothalamus) and produce hormones (ant./post.)
-. *Limbic System*: satisfy desires/urges, motivation; co-ordinate behavior/actions according hypothalamus; memory
+. *Limbic System*: satisfy desires/urges, motivation; co-ordinate behavior/actions according hypothalamus; memory (formerly known as "rhinencephalon", meaning "nose brain")
 .. *Thalamus*: "switchboard / relay center", organizing incoming sensory inputs and sends to specific brain areas
 .. *Amygdala*: motivation, emotional response (aggression, fear; alarm); almond shaped
 .. *Hippocampus*: store/retrieve memories; learning 🦛

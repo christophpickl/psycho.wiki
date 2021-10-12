@@ -115,55 +115,73 @@ They didn't peck when it was only a bunch of leaves for example.#
 So reward gone, there is no motivation in doing it.
 Also called: Overjustification effect.#
 
-. How are Skinner’s techniques of operant conditioning being used to deal with problem behaviours?
-** [hiddenAnswer]#Bar.#
+. How are Skinner’s techniques of operant conditioning being used to deal with *problem behaviours*?
+** [hiddenAnswer]#Using "Applied behavior analysis", where desired target behavior is defined, and by successive approximations behavior is changed, by giving praise for marginal amount of improvement and removing reinforcement for disruptive behavior.
+Secondly via a "token economy", rewarding with an internal currency which can be exchanged for things like product or privileges, which is often used with autism and ADHD (intellectual impairments).#
 
-. What is Groos's theory about the evolutionary function of animals' play, and what are five lines of evidence supporting that theory?
-** [hiddenAnswer]#Bar.#
+. (a) What is Groos's theory about the evolutionary function of animals' play, and (b) what are five lines of evidence supporting that theory?
+** [hiddenAnswer]#(a) To practice instincts. (b) Young play more than older, they ones need more play more, play more at skills most needed, repetition, and it's challenging#
 
-. How does exploration differ from play in its evolutionary function?
-** [hiddenAnswer]#Bar.#
+. How does *exploration* differ from *play* in its evolutionary function?
+** [hiddenAnswer]#Play is learning it do it (skill), exploration (curiosity) is learning about it (information).#
 
-. How do rats explore a novel environment?
-How did Tolman and subsequent researchers show that rats learn useful information in their exploration?
-** [hiddenAnswer]#Bar.#
+. (a) How do rats explore a novel environment? (b) How did Tolman and subsequent researchers show that rats learn useful information in their exploration?
+** [hiddenAnswer]#(a) By balancing fear and curiosity, once safe, they start "patrolling" to see whether something has changed. (b) Rats learn the pathways of a maze, which could be showed by experiments on averrage errors in a maze.#
 
-. How does observation of skilled performers help animals learn new operant tasks?
-How does imitation differ from stimulus enhancement, goal enhancement, and emulation?
-** [hiddenAnswer]#Bar.#
+. (a) How does observation of skilled performers help animals learn new operant tasks? (b) How does imitation differ from stimulus enhancement, goal enhancement, and emulation?
+** [hiddenAnswer]#(a) By mapping observed action onto one's own movement control system. (b) To imitate, one must observe, remember, (exactly) reproduce; which is (likely) only done by humans.
+Animals rather emulate (skipping irrelevant tasks).
+"Stimulus enhancement" increased attractiveness of objects (lever).
+"Goal enhancement" increased drive to obtain rewards (food).#
 
 . What is evidence that chimpanzees transmit cultural traditions from generation to generation?
-** [hiddenAnswer]#Bar.#
+** [hiddenAnswer]#Tool design and mating displays are specific to groups, seem arise from cultural tradition, rather environmental.#
 
-. What are two ways in which food-aversion learning differs from typical examples of classical conditioning?
-How do these differences make sense in terms of the function of such learning?
-** [hiddenAnswer]#Bar.#
+. (a) What are two ways in which food-aversion learning differs from typical examples of classical conditioning? (b) How do these differences make sense in terms of the function of such learning?
+** [hiddenAnswer]#(a) With food-aversion the effect can be much longer delayed (hours, days), rather than with classical conditioning (seconds).
+For classical conditioning the stimuli will be simply the same, whereas with food-aversion the stimuli can be slightly different (looks don't matter, rather taste/smell, indicating chemical components). (b) Food poisoning kicks in delayed, so immediate conditioning (like in classical) won't "build a bridge" (connection/association).
+It has to be specific, otherwise we would miss out many other foods (overdoing aversion).#
 
 . How has flavor-preference learning been demonstrated in humans?
-** [hiddenAnswer]#Bar.#
+** [hiddenAnswer]#The experiment where two groups were given two equally tasty foods, but the one was higher in calorie and were rated up over them, whereas the other lower calorie food was same/lower rating over time.#
 
 . How do rats and people learn food preferences by attending to others of their kind?
-** [hiddenAnswer]#Bar.#
+** [hiddenAnswer]#Rats sniff at the mouths of other rats to figure out what they ate.
+Humans don't learn by smelling breath, but by observing what others eat.
+And even when still in the womb, we get preferences in diet (experiment with anise consuming mothers).#
 
 . In sum, what has natural selection imparted to young omnivores about food selection?
-** [hiddenAnswer]#Bar.#
+** [hiddenAnswer]#Eat what elders eat (observational learning).
+Remember food's taste/smell (associative learning).
+Teaches out how to learn what to eat (not directly what to eat).#
 
 . What is some evidence that people and monkeys are biologically predisposed to learn to fear some things more easily than other things?
-** [hiddenAnswer]#Bar.#
+** [hiddenAnswer]#People are more likely to fear a snake rather than a gun.
+Monkeys watching movie clips of other monkeys being afraid of snakes, they got afraid of (toy/real) snakes, but the same did NOT happen with flowers or rabbits.#
 
-. What aspects of a young fowl’s ability to follow its mother depend on learning, and how is that learning guided by inborn biases?
-** [hiddenAnswer]#Bar.#
+. (a) What aspects of a young fowl’s (bird, chicken, goose) ability to follow its mother depend on learning, and (b) how is that learning guided by inborn biases?
+** [hiddenAnswer]#(a) It involves on experience, as with exposing animals still in eggs to sounds, after they hatch, they will approach the loudspeaker where the sound comes from, otherwise go randomly to a loudspeaker. (b) Because of imprinting (to stamp in learning), the first thing they see (within the critical period), they will see it as the mother.
+Reason is, they can walk right after birth, and easily get lost, thus important to stick with the mother.
+They will also more likely follow something that looks more similar to them (characteristics typical of a mother bird of the species).#
 
-. What is the Westermarck effect, and what evidence is there that it is based on early cohabitation?
-** [hiddenAnswer]#Bar.#
+. (a) What is the Westermarck effect, and (b) what evidence is there that it is based on early cohabitation?
+** [hiddenAnswer]#(a) Children, acrosss all cultures, who were raised in the same household, rarely ever marry.
+Early familiarity leads to lack of sexual attraction (incest inhibition effect). (b) In kibbutzim, boys and girls are raised together which don't share blood, and they rarely engage in sexual intercourse when they grow older.
+PS: Sexual imprinting: Early experiences influence sexual preferences.
+#
 
 == Think Critically
 
 . Can research on conditioning using rats and pigeons as subjects really tell us anything about how humans learn?
 Why, or why not?
-** [hiddenAnswer]#Bar.#
+** [hiddenAnswer]#Yes, because rats are genetically very similar to us.
+They are also mammals, thus analogous to us.
+No, because humans are way more complex beings, and even their brains are different.
+Even among people there are substantial differences.
+Speaking of college students and WEIRD, representativity.
+We always talk about indications, probability, never certainty.#
 
-. Is play "childish" and essentially useless other than for keeping children amused?
-Modenr schools are increasingly reducing opportunities to play during the day.
+. (a) Is play "childish" and essentially useless other than for keeping children amused? (b) Modern schools are increasingly reducing opportunities to play during the day.
 From an educational perspective, why might this be a good or not so good thing?
-** [hiddenAnswer]#Bar.#
+** [hiddenAnswer]#(a) Clear no, as we learn by playing, we practice in a safe way, like play fight to prepare for later real fights. (b) Not so good, as play increases motivations, preferrably intrinsic motivation (overjustification).
+Also play helps children interact with each other.#

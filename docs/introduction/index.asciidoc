@@ -2,6 +2,8 @@
 
 For a general introduction text, read through the link:lecture_introduction.html[lecture introduction] based on the university's pages.
 
+Sample link:exams.html[exams] can be mostly found in Dutch.
+
 == Book
 
 [#id-introduction-book]
