@@ -6,6 +6,6 @@ Subpages::
 * link:focus_questions.html[Focus Questions]
 // TODO prepared, unprepared, contraprepared
 
-//.Mindmap of chapter 8 (link:https://app.wisemapping.com/c/maps/1209469/edit[Source])
-//[link=mindmap.png]
-//image::mindmap.png[Mind Map,100%,100]
+.Mindmap of chapter 8 (link:https://app.wisemapping.com/c/maps/1209469/edit[Source])
+[link=mindmap.png]
+image::mindmap.png[Mind Map,100%,100]

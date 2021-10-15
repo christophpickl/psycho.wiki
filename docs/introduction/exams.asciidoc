@@ -5,6 +5,7 @@
 == Oefenententamen (Dutch)
 
 * link:exams/oefenententamen_1a.html[Deel Ia]
-* Deel Ib
+* link:exams/oefenententamen_1b.html[Deel Ib]
 * Deel IIa
 * Deel IIb
+* Leiden

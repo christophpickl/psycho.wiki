@@ -1,0 +1,138 @@
+= Oefenententamen Leiden 2018
+
+// I got wrong:
+// * 10 (c)
+// * 15 (a)
+// * 18 (b) ... not dutch properly read
+
+. In zijn dualistische filosofie ging Descartes er van uit dat gedrag dat mensen en dieren gemeenschappelijk hebben (zoals het zich kunnen bewegen) veroorzaakt moet zijn door \\__ en niet door __.
+.. De spieren; de zintuigen.
+.. Het lichaam; de ziel ("soul").
+.. De zintuigen; de spieren.
+.. De ziel ("soul"); het lichaam.
+** [hiddenAnswer]#.#
+. De ideeën van Thomas Hobbes droegen bij aan het ontwikkelen van een filosofie die bekend staat als het empirisme.
+Bij het empirisme staat de volgende gedachte centraal:
+.. Elementaire ideeën zijn aangeboren en hoeven niet verworven te worden door ervaringen.
+.. Alle menselijke kennis komt uiteindelijk voort uit zintuigelijke waarneming ("sensory experience").
+.. De waarneembare handelingen van mensen en dieren moeten worden bestudeerd, niet de zintuigelijke waarneming ("sensory experience").
+.. Er kan geen relatie gelegd worden tussen het menselijk denken en menselijke ervaringen.
+** [hiddenAnswer]#.#
+. Menselijk gedrag kan binnen de psychologie vanuit verschillende perspectieven worden bestudeerd.
+Een psychologe die in haar onderzoek naar seksuele jaloezie de nadruk legt op de rol van onze overtuigingen ("beliefs") en interpretaties heeft blijkbaar gekozen voor een ...
+.. Genetische benadering
+.. Neuronale benadering
+.. Cognitief-psychologische benadering
+.. Ontwikkelings-psychologische benadering
+** [hiddenAnswer]#.#
+. Welke filosofie kan worden gezien als tegengesteld ("opposite") aan het empirisme ("Empiricism")?
+.. Het dualisme.
+.. Het nativisme.
+.. Het materialisme.
+.. Het expirisme.
+** [hiddenAnswer]#.#
+. Op een basisschool worden kinderen getest op hun sociale vaardigheid en worden vragen gesteld over hun vrijetijdsbesteding.
+Uit het onderzoek blijkt dat kinderen die veel naar soaps kijken sociaal vaardiger zijn dan kinderen die dat minder doen.
+De onderzoekers doen de aanbeveling om kinderen meer naar soaps te laten kijken om hun sociale vaardigheden te stimuleren.
+Deze aanbeveling is \\__ omdat het hier gaat om __ onderzoek.
+.. gerechtvaardigd; experimenteel.
+.. gerechtvaardigd; correlationeel
+.. niet gerechtvaardigd; experimenteel
+.. niet gerechtvaardigd; correlationeel
+** [hiddenAnswer]#.#
+. "Scepticisme" betekent in de wetenschap:
+.. het weigeren een theorie te geloven die in tegenspraak is met gegevens uit eerder onderzoek.
+.. het zoeken naar alternatieve verklaringen en bewijzen die een theorie kunnen weerleggen, zelfs als het om je eigen theorie gaat.
+.. zorgvuldig observeren en het accuraat vastleggen van gegevens.
+.. geen persoonlijke vooroordeel ("biases") of overtuigingen hebben.
+** [hiddenAnswer]#.#
+. Wanneer de genetische invloed op een bepaald kenmerk is toe te schrijven aan het gecombineerde effect van een groot aantal genen, dan noemen we die eigenschap ...
+.. dominant.
+.. recessief.
+.. heterozygoot.
+.. polygeen.
+** [hiddenAnswer]#.#
+. Als een soort "shorthand" (verkorte notatie) spreken onderzoekers soms over genen "voor" artistieke aanleg of over genen "voor" intelligentie.
+Wat ze dan bedoelen is dat:
+.. die genen van invloed zijn op de fysiologische processen die bijdragen aan artistieke of intellectuele vaardigheden.
+.. die genen die vaardigheden direct veroorzaken.
+.. deze vaardigheden niet worden beïnvloed door de omgeving.
+.. in de evolutie deze vaardigheden de kans op overleving hebben verhoogd.
+** [hiddenAnswer]#.#
+. De opvatting dat gedrag wordt bepaald door de genen en nauwelijks te beïnvloeden is door de directe omgeving en de culturele achtergrond wordt door Gray de __ genoemd.
+.. deterministic fallacy
+.. naturalistic fallacy
+.. hindsight fallacy
+.. panglossian fallacy
+** [hiddenAnswer]#.#
+. Stel dat er een zeldzaam recessief gen (n) bestaat, dat als het tot uiting komt een ernstige afwijking veroorzaakt.
+Het veel vaker voorkomende allel (N) is dominant.
+Hoeveel procent kans heeft een kind met een (Nn) ouder en een (NN) ouder om het zeldzame gen te krijgen?
+.. 100 procent.
+.. 50 procent.
+.. 25 procent.
+.. 0 procent.
+** [hiddenAnswer]#.#
+. Duidelijke altruïstische handelingen waarbij niet-familieleden net zo vaak geholpen worden als familieleden kunnen het best verklaard worden door ...
+.. de kin selection theorie.
+.. de reciprocity theorie.
+.. zowel de kin selection als de reciprocity theorie.
+.. het sociaal Darwinisme.
+** [hiddenAnswer]#.#
+. Waarin vertoont de __Law of effect__ van Thorndike gelijkenis met de idee van natuurlijke selectie uit de evolutietheorie?
+.. Beide impliceren dat soorten fysieke veranderingen kunnen ondergaan.
+.. Beide impliceren dat alleen de gedragingen met gunstige consequenties blijven voortbestaan.
+.. Beide verwerpen het model van klassiek conditioneren.
+.. Zowel a, b als c zijn juist.
+** [hiddenAnswer]#.#
+. De techniek binnen de klassieke en operante conditionering die gebruikt wordt om de zintuigelijke vermogens van een dier (bijvoorbeeld het al dan niet kunnen onderscheiden van twee kleuren) te bestuderen, heet:
+.. shaping.
+.. uitdoving (extinction).
+.. generalisatie.
+.. discrimination training.
+** [hiddenAnswer]#.#
+. Een verlegen persoon heeft erin toegestemd om gedag te zeggen tegen tien mensen die hij gedurende de dag tegenkomt.
+Als deze begroetingen beantwoord worden met vriendelijke reacties is de verlegen persoon meer geneigd om in de toekomst iemand te begroeten.
+Deze procedure is een therapeutisch gebruik van:
+.. habituatie.
+.. klassieke conditionering.
+.. operante conditionering.
+.. observationeel leren.
+** [hiddenAnswer]#.#
+. Één mogelijke interpretatie van Pavlov's experimenten met honden is, dat de honden leerden dat ze na de geconditioneerde stimulus (conditioned stimulus) voedsel konden verwachten, en dat deze verwachting (expectation) vervolgens tot het speekselen leidde.
+Deze interpretatie past het best in welke benadering van leren?
+.. Watson's traditionele S-R (stimulus-respons) benadering.
+.. De cognitief-psychologische benadering.
+.. De ecologische benadering.
+.. De operante-conditionerings benadering.
+** [hiddenAnswer]#.#
+. Neurotransmitters ...
+.. dragen een actiepotentiaal van de dendriet via het cellichaam over op het axon.
+.. beïnvloeden de snelheid waarmee de actiepotentiaal zich langs het axon voortbeweegt.
+.. dragen de zenuwimpuls vanuit de eindknopen (terminal buttons) via de synaptische spleet (synaptic cleft) over op de dendriet van een andere zenuwcel.
+.. zijn chemische boodschappers die via het bloed specifieke hersengebieden activeren.
+** [hiddenAnswer]#.#
+. QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. QQQ
+.. AAA
+** [hiddenAnswer]#.#

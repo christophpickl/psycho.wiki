@@ -6,6 +6,7 @@ A list of some people good to know in the area of psychology:
 
 * Adler, Alfred
 * link:broca-paul.html[Broca, Paul]
+* Chomsky
 * Darwin, Charles
 * link:descartes-rene.html[Descartes, Rene]
 * Frankl, Viktor
