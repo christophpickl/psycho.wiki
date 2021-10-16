@@ -12,9 +12,9 @@ image::broca-paul.png[Paul Broca,200,100]
 
 == Achievements
 
-* Region of the (usually left) frontal lobe is called after him, the link:https://en.wikipedia.org/wiki/Broca%27s_area[Broca's area], which is responsible for speech production.
+* Contributed coming up with the concept of link:/introduction/ch1-background/index.html#sec-brain_function_localization[localization of function in the brain]
+* Region of the (usually left) frontal lobe is called after him, the Broca's area, which is responsible for speech production.
 ** Published evidence that injury to specific brain areas in the left hemisphere will lead to loss of ability to speak (_Broca's/expressive aphasia_), but not to other mental abilities.
-Important for the concept of: "_localization of function in the brain_".
 
 == Links
 

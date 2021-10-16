@@ -1,6 +1,5 @@
 = Chapter 1 - Introduction
 
-//* people back-reference here
 //* incorporate mindmap
 //* incorporate focus-questions
 //* check all for typos
@@ -37,10 +36,10 @@ By Franz Joseph Gall.
 - link:/people/darwin-charles.html[Charles Darwin]: Humans are part of the natural world and can be understood through the methods of science.
 - link:/people/descartes-rene.html[Rene Descartes]: His version of dualism prepared psychology as a science, by attributing many processes to the material human body, away from the soul.
 - link:/people/hobbes-thomas.html[Thomas Hobbes]: With his "materialism", he was even going further than Descartes, stating everything is physical.
-- link:/people/hume-david.html[David Hume]:
+- link:/people/hume-david.html[David Hume]: One of the british empiricist
 - link:/people/kant-immanuel.html[Immanuel Kant]: In "nativist philosophy" a priori is distinct from a posteriori knowledge
-- link:/people/locke-john.html[John Locke]: Tabula Rasa
-- link:/people/pavlov-ivan.html[Ivan Pavlov]:
+- link:/people/locke-john.html[John Locke]: One of the british empiricist; Known for his "Tabula Rasa" idea
+- link:/people/pavlov-ivan.html[Ivan Pavlov]: Started with the localization of function in the brain.
 - link:/people/wundt-wilhelm.html[Wilhelm Wundt]: Formally started psychology 1879 as a scientific discipline.
 
 == Definitions
@@ -71,7 +70,7 @@ The 3 fundamental ideas on causation of behavior are:
 . *Evolution* produces the body's machinery, which produces behavior and mental experiences.
 ** Natural selection, survival/reproduction, function of behavior
 
-[#id-dualism]
+[#sec-dualism]
 == Dualism
 
 * Definition:
@@ -94,6 +93,7 @@ The 3 fundamental ideas on causation of behavior are:
 ** Philosophical: How can the body follow natural laws, yet be moved by a soul which does not?
 ** Psychological: Thought (and behavior guided by it) are the products by a willful soul, thus cannot be scientifically studied.
 
+[#sec-materialism]
 == Materialism
 
 * English philosopher link:/people/hobbes-thomas.html[Thomas Hobbes] was going even further.
@@ -124,6 +124,7 @@ image::humanoid_clock.jpg[Humanoid Clock,200,100]
 * Reflexology: All human behavior is determined by (complex) reflexes, stimulated by the environment.
 ** By russian physiologist I. M. Sechenov, who later inspired link:/people/pavlov-ivan.html[Pavlov]'s work.
 
+[#sec-brain_function_localization]
 == Brain Function Localization
 
 * 19th century another advance in physiology: Specific brain parts serve specific functions.
@@ -136,10 +137,11 @@ A pseudoscience called "Phrenology"
 .An extreme: *Phrenology*, claiming identify personality based on skull surface.
 image::phrenology_localization.jpg[Phrenology,300,100]
 
+[#sec-empiricism]
 == Empiricism
 
-* 17th century in England, the school of thought of "British empiricism" emerged by the materialist philosophy.
-* Represented by link:/people/locke-john.html[John Locke] as well as John Stuart Mill (utilitarianism).
+* 17th century in England, the school of thought of *British empiricism* emerged by the materialist philosophy.
+* Represented by link:/people/locke-john.html[John Locke], link:/people/hume-david.html[David Hume], link:/people/hobbes-thomas.html[Thomas Hobbes], Francis Bacon as well as John Stuart Mill (utilitarianism).
 * It states: All knowledge and thought are derived from sensory experience.
 ** The concept of *Association by Contiguity* (initially by Aristotle) states that: Two events contiguously (same, or right after) will be associated (bound together) in the mind, thus in the future, when one event occurs the other will be provoked.
 * A child's mind is blank ("_tabula rasa_"), and experience writes on it, fills the blank slate.
@@ -170,6 +172,7 @@ We can identify 9 level of causal analysis (they complement and integrate each o
 
 Other specialities can be grouped by topic (rather level of analysis), like: Sensory psychology, psychology of motivation, personality psychology, abnormal psychology, et cetera.
 
+[#sec-scientific_revolution]
 == Scientific Revolution
 
 It all began in ancient Greece:

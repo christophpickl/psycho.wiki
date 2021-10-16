@@ -13,5 +13,9 @@ image::wundt-wilhelm.png[Wilhelm Wundt,200,100]
 
 == Achievements
 
-* Founder of modern psychology as a recognized science
-* Opened first university-based psychology laboratory 1879 in Leipzig
+* Founder of modern psychology as a link:/introduction/ch1-background/index.html#sec-scientific_revolution[recognized science]
+** Opened first university-based psychology laboratory 1879 in Leipzig
+
+== Links
+
+* https://en.wikipedia.org/wiki/Wilhelm_Wundt

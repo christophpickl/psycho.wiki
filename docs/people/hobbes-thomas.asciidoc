@@ -1,15 +1,21 @@
 = Thomas Hobbes
 
-[#img-freud]
+[#img-hobbes]
 .Thomas Hobbes himself
 [link=https://en.wikipedia.org/wiki/Thomas_Hobbes]
 image::hobbes-thomas.png[Thomas Hobbes,200,100]
 
 == Facts
 
-* Life: 1588-1679, England
-* Occupation: Philosopher
+* 1588-1679
+* English philosopher
 
 == Achievements
 
-* Came up with the philosophical theory of *materialism*, in extension to link:/people/descartes-rene.html[Descartes]' materialism.
+* Main part in link:/introduction/ch1-background/index.html#sec-empiricism[British empiricism]
+* Came up with the philosophical theory of link:/introduction/ch1-background/index.html#sec-materialism[materialism]
+** An extension to link:/people/descartes-rene.html[Descartes]' dualism
+
+== Links
+
+* https://en.wikipedia.org/wiki/Thomas_Hobbes
