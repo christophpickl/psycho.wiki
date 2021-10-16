@@ -8,3 +8,10 @@ Subpages::
 .Mindmap of chapter 5 (link:https://app.wisemapping.com/c/maps/1209160/edit[Source])
 [link=mindmap.png]
 image::mindmap.png[Mind Map,100%,100]
+
+== Drives
+
+=== Sleep
+
+.Brain Waves
+image::brain_waves.jpg[Brain Waves,500,100]

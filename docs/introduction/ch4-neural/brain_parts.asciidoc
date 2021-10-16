@@ -78,6 +78,9 @@ image::brain_forebrain.png[Lobes,500,100]
 .. *Amygdala*: motivation, emotional response (aggression, fear; alarm); almond shaped
 .. *Hippocampus*: store/retrieve memories; learning 🦛
 
+.Primary Motor/Sensory Area.
+image::brain_primary_areas.jpg[Primary Areas,500,100]
+
 == Lobes
 
 .The four lobes of the brain.

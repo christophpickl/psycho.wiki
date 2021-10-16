@@ -1,8 +1,9 @@
 Per Summary:
 
+* set raw structure by mindmap
 * keywords
 * keypeople
-* people back-reference here
+* people add content + back-reference here
 * pictures
-* incorporate mindmap
 * incorporate focus-questions
+* check all for typos

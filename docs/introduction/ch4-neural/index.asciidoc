@@ -2,18 +2,31 @@
 
 Subpages::
 
-* link:cheatsheet.html[Cheatsheet]
 * link:focus_questions.html[Focus Questions]
+* link:brain_parts.html[Brain Parts]
+* link:neurotransmitters.html[Neurotransmitters]
 
 .Mindmap of chapter 4 (link:https://app.wisemapping.com/c/maps/1207611/edit[Source])
 [link=mindmap.png]
 image::mindmap.png[Mind Map,100%,100]
 
+== Keywords
 
-Additional Resources::
+- TODO
 
-* link:brain_parts.html[Brain Parts]
-* link:neurotransmitters.html[Neurotransmitters]
+== Keypeople
+
+- TODO
+
+== Content
+
+.Anatomy of a neuron
+image::neuron.jpg[Neuron Anatomy,500]
+
+.Long-term potentiation
+image::LTP.jpg[LTP,400]
+
+== Additional Resources
 
 .YouTube Video: About Lateralization - "Why Do We Have Two Brains?"
 [link=https://www.youtube.com/watch?v=yz4AQY580o4]

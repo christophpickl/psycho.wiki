@@ -1,7 +1,205 @@
-I got wrong: CORRECT 1111 my guess:
+= Oefententamen Vrije Universiteit Amsterdam 2013
 
-* !! c2c?a?
-* !!! c12b
-* !!! c13d
-* !!! c14a
-*  ! d15d?a?
+Questions marked with a "⚠️" I got wrong once.
+
+Attention: This exam used more than the book as a source.
+
+// EXCLUDE ! b37d "contaminated variable?"
+// EXCLUDE ! b38a
+// EXCLUDE a39?
+// EXCLUDE d42?
+// EXCLUDE ! c43a?d? (daiana: c?) ... if it yields different results, it cant measure what it wants to measure
+// EXCLUDE a44a
+// EXCLUDE b45b
+// EXCLUDE a47?
+// EXCLUDE ! a51c? a?
+// EXCLUDE d52d?
+// EXCLUDE ! c53a?
+// EXCLUDE d54d?
+// EXCLUDE d55
+// EXCLUDE c56 (daiana: d?)
+// EXCLUDE d57d
+// EXCLUDE b58b https://en.wikipedia.org/wiki/Regression_toward_the_mean
+// EXCLUDE ! b59d
+
+. QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. ⚠️ QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. ⚠️ QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. ⚠️ QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. ⚠️ QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. ⚠️ QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. ⚠️ QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. ⚠️ QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. ⚠️ QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. ⚠️ QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. ⚠️ QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. ⚠️ QQQ
+.. AAA
+// "the dependent variables, depend on the other/independent variables, which themselves will be manipulated"
+** [hiddenAnswer]#.#
+. QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. QQQ
+.. AAA
+** [hiddenAnswer]#.#
+. QQQ
+.. AAA
+** [hiddenAnswer]#.#

@@ -15,7 +15,4 @@ image::darwin-charles.png[Charles Darwin,200,100]
 * Father of evolution theory, one of the most influential figures in human history.
 ** First published 1859 in this book On the "_Origin of Species_".
 ** Natural selection as nature's version of selective breeding (artificial selection).
-
-== Links
-
-* https://en.wikipedia.org/wiki/FOO_BAR
+* His book "_The Expression of the Emotions in Man and Animals_" illustrates how evolutionary thinking can contribute to a scientific understanding of human behavior.

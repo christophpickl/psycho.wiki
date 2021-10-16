@@ -9,3 +9,10 @@ Subpages::
 .Mindmap of chapter 8 (link:https://app.wisemapping.com/c/maps/1209469/edit[Source])
 [link=mindmap.png]
 image::mindmap.png[Mind Map,100%,100]
+
+== Classical Conditioning
+
+== Operant Conditioning
+
+* US ... unconditioned stimulus
+* CR ... conditioned response
