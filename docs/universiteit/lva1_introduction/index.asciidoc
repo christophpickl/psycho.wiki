@@ -2,6 +2,12 @@
 
 Go to the link:/introduction/index.html[introduction chapter] for a summary of the whole book.
 
+Subpages::
+
+* link:my_question_set.html[My Question Set] ... like focus questions, but written by myself
+
+'''
+
 Facts:
 
 * link:https://www.ou.nl/en/opleiding?sku=PB0014[OU Page]
@@ -42,7 +48,9 @@ See: link:https://youlearn.ou.nl/web/pb0014212212/rooster[YouLearn Rooster]
 
 *Mandatory*:
 
-* link:snuffelstage.html[Snuffelstage] (can also be done AFTER exam)
+* link:https://emergo.ou.nl/emergo/[Snuffelstage]
+** Online exercises, takes about 24 hours
+** Can also be done AFTER exam
 * 2 Exams:
 ** First: 2.-23. November
 ** Second: 17.-31. January

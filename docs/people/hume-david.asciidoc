@@ -1,8 +1,7 @@
 = David Hume
 
-[#img-BAR]
 .David Hume himself
-image::hume-david.png[FOO BAR,200,100]
+image::hume-david.png[David Hume,200,100]
 
 == Facts
 

@@ -2,6 +2,8 @@
 
 Including: Smell, Taste, Pain, Hearing, Psychophysics.
 
+// "broca's aphasia" => "i am groodge"
+
 Subpages::
 
 * link:cheatsheet.html[Cheatsheet]

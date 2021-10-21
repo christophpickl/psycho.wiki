@@ -26,6 +26,10 @@ Subpages::
 
 * link:https://www.youtube.com/watch?v=GOwJKbJxVUM&list=PLGxWe5jW0BizVjYs0kliNrLCDWR0_74CI[Psychoanalysis lecture] 6 parts each about 2 hours
 
+=== Otherly Related
+
+* link:https://www.youtube.com/watch?v=hhQRH49Y54k[The psychology of digital marketing] by Rory Sutherland
+
 == Other
 
 * link:https://www.surfspot.nl[surfspot.nl] to buy student discounted hard-/software

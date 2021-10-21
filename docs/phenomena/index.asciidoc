@@ -1,15 +1,65 @@
 = Biases
 
-From the corner of "pop-psychology", biases, effects, illusions & co, useful to know for everyone.
+From the corner of "pop-psychology", social psychology, (cognitive) biases, effects, illusions & co.
+Useful to know for everyone to try to see a bit more clearly.
 
+* link:mcgurk_effect.html[McGurk Effect]
+* link:dunning_kruger_effect.html[Dunning Kruger Effect]
+* Change Blindness
+// focus attention; basketball count passes while monkey walks by
 * Confirmation Bias
+// conf bias video: https://www.youtube.com/watch?v=0xKklLplngs
+
+ To know that you do not know is highest.
+ To not know but think you know is flawed.
+ Only when one recognizes the fault as a fault can one be without fault.
+ The sages are without fault.
+ Because they recognize the faults as a fault.
+ That is why they are without fault.
+laozi
+
 * Cognitive Dissonance
+* Framing
+// wortwahl ist wichtig! experiment mit worte mit alter assoziiert, menschen gehen langsamer. oder "bank" interpretieren wenn koffer im raum ist.
 * Sunk Cost Fallacy
 * Transparency Illusion
-* Dunning Kruger Effect
-* McGurk Effect
+* Illusory Superiority
+
+== Cases
+
+* ... H.M., no new memory (refer to movie memento)
+* ... phineas gage, typ mit stange durch hirn
+
+== Studies
+
+Famous studies and experiments everyone should know of.
+
+* Pavlov's dog
+* Skinner's cat box
+* Thorndike's puzzle box
+* Clever Hans
+* Little Albert
+* ... decision watch spinning, action potential measured before conscious
+* ... split brain, see/touch different objects, rationalizing (freud?!)
+* ... observe car accident, touch vs crash, ask later, different memories (cognitive psychology)
+* ... not really a study, but: the lady, new york, got stabbed open street, no one intervened
+* ... person sits in a room, smoke, no one acts, he doesn't act
+* ... social conformity; stand up when sound; like monkeys banan up tree, once rain, now aggressive; see: https://www.youtube.com/watch?v=o8BkzvP19v4
+* ... marshmellow kids experiment; delayed gratification
 
 == Resources
 
-* Books (kluges denken/handeln, ich denke also irre)
-* Websites
+* https://yourbias.is/
+* https://en.wikipedia.org/wiki/List_of_cognitive_biases
+* https://effectiviology.com/
+
+German Books (Amazon links):
+
+* link:https://www.amazon.de/-/nl/dp/3868828524/[Ich denke, also irre ich: Wie unser Gehirn uns jeden Tag täuscht]
+* link:https://www.amazon.de/-/nl/dp/3492059015/[Die Kunst des klugen Handelns]
+* link:https://www.amazon.de/-/nl/dp/3492059007[Die Kunst des klaren Denkens]
+
+2nd order resources:
+
+* https://builtin.com/diversity-inclusion/unconscious-bias-examples
+* https://www.verywellmind.com/cognitive-biases-distort-thinking-2794763

@@ -1,5 +1,8 @@
 = Chapter 9 - Memory, Attention, Consciousness
 
+// TODO refer to movie memento
+// TODO refer to phenomena/HM case
+
 Subpages::
 
 * link:cheatsheet.html[Cheatsheet]

@@ -34,7 +34,7 @@ image::brain_meninges.png[White Gray Matter,500,100]
 
 == Parts
 
-.The three main parts of the brain from the side.
+.The three main parts of the brain from the sagital axis (side).
 image::brain_parts.png[Brain Parts,400,100]
 
 === Hindbrain
@@ -76,7 +76,8 @@ image::brain_forebrain.png[Lobes,500,100]
 . *Limbic System*: satisfy desires/urges, motivation; co-ordinate behavior/actions according hypothalamus; memory (formerly known as "rhinencephalon", meaning "nose brain")
 .. *Thalamus*: "switchboard / relay center", organizing incoming sensory inputs and sends to specific brain areas
 .. *Amygdala*: motivation, emotional response (aggression, fear; alarm); almond shaped
-.. *Hippocampus*: store/retrieve memories; learning 🦛
+.. *Hippocampus*: "_memory hub_" 🦛 store/retrieve memories; learning
+*** also spatial memory enabling navigation ("how to get around the campus? via the hippocampus")
 
 .Primary Motor/Sensory Area.
 image::brain_primary_areas.jpg[Primary Areas,500,100]
@@ -106,13 +107,18 @@ image::brain_homunculus.png[Homunculus,600,100]
 * *Broca's area*: Speech production; frontal (left) lobe near motor cortex
 * *Wernicke's area*: Speech recognization; close to ear
 * *Basal Ganglia*: Nerve clusters around Thalamus; initiating/integrating movements (see Parkinson's)
+* *Arcuate Nucelus* (ARC): Part of hypothalamus.
+Hormones, especially leptin (hunger! energy balance, insulin).
+* *Suprachiasmatic Nucelus* (SCN): Part of hypothalamus.
+Sleep (circadian pacemaker).
 
-// TODO See Chapter 4:
-// Arcuate Nucelus: Hunger
-// Suprachiasmatic Nucelus: sleep
+* *Brain Matter*: The white matter is (mostly) axons, whereas the gray matter are the cell bodies.
+
+.Neuroanatomy Nomenclatur (one possible way to group)
+image::brain_neuroanatomy_nomenclature.png[Neuroanatomy Nomenclatur,600,100]
 
 == Resources
 
-.YouTube Video: "Limbic System" by Robert Sapolsky, Stanford University
+.YouTube Video: "Limbic System" by Robert Sapolsky
 [link=https://www.youtube.com/watch?v=CAOnSbDSaOw]
 image::https://img.youtube.com/vi/CAOnSbDSaOw/0.jpg[Limbic System 3,300]

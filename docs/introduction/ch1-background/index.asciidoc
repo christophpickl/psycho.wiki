@@ -196,3 +196,7 @@ It's a *hub science* connecting the three other sciences:
 [#img-science_hub]
 .Psychology as a Science Hub
 image::science_hub.png[Science Hub,500,100]
+
+== Additional Resources
+
+* https://nobaproject.com/modules/history-of-psychology

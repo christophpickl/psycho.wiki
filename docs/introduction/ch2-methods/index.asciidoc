@@ -8,3 +8,8 @@ Subpages::
 .Mindmap of chapter 2 (link:https://app.wisemapping.com/c/maps/1207485/edit[Source])
 [link=mindmap.png]
 image::mindmap.png[Mind Map,100%,100]
+
+== Additional Resources
+
+* https://nobaproject.com/modules/research-designs
+* https://nobaproject.com/modules/thinking-like-a-psychological-scientist

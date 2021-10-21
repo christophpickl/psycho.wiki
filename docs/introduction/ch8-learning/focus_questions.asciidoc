@@ -167,8 +167,7 @@ They will also more likely follow something that looks more similar to them (cha
 . (a) What is the Westermarck effect, and (b) what evidence is there that it is based on early cohabitation?
 ** [hiddenAnswer]#(a) Children, acrosss all cultures, who were raised in the same household, rarely ever marry.
 Early familiarity leads to lack of sexual attraction (incest inhibition effect). (b) In kibbutzim, boys and girls are raised together which don't share blood, and they rarely engage in sexual intercourse when they grow older.
-PS: Sexual imprinting: Early experiences influence sexual preferences.
-#
+PS: Sexual imprinting: Early experiences influence sexual preferences.#
 
 == Think Critically
 
