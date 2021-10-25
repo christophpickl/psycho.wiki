@@ -1,15 +1,14 @@
 = Wilhelm Wundt
 
 [#img-wundt]
-.Wilhelm Wundt himself
+.Wilhelm Maximilian Wundt himself
 [link=https://en.wikipedia.org/wiki/Wilhelm_Wundt]
 image::wundt-wilhelm.png[Wilhelm Wundt,200,100]
 
 == Facts
 
-* Full name: Wilhelm Maximilian Wundt
-* Life: 1832-1920, Germany
-* Occupation: Physiologist, Philosopher, Professor
+* 1832-1920, Germany
+* Physiologist, Philosopher, Professor
 
 == Achievements
 

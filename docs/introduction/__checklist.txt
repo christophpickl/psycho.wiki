@@ -1,9 +1,8 @@
-Per Summary:
+Checklist Per Summary:
 
 * set raw structure by mindmap
 * keywords
 * keypeople
 * people add content + back-reference here
 * pictures
-* incorporate focus-questions
 * check all for typos

@@ -1,9 +1,19 @@
 = Ivan Pavlov
 
+[#img-Kant]
+.Ivan Petrovich Pavlov himself
+image::pavlov-ivan.png[Ivan Pavlov,200,100]
+
 == Facts
 
+* 1849-1936
 * Russian physiologist
 
 == Achievements
 
 * Development psychology - classical conditioning - "Pavlov's dog"
+* Got inspired by the idea of link:/introduction/ch1-background/index.html#sec-reflexology[Reflexology]
+
+== Links
+
+* https://en.wikipedia.org/wiki/Ivan_Pavlov
