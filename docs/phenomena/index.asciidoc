@@ -27,8 +27,15 @@ laozi
 
 == Cases
 
+People's cases, accidents and other abnormalities in (medical) history.
+
 * ... H.M., no new memory (refer to movie memento)
 * ... phineas gage, typ mit stange durch hirn
+
+== Others
+
+* London train lights; red/orange-/orange-orange/green; serial VS parallel processing
+* cocktail party phenomena
 
 == Studies
 
@@ -46,6 +53,7 @@ Famous studies and experiments everyone should know of.
 * ... person sits in a room, smoke, no one acts, he doesn't act
 * ... social conformity; stand up when sound; like monkeys banan up tree, once rain, now aggressive; see: https://www.youtube.com/watch?v=o8BkzvP19v4
 * ... marshmellow kids experiment; delayed gratification
+* London Cab driver hippocampus
 
 == Resources
 

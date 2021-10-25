@@ -10,6 +10,8 @@ Subpages::
 [link=mindmap.png]
 image::mindmap.png[Mind Map,100%,100]
 
+// learning, thornikde, puzzle box: https://www.youtube.com/watch?v=fanm--WyQJo\
+
 == Classical Conditioning
 
 == Operant Conditioning

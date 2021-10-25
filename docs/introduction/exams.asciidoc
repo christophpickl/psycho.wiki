@@ -1,6 +1,7 @@
 = Exams
 
-* more PDFs to come ...
+* link:exams/exam1.html[Exam 1]
+* Exam 2
 
 == Oefenententamen (Dutch)
 
@@ -8,4 +9,8 @@
 * link:exams/oefenententamen_1b.html[Deel Ib]
 * Deel IIa
 * Deel IIb
-* Leiden
+
+== Other Universities
+
+* link:exams/leiden.html[Leiden] 2018
+* link:exams/va.html[Vrije Universiteit Amsterdam] 2013

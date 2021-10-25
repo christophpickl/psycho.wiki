@@ -1,75 +1,95 @@
 = Focus Questions
 
-. What are the main components of the information-processing model of the mind presented here?
-** [hiddenAnswer]#Bar.#
+. What are the main *components* of the *information-processing model* of the mind?
+** [hiddenAnswer]#The components consists of three memory stores: *Sensory*, *working* (short-term), and *long-term* memory.
+And additional processes: Attention, rehearsal, encoding, and retrieval.#
 
-. What is the function of the sensory memory?
-** [hiddenAnswer]#Bar.#
+. What is the *function* of the *sensory* memory?
+** [hiddenAnswer]#To hold on to (unconsciously) analyze/decide whether it's *worth* to continue processing (to the short-term).#
 
-. What are the basic functions of short-term store, and how is this memory store equated with consciousness?
-How does working memory resemble the central processing unit of a computer?
-** [hiddenAnswer]#Bar.#
+. (a) What are the basic *functions* of *short-term* store, and (b) how is this memory store *equated with consciousness*?
+(c) How does working memory *resemble* the central processing unit of a *computer*?
+** [hiddenAnswer]#(a) Seat of consciousness (perceiving, feeling, comparing, computing, reasoning), where attention can direct its "spotlight" to and information is being worked on. (b) It is where consciousness is (happening), where attention is drawn to. (c) The computation/manipulation is done there, not the long storage.
+And the 7 +/- 2 rule of storage would equate to the processor's registers.
+Enormous amounts of data flow through in high speed, but low bandwidth.
+Also it is single-threaded but yet can context-switch quickly.
+Plus: Sensory store is the keyboard/mouse, hard-drive/SSD/RAM the long-term memory.#
 
-. In the information-processing model, what are the functions of attention, encoding and retrieval?
-** [hiddenAnswer]#Bar.#
+. In the information-processing model, what are the functions of *(1) attention, (2) encoding and (3) retrieval*?
+** [hiddenAnswer]#(1) Select/Filter: Restriction of info from sensory to working memory. (2) Save/store: Moving from short- to long-term. (3) Load/Remember: Load from long- to short-term memory.#
 
-. What are the major features of "fast" and "slow" thinking?
-** [hiddenAnswer]#Bar.#
+. What are the major features of *"fast" and "slow" thinking*?
+** [hiddenAnswer]#Fast: automatic, unconscious, intuitive, inexact/fuzzy (approximation).
+Slow: Effortful, conscious, deliberate, precise.
+(As seen in dual-processing theories)#
 
-. What two competing needs are met by our attentional system?
-How do the concepts of preattentive processing and top-down control of the attentive gate pertain to these two needs?
-** [hiddenAnswer]#Bar.#
+. (a) What two *competing needs* are met by our *attentional system*?
+(b) How do the concepts of *pre-attentive processing* and top-down control of the attentive gate relate to these *two needs*?
+** [hiddenAnswer]#(a) *Focus* mental resources on the task at hand.
+Versus: *Monitor* stimuli irrelevant to that task, shift attention when danger/benefit when outweight that task (see "Cocktail party phenomenon"). (b) Monitoring the environment is possible due to the pre-attentive processing (unconscious), so the task focus can happen in the working memory with consciousness.#
 
-. What evidence from research shows that people very effectively screen out irrelevant sounds and sights when focusing on a difficult perceptual task?
-** [hiddenAnswer]#Bar.#
+. What *evidence* from research shows that people very effectively *screen out irrelevant* sounds and sights when *focusing* on a *difficult* perceptual task?
+** [hiddenAnswer]#Via selective listening/viewing.
+Best evidence ever is the *gorilla* when asked to count balls passed around.
+Also magicians use "inattentional blindness".#
 
-. How does sensory memory permit us to hear or see, retroactively, what we were not paying attention to?
-How have experimenters measured the duration of auditory and visual sensory memory?
-** [hiddenAnswer]#Bar.#
+. (a) How does sensory memory permit us to *hear or see*, *retroactively*, what we were not paying attention to?
+(b) How have experimenters *measured* the *duration* of auditory and visual sensory memory?
+** [hiddenAnswer]#(a) Auditory sensory memory is also called "echoic memory", and as such it holds an echo for up to 10 seconds of any sound, kind of a buffer.
+Visual sensory memory is called "iconic memory" and does something similar, holding an "icon" for a brief memory (less than a second) after it has happened.
+Both have kind of an "ultra short storage". (b) For hearing, people had to focus on a task, while digits were spoken, they got interrupted and were asked about the digits.
+For visual, letters were flashed for a split of a second, then people were asked to name specific ones after flash was gone.
+PS: We are talking about unconscious, not paying attention (pre-attention) here, no deliberate focus, because that would be short-term memory.#
 
-. What is some evidence that concepts stored in long-term memory can be primed by stimuli that are not consciously perceived?
-** [hiddenAnswer]#Bar.#
+. What is some *evidence* that concepts stored in *long-term* memory can be *primed* by stimuli that are not consciously perceived?
+** [hiddenAnswer]#People were flashed images containing a duck which are not consciously noticed.
+Being asked to draw a scene, they were more likely to draw a duck-related scene.#
 
-. How is the concept of automatic, unconscious processing of stimuli used to help explain (a) people’s ability to do more than one task at once, and (b) the Stroop interference effect?
-** [hiddenAnswer]#Bar.#
+. How is the concept of automatic, *unconscious processing* of stimuli used to help explain (a) people's ability to do *more than one* task at once, and (b) the *Stroop interference* effect?
+** [hiddenAnswer]#(a) It frees up resources (e.g. eating while driving). (b) Difficulty focusing attention, as part of us automatically tries to pay attention (senses) on one domain (identify colors) while we deliberately try to pay attention to the other (read words).#
 
-. What three general conclusions have emerged from studies of brain mechanisms of preattentive processing and attention?
-** [hiddenAnswer]#Bar.#
+. What three general conclusions have emerged from studies of *brain mechanisms* of *pre-attentive* processing and attention?
+** [hiddenAnswer]#(1) "Not attended to"-stimuli activate sensory/perceptual brain areas. (2) Attention increases neural activity for task relevant, and diminishes for task-irrelevant things. (3) Attention is being done in prefrontal cortex.#
 
-. What is some evidence that people keep information in the phonological loop through subvocal repetition?
-** [hiddenAnswer]#Bar.#
+. What is some *evidence* that people keep information in the *phonological* loop through sub-vocal repetition?
+** [hiddenAnswer]#Evidence comes from comparing English with Chinese, where Chinese numbers are all single syllables, and thus they can hold information longer via sub-vocal repetition.
+PS: Analogy of spinning plates.#
 
-. Why is working-memory span usually two items less than memory span?
-** [hiddenAnswer]#Bar.#
+. Why is *working-memory* span usually two items *less* than (short-term) *memory span*?
+** [hiddenAnswer]#To work on information competes with mental resources needed to store information.
+One interferes with performing the other.#
 
-. What are three subcomponents of executive functions?
-** [hiddenAnswer]#Bar.#
+. What are three *subcomponents* of *executive functions*?
+** [hiddenAnswer]#(1) Updating, monitoring. (2) Switching, shifting. (3) Inhibition, prevention.
+PS: Executive functions is what makes us humans, cognitive tasks, planning, regulating behavior.#
 
-. What four general conclusions have been discerned for executive functions?
-** [hiddenAnswer]#Bar.#
+. What four general *conclusions* have been discovered for *executive functions*?
+** [hiddenAnswer]#(1) Unity, diversity. (2) Genetic component. (3) Clinical and societal outcomes. (4) Developmental stability.
+#
 
-. How does the case of Phineas Gage show that the prefrontal cortex is related to executive functions?
-** [hiddenAnswer]#Bar.#
+. How does the case of *Phineas Gage* show that the prefrontal cortex is related to executive functions?
+** [hiddenAnswer]#He used to be a "normal" person, but after the accident became "crazy" (unable to plan; unfriendly, rude, lack of empathy), not being able to inhibit his impulses.
+PS: He lost his family, job and everything and became a circus attraction.#
 
-. What general roles does the prefrontal cortex play in working memory?
-** [hiddenAnswer]#Bar.#
+. What general roles does the *prefrontal cortex* play in *working memory*?
+** [hiddenAnswer]#Deliberately holding verbal/visual information in mind.#
 
-. What are the differences between explicit and implicit memory, and how is each memory type assessed?
-In what sense are implicit memories more context-dependent than explicit memories?
+. (a) What are the differences between explicit and implicit memory, and how is each memory type assessed?
+(b) In what sense are implicit memories more context-dependent than explicit memories?
 ** [hiddenAnswer]#Bar.#
 
 . How do the two subclasses of explicit memory differ from one another?
 ** [hiddenAnswer]#Bar.#
 
-. What sorts of experimental results was Collins and Loftus’s spreading-activation model designed to explain?
-How does the model expand on the idea that mental associations provide a basis for memory and thought?
+. (a) What sorts of experimental results was Collins and Loftus’s spreading-activation model designed to explain?
+(b) How does the model expand on the idea that mental associations provide a basis for memory and thought?
 ** [hiddenAnswer]#Bar.#
 
 . What are some examples of procedural memory, and why are such memories classed as implicit?
 ** [hiddenAnswer]#Bar.#
 
-. Why is priming considered to be implicit memory?
-What function does priming play in a person's everyday thought?
+. (a) Why is priming considered to be implicit memory?
+(b) What function does priming play in a person's everyday thought?
 ** [hiddenAnswer]#Bar.#
 
 . How does the case of H.M. support the idea of a sharp distinction between working memory and long-term memory?
@@ -81,8 +101,8 @@ What function does priming play in a person's everyday thought?
 . Why does infantile amnesia cease around the age of 4?
 ** [hiddenAnswer]#Bar.#
 
-. How might a relative lack of episodic memory in early childhood and old age be explained?
-How does episodic memory seem to distinguish humans from other species?
+. (a) How might a relative lack of episodic memory in early childhood and old age be explained?
+(b) How does episodic memory seem to distinguish humans from other species?
 ** [hiddenAnswer]#Bar.#
 
 . What is some evidence, from the laboratory and from the classroom, that the more deeply a person thinks about an item of information, the more likely it is to be encoded into long-term memory?
@@ -113,12 +133,12 @@ How does episodic memory seem to distinguish humans from other species?
 According to James, how does the second principle depend on the first?
 ** [hiddenAnswer]#Bar.#
 
-. How might elaborative encoding facilitate retrieval?
-How is the idea supported by a memory testing experiment?
+. (a) How might elaborative encoding facilitate retrieval?
+(b) How is the idea supported by a memory testing experiment?
 ** [hiddenAnswer]#Bar.#
 
-. How is the effect of context on memory adaptive?
-What is some evidence that retrieval is best when the retrieval context is similar to the encoding context?
+. (a) How is the effect of context on memory adaptive?
+(b) What is some evidence that retrieval is best when the retrieval context is similar to the encoding context?
 ** [hiddenAnswer]#Bar.#
 
 . What does it mean to say that memories are constructed?
@@ -127,12 +147,12 @@ What is some evidence that retrieval is best when the retrieval context is simil
 . How did Bartlett demonstrate that culture-specific schemas affect the way that people remember a story?
 ** [hiddenAnswer]#Bar.#
 
-. What is some evidence that eye-witnesses' memories, even when very confidently expressed, are not always reliable?
-What is some evidence that suggestions made after the event can influence eye-witnesses' memories?
+. (a) What is some evidence that eye-witnesses' memories, even when very confidently expressed, are not always reliable?
+(b) What is some evidence that suggestions made after the event can influence eye-witnesses' memories?
 ** [hiddenAnswer]#Bar.#
 
-. How have false memories for childhood experiences been implanted in experiments?
-What evidence indicates that imagination can facilitate false-memory construction?
+. (a) How have false memories for childhood experiences been implanted in experiments?
+(b) What evidence indicates that imagination can facilitate false-memory construction?
 ** [hiddenAnswer]#Bar.#
 
 . How might source confusion and social pressure contribute to false-memory construction?
@@ -143,11 +163,17 @@ What evidence indicates that imagination can facilitate false-memory constructio
 
 == Think Critically
 
-. Foo
+. To what extent do you think your behavior is governed by unconscioius versus conscious thought?
 ** [hiddenAnswer]#Bar.#
 
-. Foo
+. The philosopher René Descartes said "I think, therefore I am" ("Cogito ergo sum").
+Does cognitive research and theory address Descartes' statement?
 ** [hiddenAnswer]#Bar.#
 
-. Foo
-** [hiddenAnswer]#Bar.#
+. How might *knowing* that much of your behavior is motivated by *unconscious* processes help you modify your behavior to make you a *more effective (or self-aware) person*?
+** [hiddenAnswer]#I get more suspicious about my motivations/intentions.
+I always ask myself more than once "What's really going on here" and not give in easily with the first answer/intuition.
+I reflect more.
+Introspect.
+Self-investigate.
+TODO#
