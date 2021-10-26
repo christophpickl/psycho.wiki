@@ -1,6 +1,6 @@
 = Clever Hans
 
-.Clever Hans with his owner Mr. von Osten during a mathematic lesson.
+.Clever Hans with his owner Mr. von Osten during a mathematics lesson.
 image::clever_hans.jpg[Clever Hans,200,100]
 
 * The psychologist Oskar Pfungst and the "smart" horse Hans; Germany, 1907.

@@ -1,11 +1,5 @@
 = Chapter 2 - Methods
 
-// keywords
-// keypeople
-// people add content + back-reference here
-// pictures
-// check all for typos
-
 Subpages::
 
 * link:cheatsheet.html[Cheatsheet]
@@ -17,9 +11,9 @@ image::mindmap.png[Mind Map,100%,100]
 
 == Keywords
 
-- *Between-subject Experiments*:
+- *Between-Subject Experiments*: For each condition a separate group.
 - *Bias*: Nonrandom effects, caused by factors unrelated to the research hypothesis.
-- *Cause-Effect*
+- *Cause-Effect*: Whether a change is happening due to a given factor.
 - *Correlation / Causality*: One does not explain the other.
 - *Correlational Coefficient*: Indicating the strength/direction of a relationship of two data-sets.
 - *Correlational Study*: Just observe relationships.
@@ -28,7 +22,7 @@ No manipulation/assignment/cause-effect.
 - *Descriptive Study*: Only characterize+describe+record.
 No relation/correlation.
 - *Descriptive Statistics*: Summarizes data in order to be able to read information/infer statements.
-- *DiMascio's depression experiment*:
+- *DiMascio's depression experiment*: Example of between-subject experiment where patients could choose a therapy method.
 - *Experiment*: Good for cause-effect relationship; manipulation of variables.
 - *Face Validity*: Procedure measures what it supposed to measure.
 - link:/phenomena/hawthorne_effect.html[Hawthorne Effect]: People who are being observed behave differently (improved performance).
@@ -38,18 +32,18 @@ No relation/correlation.
 - *Mean*: Arithmetic average.
 - *Median*: Center score.
 - *Observation*: Objective statements about behavior (speculative/data).
-- *Observational method*:
-- *Observer-expectancy Effect*:
+- *Observational method*: Observe and record without manipulating the setting.
+- *Observer-expectancy Effect*: Unintentional influence by researcher, e.g. autism example.
 - *Operational Definition*: What exactly is the intention to measure.
 - *Random variation*: Natural misalignment which can be fixed by averaging (opposed to a bias).
 - *Reliability*: Measures errors and indicates replicability.
-- *Self-report method*:
-- *Statistical Significance*:
+- *Self-report method*: Rate/describe own state/behavior, via questionnaire or introspection.
+- *Statistical Significance*: When "p" is < 0.05.
 - *Standard deviation*: How much differ from mean (variability).
-- *Subject-expectancy Effect*
+- *Subject-expectancy Effect*: When subjects are aware of intention and change their behavior.
 - *Theory*: Conceptual model, explaining observations.
 - *WEIRD*: Western, Educated, Industrialized, Rich and Democratic.
-- *Within-subject Experiments*:
+- *Within-Subject Experiments*: Each subject tested for each condition (multiple times).
 - *Variable*: Being changed in experiments, the dependent variable depends on the independent (manipulated) one.
 - *Validity*: Measures/predicts what was intended.
 Source of bias.
@@ -61,7 +55,7 @@ Source of bias.
 [#sec-clever_hans]
 == Clever Hans
 
-.Clever Hans with his owner Mr. von Osten during a mathematic lesson.
+.Clever Hans with his owner Mr. von Osten during a mathematics lesson.
 image::clever_hans.jpg[Clever Hans,200,100]
 
 * The psychologist Oskar Pfungst and the "smart" horse Hans; Germany, 1907.
@@ -83,6 +77,12 @@ image::clever_hans.jpg[Clever Hans,200,100]
 ** Rule out alternatives (e.g. using blinders).
 ** With/without single, specific aspects; then observe and record.
 
+Terminology:
+
+- *Hypothesis*: Specific, testable prediction ("best guesses").
+- *Theory*: Conceptual model, explaining observations.
+- *Observation*: Objective statements about behavior (speculative/data).
+
 [#sec-research_strategies]
 == Research Strategies
 
@@ -92,8 +92,9 @@ image::clever_hans.jpg[Clever Hans,200,100]
 ** In-/dependent variable
 ** Manipulative
 ** Conclusive
-** Within/between subject
-*** See: DiMascio's depression patients
+** *Between-Subject Experiments*: For each condition a separate group.
+*** See: DiMascio's depression patients, where he used *random assignment* to avoid a bias.
+** *Within-Subject Experiments*: Each subject tested for each condition (multiple times).
 . *Correlational Study*
 ** Observe
 ** Limitations: No causation!
@@ -106,57 +107,57 @@ image::clever_hans.jpg[Clever Hans,200,100]
 
 === Setting
 
-. *Lab*
-** Control
-** Artificial environment
-. *Field*
-** No control
-** Natural environment
+. *Lab* (usually with experiments)
+** Control of uniform environment
+** Better facilitated (equipment)
+** Artificial environment might interfere
+. *Field* (usually with correlational studies)
+** No control over conditions
+** Natural environment (home, work, shop)
+** Subjects most often unaware
 
 [#sec-data_collection]
 === Data-Collection
 
-. Self-report
-** Interview
-** Questionaire
-** Introspection
+. *Self-report*: Rate/describe own state/behavior.
+** Questionnaire: Interview, dialogue, essay/binary, structured.
+** Introspection: Subjective, not confirmable.
 *** link:/people/wundt-wilhelm.html[Wilhelm Wundt] used this approach first.
-*** Criticism about validity, nowadays better due to brain imaging
-. Observational
-** Naturalistic
+*** Criticism about validity, nowadays better/more objective due to brain imaging.
+. *Observational*: Observe and record.
+** Naturalistic Observation
 *** No interfering
 *** Presence alone influences
 *** See: link:/phenomena/hawthorne_effect.html[Hawthorne Effect]
-** Tests
-*** Tasks
+** *Tests*
+*** Tasks, given a (mental) problem.
 
 [#sec-statistics]
 == Statistics
 
-=== Descriptive
+=== Descriptive Statistics
 
-* Summarize data
+* Summarizes set of data.
 * Metrics:
 ** *Mean*: Arithmetic average.
 ** *Median*: Center score.
 ** *Standard deviation*: How much differ from mean (variability).
 
-=== Inferential
+=== Inferential Statistics
 
-* Gives confidence
-* Repeatable
-* Relationship
+* Gives confidence of gathered data.
+* *Relationship*: Real and *repeatable* or just by chance?
 * Law of Probability
 ** Chance, probability "p"
 
 === Significance
 
-* It's significant if p < 0.05
-* Based on:
-.. Large effect
-.. Large samples
-.. Variability
-* Differentiate between statistical and practical significance
+* It's statistical significant if p < 0.05
+* Based on the following components:
+.. Effect size
+.. Sample size
+.. Data variability
+* Differentiate between statistical and practical significance.
 
 [#sec-biases]
 == Biases
@@ -165,21 +166,25 @@ image::clever_hans.jpg[Clever Hans,200,100]
 * Avoidable by:
 ** Random assignments
 ** Representative subjects (avoid WEIRD, college students)
-
-.Biased experiment with keyboard writing autism people
-image::bias_autism.jpg[Autism,200,100]
-
 * Leads to false conclusion
 
 === Expectancy
 
-* Subject-expectancy effect
-* Observer-expectancy effect
-** See Autism exmaple
+.Biased experiment with keyboard writing autism people
+image::bias_autism.jpg[Autism,200,100]
+
+* Humans have wishes, and unintentionally influence outcome
+* *Subject-expectancy effect*
+** Knowing being observed changes behavior.
+** Believe in powers, placebo, link:/phenomena/hawthorne_effect.html[Hawthorne Effect]
+* *Observer-expectancy effect*
+** See *autism* example:
+*** Facilitators were holding autistic people's hand for typing.
+*** Unfortunately it was the facilitators unconscious hand which was typing, not the autistic people.
 * Counteract by "blinding":
-** Placebo
-** Observer
-** Double-blind studies
+** Use of placebos
+** Observer kept blind
+** *Double-blind studies*: Neither researcher nor subject know what's being done exactly.
 
 === Validity
 
@@ -190,17 +195,19 @@ image::bias_autism.jpg[Autism,200,100]
 
 * Measures errors (not bias)
 * Indicated repeatable results (replicability)
-* Variability "p"
+* Variability "*p*"
 * Inter-observer reliability: A and B observe the same phenomena.
 * Operational Definition: What exactly is the intention to measure.
-* "Replicability": replicating studies
+* *Replicability*: Replicating studies
+** Reproducing same experiments yields only 30% similar results.
+** Science is conservative, hesitant to novel findings.
 
 === Samples
 
 * Randomized, between-group
-* Not representative (WEIRD)
+* Not representative, e.g. WEIRD (Western, Educated, Industrialized, Rich and Democratic)
 
-=== Bias VS random variation
+=== Bias VS Random Variation
 
 .Analogy with arrow shooting: 1) a beginner 2) an expert with a defect bow 3) a beginner with a defect bow
 image::bias_error.jpg[Bias Error,200,100]
