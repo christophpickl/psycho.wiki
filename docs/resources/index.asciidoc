@@ -4,7 +4,8 @@ Further reading, material, videos and self-prepared resources can be found here.
 
 Subpages::
 
-* A summary of a set of 3x30 minute videos of: "link:history_video.html[The History of Psychology]"
+* A summary of a set of 3x30 minute videos of: "link:history_video.html[The History of Psychology]".
+* A quick overview of the different link:drugs.html[drug classifications].
 
 == External Websites
 

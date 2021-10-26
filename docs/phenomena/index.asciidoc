@@ -21,8 +21,9 @@ laozi
 * Cognitive Dissonance
 * Framing
 // wortwahl ist wichtig! experiment mit worte mit alter assoziiert, menschen gehen langsamer. oder "bank" interpretieren wenn koffer im raum ist.
+* link:hawthorne_effect.html[Hawthorne Effect]
 * Sunk Cost Fallacy
-* Transparency Illusion
+* link:transparency_illusion.html[Transparency Illusion]
 * Illusory Superiority
 
 == Cases

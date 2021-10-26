@@ -1,5 +1,11 @@
 = Chapter 2 - Methods
 
+// keywords
+// keypeople
+// people add content + back-reference here
+// pictures
+// check all for typos
+
 Subpages::
 
 * link:cheatsheet.html[Cheatsheet]
@@ -8,6 +14,183 @@ Subpages::
 .Mindmap of chapter 2 (link:https://app.wisemapping.com/c/maps/1207485/edit[Source])
 [link=mindmap.png]
 image::mindmap.png[Mind Map,100%,100]
+
+== Keywords
+
+- *Between-subject Experiments*:
+- *Bias*:
+- *Cause-Effect*
+- *Correlation / Causality*: One does not explain the other.
+- *Correlational Study*:
+- *Descriptive Study*:
+- *Descriptive Statistics*:
+- *DiMascio's depression experiment*:
+- *Experiment*:
+- link:/phenomena/hawthorne_effect.html[Hawthorne Effect]:
+- *Hypothesis*: Prediction
+- *Inferential Statistics*:
+- *Observation*: Objective, speculative/data
+- *Observational method*:
+- *Observer-expectancy Effect*
+- *Reliability*:
+- *Self-report method*:
+- *Statistical Significance*:
+- *Subject-expectancy Effect*
+- *Theory*: Model, explanation
+- *Within-subject Experiments*:
+- *Variable* (in/dependent:
+- *Validity*:
+
+== Keypeople
+
+- link:/people/wundt-wilhelm.html[Wilhelm Wundt]: First who started link:#sec-data_collection[introspection] to do his data-collection.
+
+[#sec-clever_hans]
+== Clever Hans
+
+.Clever Hans with his owner Mr. von Osten during a mathematic lesson.
+image::clever_hans.jpg[Clever Hans,200,100]
+
+* The psychologist Oskar Pfungst and his "smart" horse.
+** Everyone believed it could do sophisticated intellectual tasks.
+** By using blindfolds, Hans could not provide the right answer anymore.
+** At the end it turned out unaware hints of the audience (e.g. nodding) told Hans the right answer.
+* Known as *observer-expectancy effect*
+** Subjects behave differently due to influence of observer.
+** Observer's unconscious cues reveal the intention of the experiment.
+* Lead to *skepticism*:
+** Critical thinking
+** Scientific testing
+** Testing over claiming
+* Importance of controlled conditions
+** Rule out alternatives (e.g. using blinders)
+
+[#sec-research_strategies]
+== Research Strategies
+
+=== Design
+
+* Experiment
+** In-/dependent variable
+** Manipulative
+** Conclusive
+** Within/between subject
+*** See: DiMascio's depression patients
+* Correlational Study
+** Observe
+** Limitations: No causation!
+Within/between subjects!
+** Measure relation
+* Descriptive Study
+** No correlation, no test
+** Characterize record
+* Sometimes use of numerical values
+
+=== Setting
+
+* Lab
+** Control
+** Artificial environment
+* Field
+** No control
+** Natural environment
+
+[#sec-data_collection]
+=== Data-Collection
+
+* Self-report
+** Interview
+** Questionaire
+** Introspection
+*** link:/people/wundt-wilhelm.html[Wilhelm Wundt] used this approach first.
+*** Criticism about validity, nowadays better due to brain imaging
+* Observational
+** Naturalistic
+*** No interfering
+*** Presence alone influences
+*** See: link:/phenomena/hawthorne_effect.html[Hawthorne Effect]
+** Tests
+*** Tasks
+
+[#sec-statistics]
+== Statistics
+
+=== Descriptive
+
+* Summarize data
+* Metrics:
+** Mean
+** Median
+** Standard deviation
+
+=== Inferential
+
+* Gives confidence
+* Repeatable
+* Relationship
+* Law of Probability
+** Chance, probability "p"
+
+=== Significance
+
+* It's significant if p < 0.05
+* Based on:
+.. Large effect
+.. Large samples
+.. Variability
+* Differentiate between statistical and practical significance
+
+[#sec-biases]
+== Biases
+
+.Biased experiment with keyboard writing autism people
+image::bias_autism.jpg[Autism,200,100]
+
+.Analogy with arrow shooting: 1) a beginner 2) an expert with a defect bow 3) a beginner with a defect bow
+image::bias_error.jpg[Bias Error,200,100]
+
+* Leads to false conclusion
+* Expectancy:
+** Subject-expectancy effect
+** Observer-expectancy effect
+*** See Autism exmaple
+** Counteract by "blinding":
+*** Placebo
+*** Observer
+*** Double-blind studies
+* Validity:
+** Criterion Validity
+** Face Validity
+* Reliability:
+** Variability "p"
+** Interobserver
+** Operational Definition
+** "Replicatibility": replicating studies
+* Samples
+** Randomized, between-group
+** Not representative (WEIRD)
+* Bias VS random variation
+** Archer analogy
+** (Inferential) Statistics helps!
+
+[#sec-ethics]
+== Ethics
+
+=== Humans
+
+* Informed consent
+* Privacy
+* Minimum harm
+* Deception (debated)
+* Can quit anytime
+* Debriefing
+
+=== Animals
+
+* Minimal suffering
+* Surgeries
+* Breeding
+* Balance of: Suffering and benefit
 
 == Additional Resources
 
