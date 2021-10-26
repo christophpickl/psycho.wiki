@@ -18,28 +18,41 @@ image::mindmap.png[Mind Map,100%,100]
 == Keywords
 
 - *Between-subject Experiments*:
-- *Bias*:
+- *Bias*: Nonrandom effects, caused by factors unrelated to the research hypothesis.
 - *Cause-Effect*
 - *Correlation / Causality*: One does not explain the other.
-- *Correlational Study*:
-- *Descriptive Study*:
-- *Descriptive Statistics*:
+- *Correlational Coefficient*: Indicating the strength/direction of a relationship of two data-sets.
+- *Correlational Study*: Just observe relationships.
+No manipulation/assignment/cause-effect.
+- *Criterion Validity*: Check validity by correlating it with another (more direct) index.
+- *Descriptive Study*: Only characterize+describe+record.
+No relation/correlation.
+- *Descriptive Statistics*: Summarizes data in order to be able to read information/infer statements.
 - *DiMascio's depression experiment*:
-- *Experiment*:
-- link:/phenomena/hawthorne_effect.html[Hawthorne Effect]:
-- *Hypothesis*: Prediction
+- *Experiment*: Good for cause-effect relationship; manipulation of variables.
+- *Face Validity*: Procedure measures what it supposed to measure.
+- link:/phenomena/hawthorne_effect.html[Hawthorne Effect]: People who are being observed behave differently (improved performance).
+- *Hypothesis*: Specific, testable prediction ("best guesses").
 - *Inferential Statistics*:
-- *Observation*: Objective, speculative/data
+- *Inter-observer Reliability*: A and B observe the same phenomena.
+- *Mean*: Arithmetic average.
+- *Median*: Center score.
+- *Observation*: Objective statements about behavior (speculative/data).
 - *Observational method*:
-- *Observer-expectancy Effect*
-- *Reliability*:
+- *Observer-expectancy Effect*:
+- *Operational Definition*: What exactly is the intention to measure.
+- *Random variation*: Natural misalignment which can be fixed by averaging (opposed to a bias).
+- *Reliability*: Measures errors and indicates replicability.
 - *Self-report method*:
 - *Statistical Significance*:
+- *Standard deviation*: How much differ from mean (variability).
 - *Subject-expectancy Effect*
-- *Theory*: Model, explanation
+- *Theory*: Conceptual model, explaining observations.
+- *WEIRD*: Western, Educated, Industrialized, Rich and Democratic.
 - *Within-subject Experiments*:
-- *Variable* (in/dependent:
-- *Validity*:
+- *Variable*: Being changed in experiments, the dependent variable depends on the independent (manipulated) one.
+- *Validity*: Measures/predicts what was intended.
+Source of bias.
 
 == Keypeople
 
@@ -51,60 +64,65 @@ image::mindmap.png[Mind Map,100%,100]
 .Clever Hans with his owner Mr. von Osten during a mathematic lesson.
 image::clever_hans.jpg[Clever Hans,200,100]
 
-* The psychologist Oskar Pfungst and his "smart" horse.
-** Everyone believed it could do sophisticated intellectual tasks.
-** By using blindfolds, Hans could not provide the right answer anymore.
-** At the end it turned out unaware hints of the audience (e.g. nodding) told Hans the right answer.
-* Known as *observer-expectancy effect*
-** Subjects behave differently due to influence of observer.
-** Observer's unconscious cues reveal the intention of the experiment.
-* Lead to *skepticism*:
+* The psychologist Oskar Pfungst and the "smart" horse Hans; Germany, 1907.
+* Everyone *believed* it could do sophisticated intellectual tasks.
+** Especially the owner believed it, and there was no evidence of trickery.
+* By using *blindfolds*, Hans could not provide the right answer anymore.
+** At the end it turned out *unaware cues* of the audience (e.g. nodding) gave the right answer.
+
+=== Lessons Learned
+
+* This is a good example now known as the *observer-expectancy effect*.
+** Observers/researchers have certain expectations, subjects perceive them and behave differently.
+** Observer's unconscious cues reveal the intention of the experiment and subjects act accordingly.
+* This story lead to an increased awareness of the importance of *skepticism*:
 ** Critical thinking
-** Scientific testing
-** Testing over claiming
-* Importance of controlled conditions
-** Rule out alternatives (e.g. using blinders)
+** Scientific testing: Disprove yourself, genuinely, repeatedly.
+** Testing: Over simply accepting claims (belief).
+* As well as the importance of *controlled conditions*.
+** Rule out alternatives (e.g. using blinders).
+** With/without single, specific aspects; then observe and record.
 
 [#sec-research_strategies]
 == Research Strategies
 
 === Design
 
-* Experiment
+. *Experiment*
 ** In-/dependent variable
 ** Manipulative
 ** Conclusive
 ** Within/between subject
 *** See: DiMascio's depression patients
-* Correlational Study
+. *Correlational Study*
 ** Observe
 ** Limitations: No causation!
-Within/between subjects!
+** Within/between subjects!
 ** Measure relation
-* Descriptive Study
+. *Descriptive Study*
 ** No correlation, no test
 ** Characterize record
-* Sometimes use of numerical values
+** Sometimes use of numerical values
 
 === Setting
 
-* Lab
+. *Lab*
 ** Control
 ** Artificial environment
-* Field
+. *Field*
 ** No control
 ** Natural environment
 
 [#sec-data_collection]
 === Data-Collection
 
-* Self-report
+. Self-report
 ** Interview
 ** Questionaire
 ** Introspection
 *** link:/people/wundt-wilhelm.html[Wilhelm Wundt] used this approach first.
 *** Criticism about validity, nowadays better due to brain imaging
-* Observational
+. Observational
 ** Naturalistic
 *** No interfering
 *** Presence alone influences
@@ -119,9 +137,9 @@ Within/between subjects!
 
 * Summarize data
 * Metrics:
-** Mean
-** Median
-** Standard deviation
+** *Mean*: Arithmetic average.
+** *Median*: Center score.
+** *Standard deviation*: How much differ from mean (variability).
 
 === Inferential
 
@@ -143,54 +161,83 @@ Within/between subjects!
 [#sec-biases]
 == Biases
 
+* Definition: A non-handled, non-random effect on a hypothesis.
+* Avoidable by:
+** Random assignments
+** Representative subjects (avoid WEIRD, college students)
+
 .Biased experiment with keyboard writing autism people
 image::bias_autism.jpg[Autism,200,100]
+
+* Leads to false conclusion
+
+=== Expectancy
+
+* Subject-expectancy effect
+* Observer-expectancy effect
+** See Autism exmaple
+* Counteract by "blinding":
+** Placebo
+** Observer
+** Double-blind studies
+
+=== Validity
+
+* *Criterion Validity*: Check validity by correlating it with another (more direct) index.
+* *Face Validity*: Procedure measures what it supposed to measure.
+
+=== Reliability
+
+* Measures errors (not bias)
+* Indicated repeatable results (replicability)
+* Variability "p"
+* Inter-observer reliability: A and B observe the same phenomena.
+* Operational Definition: What exactly is the intention to measure.
+* "Replicability": replicating studies
+
+=== Samples
+
+* Randomized, between-group
+* Not representative (WEIRD)
+
+=== Bias VS random variation
 
 .Analogy with arrow shooting: 1) a beginner 2) an expert with a defect bow 3) a beginner with a defect bow
 image::bias_error.jpg[Bias Error,200,100]
 
-* Leads to false conclusion
-* Expectancy:
-** Subject-expectancy effect
-** Observer-expectancy effect
-*** See Autism exmaple
-** Counteract by "blinding":
-*** Placebo
-*** Observer
-*** Double-blind studies
-* Validity:
-** Criterion Validity
-** Face Validity
-* Reliability:
-** Variability "p"
-** Interobserver
-** Operational Definition
-** "Replicatibility": replicating studies
-* Samples
-** Randomized, between-group
-** Not representative (WEIRD)
-* Bias VS random variation
-** Archer analogy
-** (Inferential) Statistics helps!
+* Archer analogy above illustrates the difference:
+** Target A shows the beginner, incapable of hitting the bullseye but in a consistent matter
+** Target B shows a bias, the expert who consistently hits the wrong spot with a defect bow.
+** Target C shows a combination of both, where the hits are consistently off considerably, a beginner with a defect bow.
+* (Inferential) Statistics helps!
 
 [#sec-ethics]
 == Ethics
 
 === Humans
 
-* Informed consent
-* Privacy
-* Minimum harm
-* Deception (debated)
-* Can quit anytime
-* Debriefing
+* *Informed consent*: Know what's about to happen, including risks.
+* *Privacy*: Ensure anonymity.
+* *Minimum harm*: Harm outweighs the benefits.
+* *Can quit*: Subject can quit at any given time.
+* *Deception*: Controversial, as sometimes needed.
+* *Debriefing*: Inform about result/findings.
+Reveal any deceptions.
 
 === Animals
 
-* Minimal suffering
-* Surgeries
-* Breeding
-* Balance of: Suffering and benefit
+* Things that would be unethical to humans, can be done to animals sometimes.
+* *Minimal suffering*: And well cared.
+* *Surgeries*: Implant diodes, use chemicals to impair brain.
+* *Breeding*: Artificial selection.
+* *Balance*: Suffering and benefit.
+* *Applicability*: Must be possible to apply to humans (reduce suffering).
+
+=== Principles
+
+* APA has rules, which must be followed in order to be published in journals.
+* Laws: Must follow in order to receive funding (ethics review panels).
+* Much of past experiments would have not been possible today anymore.
 
 == Additional Resources
 

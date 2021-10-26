@@ -1,0 +1,26 @@
+= Clever Hans
+
+.Clever Hans with his owner Mr. von Osten during a mathematic lesson.
+image::clever_hans.jpg[Clever Hans,200,100]
+
+* The psychologist Oskar Pfungst and the "smart" horse Hans; Germany, 1907.
+* Everyone *believed* it could do sophisticated intellectual tasks.
+** Especially the owner believed it, and there was no evidence of trickery.
+* By using *blindfolds*, Hans could not provide the right answer anymore.
+** At the end it turned out *unaware cues* of the audience (e.g. nodding) gave the right answer.
+* An example now known as *observer-expectancy effect*.
+** Subjects behave differently due to influence of observer.
+** Observer's unconscious cues reveal the intention of the experiment.
+* This story lead to an increased awareness of the importance of *skepticism*:
+** Critical thinking
+** Scientific testing
+** Testing over claiming
+* As well as the importance of *controlled conditions*.
+** Rule out alternatives (e.g. using blinders).
+
+See: link:/introduction/ch2-methods/#sec-clever_hans[Introduction / Chapter 2]
+
+
+.YouTube Video: "(CLEVER HANS) 🐴➕ The HORSE That Learned MATHEMATICS", 3mins
+[link=https://www.youtube.com/watch?v=hAJlAuEo7Ac]
+image::https://img.youtube.com/vi/hAJlAuEo7Ac/0.jpg[Clever Hans 3,300]

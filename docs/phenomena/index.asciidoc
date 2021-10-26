@@ -37,6 +37,7 @@ People's cases, accidents and other abnormalities in (medical) history.
 
 * London train lights; red/orange-/orange-orange/green; serial VS parallel processing
 * cocktail party phenomena
+* Nodding/shaking head, influencing judgement.
 
 == Studies
 
@@ -45,7 +46,7 @@ Famous studies and experiments everyone should know of.
 * Pavlov's dog
 * Skinner's cat box
 * Thorndike's puzzle box
-* Clever Hans
+* link:clever_hans.html[Clever Hans]
 * Little Albert
 * ... decision watch spinning, action potential measured before conscious
 * ... split brain, see/touch different objects, rationalizing (freud?!)
