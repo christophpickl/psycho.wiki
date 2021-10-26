@@ -89,14 +89,13 @@ Terminology:
 === Design
 
 . *Experiment*
-** In-/dependent variable
-** Manipulative
-** Conclusive
+** Manipulative (change conditions) and conclusive (causality)
+** In-/dependent variable: The dependent variables, depend on the other/independent variables, which themselves will be manipulated.
 ** *Between-Subject Experiments*: For each condition a separate group.
 *** See: DiMascio's depression patients, where he used *random assignment* to avoid a bias.
 ** *Within-Subject Experiments*: Each subject tested for each condition (multiple times).
 . *Correlational Study*
-** Observe
+** Only observe (relations of data)
 ** Limitations: No causation!
 ** Within/between subjects!
 ** Measure relation
