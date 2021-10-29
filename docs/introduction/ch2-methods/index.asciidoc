@@ -1,5 +1,7 @@
 = Chapter 2 - Methods
 
+Scientify methods used in psychology.
+
 Subpages::
 
 * link:cheatsheet.html[Cheatsheet]
@@ -13,40 +15,40 @@ image::mindmap.png[Mind Map,100%,100]
 
 - *Between-Subject Experiments*: For each condition a separate group.
 - *Bias*: Nonrandom effects, caused by factors unrelated to the research hypothesis.
-- *Cause-Effect*: Whether a change is happening due to a given factor.
+- *Blind*: Participants are deliberately kept uninformed to counteract expectancy effects.
+- *Cause-and-Effect*: Whether a change (effect) is happening due to a given explanation/cause.
 - *Correlation / Causality*: One does not explain the other.
 - *Correlational Coefficient*: Indicating the strength/direction of a relationship of two data-sets.
-- *Correlational Study*: Just observe relationships.
-No manipulation/assignment/cause-effect.
+- *Correlational Study*: Just observe relationships. No manipulation/assignment/cause-effect.
 - *Criterion Validity*: Check validity by correlating it with another (more direct) index.
-- *Descriptive Study*: Only characterize+describe+record.
-No relation/correlation.
+- *Descriptive Study*: Only characterize+describe+record. No relation/correlation.
 - *Descriptive Statistics*: Summarizes data in order to be able to read information/infer statements.
 - *DiMascio's depression experiment*: Example of between-subject experiment where patients could choose a therapy method.
 - *Experiment*: Good for cause-effect relationship; manipulation of variables.
 - *Face Validity*: Procedure measures what it supposed to measure.
 - link:/phenomena/hawthorne_effect.html[Hawthorne Effect]: People who are being observed behave differently (improved performance).
 - *Hypothesis*: Specific, testable prediction ("best guesses").
-- *Inferential Statistics*:
+- *Inferential Statistics*: Gives confidence of gathered data (reliability, chance).
 - *Inter-observer Reliability*: A and B observe the same phenomena.
-- *Mean*: Arithmetic average.
-- *Median*: Center score.
+- *Mean*: Arithmetic average, computing the sum of scores and dividing by number of scores.
+- *Median*: Center score, by ordering all numbers and pick the middle one (robust against extremes).
 - *Observation*: Objective statements about behavior (speculative/data).
 - *Observational method*: Observe and record without manipulating the setting.
 - *Observer-expectancy Effect*: Unintentional influence by researcher, e.g. autism example.
+- *Occam's Razor*: Two competing yet equally good explanations for a given phenomenon, the simplest one is preferred.
 - *Operational Definition*: What exactly is the intention to measure.
 - *Random variation*: Natural misalignment which can be fixed by averaging (opposed to a bias).
 - *Reliability*: Measures errors and indicates replicability.
 - *Self-report method*: Rate/describe own state/behavior, via questionnaire or introspection.
 - *Statistical Significance*: When "p" is < 0.05.
-- *Standard deviation*: How much differ from mean (variability).
+- *Standard deviation*: How much the scores differ from mean (variability).
+- *Subject*: People/animals being studied, sometimes also referred to "participants", both is ok.
 - *Subject-expectancy Effect*: When subjects are aware of intention and change their behavior.
 - *Theory*: Conceptual model, explaining observations.
-- *WEIRD*: Western, Educated, Industrialized, Rich and Democratic.
+- *WEIRD*: Western, Educated, Industrialized, Rich and Democratic. Non-representative subjects (like college students).
 - *Within-Subject Experiments*: Each subject tested for each condition (multiple times).
 - *Variable*: Being changed in experiments, the dependent variable depends on the independent (manipulated) one.
 - *Validity*: Measures/predicts what was intended.
-Source of bias.
 
 == Keypeople
 
@@ -66,145 +68,146 @@ image::clever_hans.jpg[Clever Hans,200,100]
 
 === Lessons Learned
 
-* This is a good example now known as the *observer-expectancy effect*.
-** Observers/researchers have certain expectations, subjects perceive them and behave differently.
-** Observer's unconscious cues reveal the intention of the experiment and subjects act accordingly.
-* This story lead to an increased awareness of the importance of *skepticism*:
-** Critical thinking
+This story provides us with three main take-aways:
+
+. Increased awareness of the importance of *skepticism*.
 ** Scientific testing: Disprove yourself, genuinely, repeatedly.
+** The marvelous skill of critical thinking, in order to develop alternative perspectives and tests to evaluate them.
 ** Testing: Over simply accepting claims (belief).
-* As well as the importance of *controlled conditions*.
+** Still many rational people believe in astrology, telepathy or other occult phenomena, despite they consistently failed when subjected to controlled tests.
+** Related to the principle of parsimony, or more popular known as "_Occam's razor_":
+*** When there are two competing explanations and equally are able to account for a phenomenon, the simplest one is preferred.
+. The value of careful observations under *controlled conditions*.
 ** Rule out alternatives (e.g. using blinders).
 ** With/without single, specific aspects; then observe and record.
+. The problem of *observer-expectancy effect*.
+* Observers/researchers have certain expectations, subjects perceive them and behave differently.
+* Observer's unconscious cues reveal the intention of the experiment and subjects act accordingly.
 
 Terminology:
 
-- *Hypothesis*: Specific, testable prediction ("best guesses").
-- *Theory*: Conceptual model, explaining observations.
+- *Theory*: Idea/conceptual model, explaining/predicting observations.
+- *Hypothesis*: Specific, testable prediction ("best guesses") based on a theory.
 - *Observation*: Objective statements about behavior (speculative/data).
 
 [#sec-research_strategies]
 == Research Strategies
 
+In psychology, we usually categorize research strategies in three dimensions:
+
+. Research Design (experiment, correlational-, descriptive study)
+. Setting (lab, field)
+. Data-collection Method (self-report, observation)
+
+[#sec-design]
 === Design
 
 . *Experiment*
-** Manipulative (change conditions) and conclusive (causality)
-** In-/dependent variable: The dependent variables, depend on the other/independent variables, which themselves will be manipulated.
-** *Between-Subject Experiments*: For each condition a separate group.
-*** See: DiMascio's depression patients, where he used *random assignment* to avoid a bias.
-** *Within-Subject Experiments*: Each subject tested for each condition (multiple times).
+** Systematically manipulate (variables, thus change conditions) and conclude (causality, cause-effect variable relationship) to test a hypothesis.
+** *In-/dependent variable*: The dependent variable (hypothesized to be affected), depend on the independent variable which will be manipulated.
+*** Deliberate change some variables, while keeping all other variables constant.
+** *Between-Subject Experiments*: (alias "between-groups") For each condition a separate group.
+*** See: *DiMascio's* depression patients, where he used *random assignment* to avoid a bias.
+** *Within-Subject Experiments*: (alias "repeated-measures") Each subject tested for each condition (multiple times).
 . *Correlational Study*
-** Only observe (relations of data)
-** Limitations: No causation!
-** Within/between subjects!
-** Measure relation
+** Only observe/measure relations of data, no manipulation.
+** Limitation: No causation! => "_Correlation does not imply causality!_"
+** See: link:/introduction/ch12-social_development/index.html#sec-baumrind_study[Baumrind's study] of parents' disciplinary styles and children's behavioral development.
+
+.Correlational studies have found relationship between violent TV and aggressive behavior, but which direction does it actually go?
+image::correlational_study.jpg[Correlation between violent TV and aggressive behavior,400,100]
+
+[arabic,start=3]
 . *Descriptive Study*
-** No correlation, no test
-** Characterize record
-** Sometimes use of numerical values
+** No correlation, no test.
+** Characterize record.
+** Sometimes use of numerical values.
+
+.Descriptive study as done by Jane Goodall, who observed wild chimpanzees over a period of 30 years.
+image::descriptive_study.jpg[Descriptive study of chimps by Jane Goodall,400,100]
 
 === Setting
 
-. *Lab* (usually with experiments)
-** Control of uniform environment
-** Better facilitated (equipment)
-** Artificial environment might interfere
-. *Field* (usually with correlational studies)
-** No control over conditions
-** Natural environment (home, work, shop)
-** Subjects most often unaware
+. *Laboratory*
+** Usually with experiments.
+** Control of uniform environment.
+** Better facilitated (equipment).
+** Artificial environment might interfere.
+. *Field* (opposite of lab)
+** Usually with correlational studies.
+** No control over conditions.
+** Natural environment, "real-life" settings (home, work, school).
+** Subjects most often unaware.
 
 [#sec-data_collection]
 === Data-Collection
 
-. *Self-report*: Rate/describe own state/behavior.
-** Questionnaire: Interview, dialogue, essay/binary, structured.
-** Introspection: Subjective, not confirmable.
+Each has its own pro & con, none can be said to be superior over the other.
+
+. *Self-report*:
+** Rate/describe own state/behavior.
+** *Questionnaire*: Interview, dialogue, essay/binary, structured, self/others.
+** *Introspection*: Subjective, not confirmable.
 *** link:/people/wundt-wilhelm.html[Wilhelm Wundt] used this approach first.
 *** Criticism about validity, nowadays better/more objective due to brain imaging.
-. *Observational*: Observe and record.
-** Naturalistic Observation
-*** No interfering
-*** Presence alone influences
-*** See: link:/phenomena/hawthorne_effect.html[Hawthorne Effect]
+. *Observational methods*:
+** Observe and record only, no interfering.
+*** Presence alone influences, thus keeping it here as small as possible.
+** *Naturalistic Observation*
+*** Observe subjects in their regular environment (home, work, school, shop).
+*** See: link:/phenomena/hawthorne_effect.html[Hawthorne Effect] where the observation changed the result drastically (Habituation to the rescue).
 ** *Tests*
-*** Tasks, given a (mental) problem.
+*** Problems/tasks given (gamification) for a (mental) problem to solve.
+
+.Observing without interfering as much as possible, or better examine recorded videos.
+image::observation.jpg[Observation of children in their natural environment,400,100]
 
 [#sec-statistics]
 == Statistics
+
+.Nerd jokes never get boring, but one must first understand the theory.
+image::standard_deviation_chickens.jpg[Standard deviation chickens,400,100]
 
 === Descriptive Statistics
 
 * Summarizes set of data.
 * Metrics:
-** *Mean*: Arithmetic average.
-** *Median*: Center score.
-** *Standard deviation*: How much differ from mean (variability).
+** *Mean*: Arithmetic average, computing the sum of scores and dividing by number of scores.
+** *Median*: Center/middle score, by ordering all numbers and pick the middle one, the one representing the "50th percentile".
+*** Main advantage: It's robust against extremes.
+** *Variability*: How much scores differ from one another and the mean.
+** *Standard deviation*: Common measure of variability, how much scores differ from the mean.
+** *Correlational Coefficient*: Indicating the strength/direction (positive/negative) of a relationship of two data-sets, ranging from -1.0 to +1.0.
+*** Correlation of 0 means the two variables are not related at all.
+*** Visually easily comprehensible via a *scatter plot*, where the data points lie nicely on a straight line.
+
+.A scatter plot showing an example of a: A) moderate-positive B) strong-positive C) moderate-negative and D) uncorrelated correlation.
+image::scatter_plot.jpg[Scatter Plot,400,100]
 
 === Inferential Statistics
 
-* Gives confidence of gathered data.
-* *Relationship*: Real and *repeatable* or just by chance?
-* Law of Probability
-** Chance, probability "p"
-
-=== Significance
-
-* It's statistical significant if p < 0.05
-* Based on the following components:
-.. Effect size
-.. Sample size
-.. Data variability
-* Differentiate between statistical and practical significance.
+* Gives *confidence* of gathered data, and the inferred conclusion based on it.
+** Tries to reveal variability based on mere chance.
+** Counteract uncontrollable, random variables.
+** *Relationship*: Real and *repeatable* or just random?
+* "_Law of Probability_": Chance, probability "p", level of significance.
+* *Statistical Significance*:
+** It's statistical significant if p < 0.05 (5%)
+** Based on the following components:
+... Effect size: Larger effect more likely to be significant
+... Sample size: Large samples are less distorted by chance.
+... Data variability: Within a group, greater variability indicates greater randomness.
+** Differentiate between statistical and practical significance!
+*** E.g. weight-loss drug, with high statistical significance to reduce weight by a few grams.
 
 [#sec-biases]
 == Biases
 
 * Definition: A non-handled, non-random effect on a hypothesis.
 * Avoidable by:
-** Random assignments
-** Representative subjects (avoid WEIRD, college students)
-* Leads to false conclusion
-
-=== Expectancy
-
-.Biased experiment with keyboard writing autism people
-image::bias_autism.jpg[Autism,200,100]
-
-* Humans have wishes, and unintentionally influence outcome
-* *Subject-expectancy effect*
-** Knowing being observed changes behavior.
-** Believe in powers, placebo, link:/phenomena/hawthorne_effect.html[Hawthorne Effect]
-* *Observer-expectancy effect*
-** See *autism* example:
-*** Facilitators were holding autistic people's hand for typing.
-*** Unfortunately it was the facilitators unconscious hand which was typing, not the autistic people.
-* Counteract by "blinding":
-** Use of placebos
-** Observer kept blind
-** *Double-blind studies*: Neither researcher nor subject know what's being done exactly.
-
-=== Validity
-
-* *Criterion Validity*: Check validity by correlating it with another (more direct) index.
-* *Face Validity*: Procedure measures what it supposed to measure.
-
-=== Reliability
-
-* Measures errors (not bias)
-* Indicated repeatable results (replicability)
-* Variability "*p*"
-* Inter-observer reliability: A and B observe the same phenomena.
-* Operational Definition: What exactly is the intention to measure.
-* *Replicability*: Replicating studies
-** Reproducing same experiments yields only 30% similar results.
-** Science is conservative, hesitant to novel findings.
-
-=== Samples
-
-* Randomized, between-group
-* Not representative, e.g. WEIRD (Western, Educated, Industrialized, Rich and Democratic)
+** Random assignments (avoid biased samples).
+** Representative subjects (see below).
+* Leads to false conclusion, and can't be detected by statistics.
 
 === Bias VS Random Variation
 
@@ -217,27 +220,89 @@ image::bias_error.jpg[Bias Error,200,100]
 ** Target C shows a combination of both, where the hits are consistently off considerably, a beginner with a defect bow.
 * (Inferential) Statistics helps!
 
+=== Expectancy
+
+* Humans have wishes, and unintentionally influence outcome.
+* *Subject-expectancy effect*
+** Knowing being observed changes behavior.
+** Believe in powers, placebo, link:/phenomena/hawthorne_effect.html[Hawthorne Effect]
+** E.g. taking a drug leads to changes.
+* *Observer-expectancy effect*:
+** Also see the "Clever Hans" story above
+** Example of "The Facilitated-Communication Debacle".
+*** *Autistic people* had no language ability, couldn't express themselves verbally.
+*** Facilitators were holding autistic people's hand for typing on a keyboard.
+*** Autistic people seemed to be able to type meaningful statements.
+*** The motivation to believe was huge, alone in US 100mio USD was spent for this.
+*** Unfortunately it was the facilitators unconscious hand which was typing, not the autistic people themselves.
+*** Sometimes leading to prosecutions due to claims of (false) sexual abuse (psychotherapy?).
+*** Solved by showing a picture to the autistic person, but not to the facilitator.
+*** They had no bad intentions, unconsciously they were deluded by the effect of their own expectations.
+* Counteract expectancy effects by "*blinding*":
+** Remove the knowledge of what is being then, thus remove expectations and influences.
+** Observer as well as subject kept blind (if possible, which sometimes is not).
+** *Double-blind studies*: Neither researcher nor subject know what's being done exactly.
+** Use of placebos.
+
+.Biased experiment with keyboard writing autism people: Who is typing?
+image::bias_autism.jpg[Autism,200,100]
+
+=== Reliability
+
+* Indicating *repeatable* results. Measures errors, not bias.
+** E.g. measuring thumb length two times yields *same result*.
+* Variability "*p*".
+* *Interobserver (interrater) Reliability*: Same observable by different researchers.
+* *Operational Definition*: What exactly is the intention to measure.
+* Also replicating earlier studies.
+** Reproducing same experiments yields only 30% similar results.
+*** Some yielded significant results by mere chance (5% chance).
+** When context changes (way research is done), subtle differences can impact the result.
+** Science is conservative, hesitant to novel findings.
+
+=== Validity
+
+* Valid means, it measures/predicts what is *intended to*.
+* More critical than reliability, as source of bias.
+* *Criterion Validity*: Check validity by correlating it with another (more direct) index.
+* *Face Validity*: Procedure measures what it supposed to measure.
+
+=== Samples
+
+* Randomized: In order to prevent mere chance results.
+** E.g. when subjects have a clear preference towards one option, there will be a biased sample.
+** Hard to generalize to all of humanity.
+* *Biased sample*: Sample not representative of the larger population.
+* Between-group: See above.
+* Avoid non-representative groups.
+** E.g. Only WEIRD or college students.
+
+.Most research is conducted with people from Western, Educated, Industrialized, Rich and Democratic societies (WEIRD).
+image::bias_error.jpg[Bias Error,200,100]
+
 [#sec-ethics]
 == Ethics
 
 === Humans
 
-* *Informed consent*: Know what's about to happen, including risks.
-* *Privacy*: Ensure anonymity.
-* *Minimum harm*: Harm outweighs the benefits.
+* *Informed consent*: Know what's about to happen, including risks, beforehand.
+* *Privacy*: Subjects may hold information back, and ensure their anonymity.
+* *Minimum discomfort/harm*: Harm outweighs the benefits.
 * *Can quit*: Subject can quit at any given time.
-* *Deception*: Controversial, as sometimes needed.
-* *Debriefing*: Inform about result/findings.
-Reveal any deceptions.
+* *Deception*: Controversial, as sometimes needed ("white lies").
+* *Debriefing*: Inform about result/findings. Reveal any deceptions.
 
 === Animals
 
 * Things that would be unethical to humans, can be done to animals sometimes.
+** *Surgeries*: Implant diodes, use chemicals to impair brain.
+** *Breeding*: Artificial selection.
 * *Minimal suffering*: And well cared.
-* *Surgeries*: Implant diodes, use chemicals to impair brain.
-* *Breeding*: Artificial selection.
 * *Balance*: Suffering and benefit.
-* *Applicability*: Must be possible to apply to humans (reduce suffering).
+* *Applicability*: Must be possible to apply to humans (reduce our suffering).
+
+Has already helped considerably to reduce human suffering, thanks mostly to rats and pigeons.
+Experiments with chimpanzees, our closest genetic relatives, have been banned as they are a endangered species.
 
 === Principles
 
