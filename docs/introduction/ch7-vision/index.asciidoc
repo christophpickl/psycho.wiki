@@ -30,3 +30,5 @@ image::https://img.youtube.com/vi/-Oo7W0TB-iI/0.jpg[Why Do We See Colors 3,300]
 == Multisensory
 
 * link:/phenomena/mcgurk_effect.html[McGurk Effect]
+
+== Additional Resources

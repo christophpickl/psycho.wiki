@@ -1,7 +1,7 @@
 Checklist Per Summary:
 
 // set raw structure by mindmap
-// keywords
+// keywords + check list in books
 // keypeople
 // people add content + back-reference here
 // pictures

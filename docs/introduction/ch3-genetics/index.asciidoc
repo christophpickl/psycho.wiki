@@ -1,5 +1,11 @@
 = Chapter 3 - Genetics, Evolution
 
+// keywords + check list in books
+// keypeople
+// people add content + back-reference here
+// pictures
+// check all for typos
+
 Subpages::
 
 * link:cheatsheet.html[Cheatsheet]
@@ -8,3 +14,201 @@ Subpages::
 .Mindmap of chapter 3 (link:https://app.wisemapping.com/c/maps/1207608/edit[Source])
 [link=mindmap.png]
 image::mindmap.png[Mind Map,100%,100]
+
+== Keywords
+
+- *Biological preparedness*:
+- *Homology / Analogy*:
+- *Parental investment*:
+- *Naturalistic Fallacy*: The assumption that evolution (nature) has moral values, like humans do.
+
+== Keypeople
+
+== Basics
+
+=== Chromosomes
+
+* Sexual Reproduction
+** Mitosos
+*** Identical
+*** All* cells divide
+** Meiosis
+*** Random, mutation
+*** Egg/sperm
+** Zygote
+*** Egg/sperm fusion
+*** Twins
+**** Monoygotic, identical
+**** Dizygotic, fraternal
+* 23 Pairs
+** Locus
+*** Homozygous
+*** Heterzygous
+**** Alleles: dominant / recessive
+** 1 Sex Pair
+*** XX Female
+*** XY Male
+
+=== Genes
+
+* Genes > Chromosomes > DNA
+* About 20k, same as chimps/mice
+* Protein synthesis
+** Amino Acids
+** Enzymes: Control chemical reactions
+* Influence behavior
+** Indirect control
+** Bodily structures
+
+=== Misc
+
+* Types:
+** Phenotype: Observables
+** Genotype: Inherited
+* Heredity:
+** Mendel
+** Pea plants
+** Dominant / recessive
+** Fixed ratio
+** Example: Sickle-cell anemia, leading to anti-malaria
+
+== Inheritance
+
+* Singel/Mendelian
+** Categorical
+** Fearful dogs
+** Influence environment
+* Polygenic
+** Continuous
+*** Normal distribution
+** Selective breeding
+*** Tyron's maze rats
+*** Russian tame foxes
+* Epigenetics
+** Genes turned on/off
+** Transgenerational
+*** E.g. Dutch hunger winter
+
+== Natural Selection
+
+* Natural versus artificial breeding
+* Concepts
+** Offspring overproduction
+** Traits variation
+*** Mutation
+**** Replication "errors"
+**** Meiosis
+** Inherited differences
+** Fit environment
+*** Survive/offspring
+* "Rapid Evolution"
+** Environmental changes
+** Finches
+*** Seeds, beaks
+* Foresight Mistakes
+[arabic]
+.. No future purpose
+.. No ranking
+.. No morality, "naturalistic fallacy"
+
+=== Functionalism
+
+* Genetic drift
+* Explanations
+** Distal
+*** Next generation
+*** Ultimate causation
+** Proximal
+*** Immediately
+** Phenomena
+*** Adaptation
+**** E.g. Umbilical chord, naval button
+*** Side-effects
+*** By-products
+*** Chance
+** Vestigial characteristics
+*** E.g. baby grasping (hair of chimp mother)
+
+=== "Instincts"
+
+* Alias: "Species-typical behavior"
+// TODO explain why book emphasizes this
+* Cross-species
+** Homology
+*** Common ancestor
+*** E.g. apes and us share some
+** Analogy
+*** Convergent evolution
+*** Inferring distal functions
+*** E.g. Wings in different species (no common ancestor)
+** 2 distinct smiles
+* Biological preparedness
+** Anatomical structures
+*** E.g. pelvis tilt to walk upright
+** Permit/motivate certain behavior
+* 6 basic emotional expressions
+** Even blind people show them.
+* Examples
+** Eyebrow flash
+** Sparrow's song
+
+== Evolutionary Analysis
+
+=== Mating
+
+* Systems
+** Monogamy
+*** Sexual or social
+** Polygyny
+** Polyandry
+** Promiscuity
+* Parental investment
+** Triver's theory
+** Competition
+*** Size, strength
+*** Aggressiveness
+* Humans
+** Compared to Bonobos :)
+** Un-/faithfulness
+** Jealousy
+** Romantic love
+** Bonding
+
+=== Aggression
+
+* Resources
+** Food
+** Mates
+** Shelter
+** Social status
+* Forced Sex
+** Male
+** Increase reproduction
+** Pass genes
+*** Imoral
+
+=== Helping
+
+* Cooperation
+** Work together
+** Helping self
+** Increase chances
+* Altruism
+** Theories
+*** Kin selection
+**** Relatives
+**** Gene survival
+**** Wording
+***** Sub topic
+***** Brother, sister ("Vaterland")
+*** Reciprocity
+**** Long-term cooperation
+**** E.g. when receiving a present, wanting to give a favor back
+** Helping others
+*** At cost of oneself
+*** Broader view: Not truly
+* Promote others survival/reproduction
+
+== Additional Resources
+
+None (yet).

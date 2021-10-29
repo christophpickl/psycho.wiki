@@ -18,3 +18,5 @@ image::mindmap.png[Mind Map,100%,100]
 
 * US ... unconditioned stimulus
 * CR ... conditioned response
+
+== Additional Resources
