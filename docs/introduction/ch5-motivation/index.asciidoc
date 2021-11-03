@@ -1,6 +1,5 @@
 = Chapter 5 - Motivation, Emotion
 
-// set raw structure by mindmap
 // pictures
 // keywords + check list in books
 // keypeople

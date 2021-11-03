@@ -1,6 +1,5 @@
-= Chapter 6 - Senses
+= Chapter 6 - Sensation and Perception
 
-// set raw structure by mindmap
 // keywords + check list in books
 // keypeople
 // people add content + back-reference here
@@ -19,5 +18,173 @@ Subpages::
 .Mindmap of chapter 6 (link:https://app.wisemapping.com/c/maps/1209467/edit[Source])
 [link=mindmap.png]
 image::mindmap.png[Mind Map,100%,100]
+
+== Keyterms
+
+- *Psychophysics*:
+- *Transduction*: Translation from an external physical event (sound waves, smell molecules, light photons, kinetic energy) to a bodily stimulus (electrical signals in neurons).
+
+== Keypeople
+
+== Physiology
+
+* Overview of sensory processes
+* Sensory area
+** Sensory experience
+* Transduction
+** Physical stimuli
+** Sensory receptors
+** Electrical changes
+*** Receptor potentials
+*** Action potentials
+* Sensory coding
+** Neural patterns
+*** Larger potentials
+*** Faster rates
+** Stimuli information
+** Quality differences
+*** Ratio of receptors/neurons
+* Sensory adaptation
+** Respond to change
+** Continuous stimulus
+*** Desensitize
+
+== Psychophysics
+
+* Definition
+** Relationship
+** Stimuli characteristics
+** Sensory experience
+* Sensory thresholds
+** Lowest detectable
+** Difference threshold
+*** jnd - Just Noticable difference
+*** Weber's Law: Constant propertion
+* Signal detection depends on:
+** Physical intensity
+** Psychological state
+
+== Smell
+
+* Facts
+** Approx. 400 neuron types
+*** Responsive molecules
+*** Reach olfactory epithelium
+*** Olfactory bulbs
+**** Different responses
+**** Distinguish scents
+** Flavor of foods
+*** Nouse-mouth gate
+** Sensitivity
+*** Women better than men
+*** Decline with age
+*** Genes, experience
+* Communication
+** Pheromones
+*** Chemical messengers
+*** Mixed evidence for humans
+**** Not evolutionary needed
+* People identification
+** Incest avoidance
+** Mothers-infats
+*** Bonding
+** Choose mates
+*** Enhance gene variety (rats! humans?)
+
+== Taste
+
+* Facts
+** Taste buds
+*** Receptors
+**** Neural impulse
+**** Taste neurons
+**** Primary taste area
+**** Frontal lobe
+*** Located in tongue, mouth, throat
+** Six types:
+*** Sweet
+*** Salty
+*** Sour
+*** Bitter
+*** Umami
+*** Fat
+* Experience (evolution)
+** Pleasant
+*** Nutrients
+** Unpleasant
+*** Sour, bitter
+*** Harmful, poisonous
+*** Bitter = poison
+**** Kids+women sensitive to
+**** Natural selection
+
+== Pain
+
+* Facts
+** 3 experience components:
+*** Sensory
+*** Primary emotion/motivation
+*** Secondary emotion/motivation
+*** (Different brainparts)
+** Receptors
+*** Pain sensory neurons
+**** Free nerve endings
+**** Two pain waves
+***** A-delta fibers
+****** Myelinated, thick, fast
+****** First quick response
+***** C-fibers
+****** Unmyelinated, thin, slow
+****** Second slow response
+* Modulation
+** Gate-control area
+*** Input pain neurons
+*** Passing through gates
+*** Higher brain areas
+** Enhanced pain sensitivity
+*** Protect from harm
+*** When ill/injured
+** Pain inhibition
+*** PAG
+**** A brain area
+*** Endorphins
+*** Analgasia
+**** By believe
+**** By stress
+
+== Hearing
+
+* Facts
+** Vibration (air&co)
+** Wave
+*** Amplitude: Volume
+*** Frequency: Pitch
+** Ear parts
+*** Outer: Funnel to receive/transport
+*** Middle: Amplify
+*** Inner: Cochlea to transduct/code
+** Deafness
+*** Conduction
+**** Middle ear rigidity
+*** Sensorineural
+**** Damage inner ear
+**** Damage auditory nerve
+*** Cochlea implant
+* Pitch perception
+** Basilar Membrane
+** Peak different positions
+** "Traveling Wave Theory"
+*** Age hearing loss
+** Primary auditory cortex
+*** Tonotypical
+* Sense
+** Locating
+*** Arrival time
+** Complex analysis
+*** Cortex
+** Phonemic restoration
+*** Sensory experience influenced
+*** By context
+*** By meaning
 
 == Additional Resources
