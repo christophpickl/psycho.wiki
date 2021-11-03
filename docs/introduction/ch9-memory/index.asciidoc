@@ -3,7 +3,6 @@
 // TODO refer to movie memento
 // TODO refer to phenomena/HM case
 
-
 Subpages::
 
 * link:cheatsheet.html[Cheatsheet]
@@ -18,3 +17,7 @@ Subpages::
 - *Self-generated retrieval cues*:
 
 == Keypeople
+
+== Additional Resources
+
+None.

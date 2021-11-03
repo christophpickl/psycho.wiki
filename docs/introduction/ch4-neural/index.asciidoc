@@ -18,11 +18,11 @@ image::mindmap.png[Mind Map,100%,100]
 
 == Keywords
 
-- TODO
+- *foo*:
 
 == Keypeople
 
-- TODO
+// TODO people from contemporary experiments
 
 == Neurons
 
@@ -184,6 +184,10 @@ image::neuron.jpg[Neuron Anatomy,500]
 ** Borca
 ** Wernicke
 
+.YouTube Video: About Lateralization - "Why Do We Have Two Brains?"
+[link=https://www.youtube.com/watch?v=yz4AQY580o4]
+image::https://img.youtube.com/vi/yz4AQY580o4/0.jpg[Lateralization 3,300]
+
 == Changes
 
 * Growth/reorganization
@@ -212,7 +216,3 @@ image::LTP.jpg[LTP,400]
 == Additional Resources
 
 * https://nobaproject.com/modules/the-brain
-
-.YouTube Video: About Lateralization - "Why Do We Have Two Brains?"
-[link=https://www.youtube.com/watch?v=yz4AQY580o4]
-image::https://img.youtube.com/vi/yz4AQY580o4/0.jpg[Lateralization 3,300]

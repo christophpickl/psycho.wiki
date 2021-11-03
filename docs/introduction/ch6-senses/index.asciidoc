@@ -19,12 +19,16 @@ Subpages::
 [link=mindmap.png]
 image::mindmap.png[Mind Map,100%,100]
 
-== Keyterms
+== Keywords
 
 - *Psychophysics*:
 - *Transduction*: Translation from an external physical event (sound waves, smell molecules, light photons, kinetic energy) to a bodily stimulus (electrical signals in neurons).
 
 == Keypeople
+
+* Foo bar
+// TODO people from contemporary experiments
+
 
 == Physiology
 
@@ -188,3 +192,5 @@ image::mindmap.png[Mind Map,100%,100]
 *** By meaning
 
 == Additional Resources
+
+None.

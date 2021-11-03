@@ -4,3 +4,5 @@ Subpages::
 
 * link:cheatsheet.html[Cheatsheet]
 * link:focus_questions.html[Focus Questions]
+
+Why would someone, without the inborn tendency to find babys and children cute, deal with developmental psychology? True, for some this might be of no interest, still we can learn a lot about adults by looking on how children developer. As in: "Is a zebra a white horse with black stripes, or a black horse with white stripes?" This can be answered if we look at the animal while it was still young.

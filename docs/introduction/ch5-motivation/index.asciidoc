@@ -15,6 +15,14 @@ Subpages::
 [link=mindmap.png]
 image::mindmap.png[Mind Map,100%,100]
 
+== Keywords
+
+- *foo*:
+
+== Keypeople
+
+// TODO people from contemporary experiments
+
 == Motivation
 
 == Reward
@@ -168,3 +176,7 @@ image::brain_waves.jpg[Brain Waves,500,100]
 *** Evaluate senses
 *** Survive/well-being
 *** Body response
+
+== Additional Resources
+
+None.

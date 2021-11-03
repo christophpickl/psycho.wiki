@@ -1,6 +1,5 @@
 = Chapter 7 - Vision
 
-// set raw structure by mindmap
 // keywords + check list in books
 // keypeople
 // people add content + back-reference here
@@ -15,6 +14,14 @@ Subpages::
 .Mindmap of chapter 7 (link:https://app.wisemapping.com/c/maps/1209468/edit[Source])
 [link=mindmap.png]
 image::mindmap.png[Mind Map,100%,100]
+
+== Keywords
+
+- *foo*:
+
+== Keypeople
+
+// TODO people from contemporary experiments
 
 == Physiology
 
@@ -176,3 +183,4 @@ image::https://img.youtube.com/vi/-Oo7W0TB-iI/0.jpg[Why Do We See Colors 3,300]
 
 == Additional Resources
 
+None.

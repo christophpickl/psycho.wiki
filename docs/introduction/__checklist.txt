@@ -3,6 +3,6 @@ Checklist Per Summary:
 // set raw structure by mindmap
 // pictures
 // keywords + check list in books
-// keypeople
+// keypeople + from experiments/research
 // people add content + back-reference here
 // check all for typos
