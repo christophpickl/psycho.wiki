@@ -1,10 +1,10 @@
 = Chapter 5 - Motivation, Emotion
 
 // set raw structure by mindmap
+// pictures
 // keywords + check list in books
 // keypeople
 // people add content + back-reference here
-// pictures
 // check all for typos
 
 Subpages::
@@ -16,9 +16,156 @@ Subpages::
 [link=mindmap.png]
 image::mindmap.png[Mind Map,100%,100]
 
+== Motivation
+
+== Reward
+
+* Synonyms
+** Incentives
+** Reinforcers
+** Goals
+* Neurotransmitter
+** Dopamine
+*** Wanting
+*** Reinforcement
+**** Learn
+**** Predict
+**** Obtain
+*** Addiction
+**** Craving to obtain (not liking)
+**** Super-learning (Cue = Drug)
+**** Gambling (unpredictability)
+** Endorphine
+*** Liking
+* Neurologically
+** Nucleus Accumbens
+** In Basal Ganglia
+** Medial Forebrain Bundle
+*** Rat lever
+* Components
+** Liking
+*** Subjective pleasure
+** Wanting
+*** Desire to obtain
+** Reinforcement
+*** Learning
+
 == Drives
+
+* "Motivational state"
+* Central-State Theory
+** Central drive system
+** Neural activity
+** Hypothalamus
+* Categories (for mammals)
+** Regulatory: Homeostasis, hunger/thirst
+*** Homeostasis
+**** Keep internal conditions constant
+**** Case of the "salt boy" (wisdom of the body)
+** Safety: Fear, anger, sleep
+** Reproductive: Sex, caring kin
+** Social: Friendship, acceptance
+** Educative: Play, explore, curiosity
+** (Aesthetics): Art, play, impress, tap into others
+
+=== Hunger
+
+* A regulatory drive
+* Hypothalamus
+** Arcuate Nucelus
+** Feedback appetite control
+*** Stimulate
+*** Inhibit
+* PYY
+** Reduce hunger
+* Leptin
+** A hormone
+** Produced by fat cells
+** Reduce appetite
+* Sensory stimuly
+** Sensory-specific satiety
+** Boost cues
+* Obesity
+** Cultural differences
+*** Across: Environmental
+*** Within: Genetic
+** Decrease food
+*** Reduced basal metabolism
+*** Harder weight loss
+** Prenatal nutrition
+*** Thrifty phenotypes
+*** Predictive adaptive response
+** Maintain weight
+*** Good nutrition
+*** Regular exercise
 
 === Sleep
 
+* A non-regulatory drive (like sex)
+* Function
+** Preserve & protecct
+** Body-restoration
+** REM
+*** Brain maintenance
+*** Learning
+* Deprivation
+** Low performance
+** Insomnia/nonsomnia
+** Vigilance
+* Cycle
+** Circadian
+** Hypothalamus
+*** Suprachiasmatic Nucleus
+** Light-dark
+*** Blue light
+* Stages
+** EEG
+** 90min cycles
+** REM
+*** Stage 4+
+*** Dreams happening
+** Non-REM
+*** Sleep thoughts
+
+
 .Brain Waves
 image::brain_waves.jpg[Brain Waves,500,100]
+
+== Emotions
+
+* Basics
+** Emotion
+*** Targets an object
+*** Subjective
+** Affect
+*** Feeling aspect
+*** Vary
+** No agreed classification
+** Adaptive value
+*** Motivation
+*** Communication
+* Theories
+** Common-Sense
+*** Emotions before body
+** James
+*** Body before emotions
+** Schachter
+*** Peripheral feedback
+**** Via bodily response
+**** Intensity of emotion ("quantity")
+*** Cognition
+**** Type of emotion ("quality")
+** Ehmon
+*** Facial muscles
+* Brain mechanisms
+** Lateral PECs
+*** Emotional response
+**** Withdrawal
+**** Approach
+** PFC
+*** Experience emotions
+*** Act on emotions
+** Amygdala
+*** Evaluate senses
+*** Survive/well-being
+*** Body response
