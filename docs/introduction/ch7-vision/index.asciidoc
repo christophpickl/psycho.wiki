@@ -1,5 +1,12 @@
 = Chapter 7 - Vision
 
+// set raw structure by mindmap
+// keywords + check list in books
+// keypeople
+// people add content + back-reference here
+// pictures
+// check all for typos
+
 Subpages::
 
 * link:cheatsheet.html[Cheatsheet]

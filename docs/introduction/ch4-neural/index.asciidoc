@@ -1,5 +1,11 @@
 = Chapter 4 - Neural Control
 
+// keywords + check list in books
+// keypeople
+// people add content + back-reference here
+// pictures
+// check all for typos
+
 Subpages::
 
 * link:focus_questions.html[Focus Questions]
@@ -18,12 +24,189 @@ image::mindmap.png[Mind Map,100%,100]
 
 - TODO
 
-== Content
+== Neurons
+
+* Types
+.. Sensory-
+.. Motor-
+.. Inter-
+* Anatomical Structures
+** Body (Soma)
+** Dendrites (input)
+** Axons (output)
+** Myelin Sheath (insulation, speeding up)
+* Functioning
+** Resting Potential (electrical imbalance)
+** Action Potential
+*** Reverse polarization
+*** All-or-nothing
+*** Variable rate
+*** Speed depends: Diamater, myelination
+* Synapses
+** Neurotransmitter
+** Synaptic cleft
+** Excitory/Inhibitory
+* Development
+** Build
+*** Neurogenesis
+*** Synaptogenesis
+** Destory
+*** Synaptic pruning
+*** Selective death
+* Mirror Neurons
+** Cortex
+** Observe thus engage
+** Basis for: Imitation, social learning
 
 .Anatomy of a neuron
 image::neuron.jpg[Neuron Anatomy,500]
 
-.Long-term potentiation
+== Mapping
+
+* Methods
+** Observe behavior when:
+*** Damaged
+*** Stimulated
+** Observe neurons when:
+*** Doing a task
+* Techniques
+** Electrical
+*** EEG
+**** Superficial electrical activity
+**** ERPs
+*** TMS
+**** Magnetic
+**** Blocks
+*** tDCS
+**** Stimulation
+** Anatomical
+*** MRI
+**** Magnetic energy changes
+*** DTI
+**** Water diffusion
+** Metabolic
+*** PET
+**** Radioactive tracer
+*** fMRI
+**** Bloodflow
+* Animal Experiments
+** Lesions
+*** Electrical
+*** Chemical
+** Stimulation
+** Single neuron
+*** Micro-electrodes
+
+== Functional Organization
+
+* Nervous System (NS)
+** CNS
+*** Spinal cord
+**** Conduit
+**** Reflexes
+**** Pattern generator
+*** Brain
+** PNS
+*** ANS (Autonomic)
+**** Sympathicus
+**** Parasympathicus
+*** SNS (Somatic)
+*** Cranial/spinal nerves
+* Cerebral Cortex
+** 2 Hemispheres
+** 4 Lobes
+*** Frontal-
+*** Parietal-
+*** Temporal-
+*** Occiptal-
+** Areas
+*** Primary sensory/motor
+**** Topographical
+**** Homunculus
+*** Association cortex
+**** Thoughts
+*** Prefrontal-/Premotor Association
+**** Action programs
+* Subcortical
+** Brainstem
+*** Spinal cord extensions
+** Thalamus
+*** Relay (sensory, motor)
+** Cerebellum/Basal ganglia
+*** Coordination
+** Hypothalamus/Limbic
+*** Emotion
+*** Motivation
+
+== Hormones
+
+* Chemical messengers
+* Duration
+** Short, e.g. stress
+** Long, Permanent
+* Sex drive
+** Testosterone
+*** Confidence boost
+*** Competition, aggression
+** Fertility
+*** Adrenal androgens
+* Influences behavior
+** Growth
+** Metabolism
+** Brain activity
+*** Drives
+*** Moods
+* Endocrine glands
+** Pituitary
+*** "Mastergland"
+*** Controlled by brain
+** Pineal
+** Thyroid, Parathyroid
+** Adrenal
+** Pancreas
+** Gonads
+*** Testes
+*** Ovaries
+
+== Hemispheres
+
+* Corpus Collosum
+** Bridge between both hemispheres
+* Split-brain
+** When bridge is cut through
+** Independent study
+* Left
+** Language production
+** Rationalization: Contradictory actions
+* Right
+** Visuspatial
+* Aphasia
+** Borca
+** Wernicke
+
+== Changes
+
+* Growth/reorganization
+** Rich environment
+*** Larger neurons
+*** More neurons
+*** New neurons
+** Learn skill
+*** More involved
+*** Spatial
+**** Hippocampus
+**** E.g. London taxidriver
+* LTP
+** Strong synpases
+** Hebb's theory
+*** Pre-/Post-synaptic
+** Bigger axon terminals
+** New postsynaptic receptors
+* Human big brains
+** Association cortex (thoughts)
+** Gradula changes
+
+.Long-term potentiation wires connections stronger when they fire together.
 image::LTP.jpg[LTP,400]
 
 == Additional Resources

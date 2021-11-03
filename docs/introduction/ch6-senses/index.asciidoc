@@ -1,5 +1,12 @@
 = Chapter 6 - Senses
 
+// set raw structure by mindmap
+// keywords + check list in books
+// keypeople
+// people add content + back-reference here
+// pictures
+// check all for typos
+
 Including: Smell, Taste, Pain, Hearing, Psychophysics.
 
 // "broca's aphasia" => "i am groodge"
