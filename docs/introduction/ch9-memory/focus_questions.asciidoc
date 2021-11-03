@@ -116,49 +116,50 @@ PS: He lost his family, job and everything and became a circus attraction.#
 . (a) What is hierarchical organization, and (b) how can such an organization facilitate encoding into long-term memory?
 ** [hiddenAnswer]#(a) Memories are clustered to form (recursive) categorization. (b) Grouping information by main features (structured/ordered/categorized), encoding and extraction is easier thus improved.#
 
-. How might visualization help improve memory for verbally presented information?
-** [hiddenAnswer]#Bar.#
+. How might *visualization* help *improve* memory for verbally presented information?
+** [hiddenAnswer]#1) Additional distinct visual memory trace, thus increasing chance of remembering. 2) Chunking verbally presented ideas into efficient ways. 3) Linking new information with old ("mental walk" as performed by memory championships). 4) Brains are better at recognizing objects, than remembering "raw words", with its massive visual store.#
 
-. What evidence supports the theory that long-term memories first exist in a labile (unstable), hippocampal-dependent state – and if then, if not lost, that they are gradually consolidated into a more stable form that doesn't depend on the hippocampus?
-** [hiddenAnswer]#Bar.#
+. What *evidence* supports the theory that long-term memories first exist in a labile (unstable), hippocampal-dependent state – and if then, if not lost, that they are gradually consolidated into a more stable form that doesn't depend on the hippocampus?
+** [hiddenAnswer]#Neuroimaging shows, when people recall new info, the hippocampus is active; when people recall old info, cerebral cortex (but not hippocampus) is active.#
 
-. What might be the value of the increased modifiability of long-term memories that occurs during retrieval?
-** [hiddenAnswer]#Bar.#
+. What might be the value of the increased *modifiability* of long-term memories that occurs during *retrieval*?
+** [hiddenAnswer]#It's beneficial as it updates our memory to the actual present reality (e.g. appearance of my car). PS: Recalling (active) leads to better learning/grades than reading (passive).#
 
 . What is some evidence that sleep promotes the durability and quality of long-term memory?
-** [hiddenAnswer]#Bar.#
+** [hiddenAnswer]#People were given a task, some slept, some didn't after it. The "sleeping group" achieved better results. (this occurs in deep sleep/non-REM sleep)#
 
-. What do the principles of association by contiguity and association by similarity say about retrieval from long-term memory?
-According to James, how does the second principle depend on the first?
-** [hiddenAnswer]#Bar.#
+. (a) What do the principles of "association by contiguity" and "association by similarity" say about retrieval from long-term memory?
+(b) According to James, how does the second principle depend on the first?
+** [hiddenAnswer]#(a) *Contiguity* makes us remember/associate things that happened along with it (shortly after) in the past in terms of *time* (apple and seeing red, hearing sound, tasting sweet). *Similarity* makes us remember things which share common properties (apple, rose, due to redness), thus are stored "together" in *quality* but don't need to be experienced together (same time). (b) ???#
+// TODO second part of question not answered in book?!
 
-. (a) How might elaborative encoding facilitate retrieval?
-(b) How is the idea supported by a memory testing experiment?
-** [hiddenAnswer]#Bar.#
+. (a) How might *elaborative encoding* facilitate retrieval?
+(b) How is the idea supported by a *memory testing experiment*?
+** [hiddenAnswer]#(a) Elaborative encoding: Learning by thinking deeply about it (rather than just passively suck in information). The more associations to the new info, the more ways there are to retrieve it. (b) People had to remember nouns, and they performed better when writing down hints themselves (3 better than 1), compared with hints written down by someone else (associations are very personal).#
 
-. (a) How is the effect of context on memory adaptive?
+. (a) How is the effect of context on memory *adaptive*?
 (b) What is some evidence that retrieval is best when the retrieval context is similar to the encoding context?
-** [hiddenAnswer]#Bar.#
+** [hiddenAnswer]#(a) Past experiences in a given context are often relevant to future experiences in the same context (environment, situation, etc). (b) Experiments gave people list of words to remember in a room with a certain smell (chocolate/cinnamon), and then asked them remember with/without that specific smell. Even simply imagining the encoding context (where learned) helps to improve retrieval.#
 
 . What does it mean to say that memories are constructed?
-** [hiddenAnswer]#Bar.#
+** [hiddenAnswer]#It's not just like a tape recorder, exactly replaying old memories. Rather it's an active, inferential process guided by knowledge/intuitions about the world and by cues in the present environment. We fill in the gaps by logic/knowledge every time we retell.#
 
 . How did Bartlett demonstrate that culture-specific schemas affect the way that people remember a story?
-** [hiddenAnswer]#Bar.#
+** [hiddenAnswer]#He told people a story, and they remembered details which are in align with their on knowledge/belief (culture-specific schemas), and dropped those which are not in alignment. Not only filling gaps, but removing/changing details.#
 
-. (a) What is some evidence that eye-witnesses' memories, even when very confidently expressed, are not always reliable?
-(b) What is some evidence that suggestions made after the event can influence eye-witnesses' memories?
-** [hiddenAnswer]#Bar.#
+. (a) What is some evidence that *eye-witnesses'* memories, even when very confidently expressed, are *not* always *reliable*?
+(b) What is some evidence that *suggestions* made after the event can *influence* eye-witnesses' memories?
+** [hiddenAnswer]#(a) After DNA testing began, many prisons (sexual abuse) had to be released in the US. (b) E.g. by complimenting being a good witness increases their confidence. By introducing misinformation repeatedly/subtly by detective/cross-examiner. (see study with "cars touching/crashing" while "driving/rushing" into each other with broken glass)#
 
 . (a) How have false memories for childhood experiences been implanted in experiments?
 (b) What evidence indicates that imagination can facilitate false-memory construction?
-** [hiddenAnswer]#Bar.#
+** [hiddenAnswer]#(a) With hypnosis (and also psychotherapy), people can be made to remember false memories. People were made to be lost in a shopping mall, although this never happened. (b) People were asked to imagine a painful medical procedure, and then later asked to remember whether this procedure happened in childhood. 20% of the imagination condition said yes, compared to 5% of the control condition.#
 
-. How might source confusion and social pressure contribute to false-memory construction?
-** [hiddenAnswer]#Bar.#
+. How might (a) *source confusion* and (b) *social pressure* contribute to *false-memory* construction?
+** [hiddenAnswer]#(a) Information about same entity from different sources (first/second hand, reading, imagination) will be tried to align it, obscuring ties between each and its original source, thus memory becomes confounded with another memory. (b) Investigators/psychotherapists might gently pressure people to say what is expected from them. It's being repeated and we gt prais for recalling, thus the more confident we get about this false-memory.#
 
-. Why might differences in executive functions affect one’s prospective memory abilities?
-** [hiddenAnswer]#Bar.#
+. Why might differences in *executive functions* affect one’s *prospective memory* abilities?
+** [hiddenAnswer]#Prospective memory ("mental time travel") stages: Intention forming - Intention maintenance - Intention execution. Executive functions: Plan/regulate thinking/behavior. Intentions are stored in prospective memory, which uses up cognitive resources, thus poor executive functions lead to worse memory. Gets even worse with old age.#
 
 == Think Critically
 
