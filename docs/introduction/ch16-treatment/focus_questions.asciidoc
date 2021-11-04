@@ -1,122 +1,101 @@
 = Focus Questions
 
-. Foo
+. How has Western society’s response to people with serious psychological disorders changed over the centuries? What were the goals of the deinstitutionalization movement?
 ** [hiddenAnswer]#Bar.#
 
-. Foo
+. How do assertive community treatment programs attempt to help the severely mentally
+disordered and their families?
 ** [hiddenAnswer]#Bar.#
 
-. Foo
+. What are the major categories of mental health providers?
 ** [hiddenAnswer]#Bar.#
 
-. Foo
+. According to a survey conducted in the United States, where do people with psychological disorders typically find treatment, and what types of treatment do they find?
 ** [hiddenAnswer]#Bar.#
 
-. Foo
+. What is known about the mechanisms, effectiveness, and limitations of drugs used to treat schizophrenia, generalized anxiety and depression?
 ** [hiddenAnswer]#Bar.#
 
-. Foo
+. What are three different reasons why symptoms of a disorder may decline after being treated with a drug?
 ** [hiddenAnswer]#Bar.#
 
-. Foo
+. What evidence suggests that only a small percentage of the improvement following drug treatment for depression results from the chemical effects of the drug? Why might the power of suggestion, or expectancy, be especially effective in the treatment of depression?
 ** [hiddenAnswer]#Bar.#
 
-. Foo
+. Under what conditions and how is ECT used to treat depression?
 ** [hiddenAnswer]#Bar.#
 
-. Foo
+. How are modern, refined forms of psychosurgery sometimes used today in the treatment of obsessive-compulsive disorder?
 ** [hiddenAnswer]#Bar.#
 
-. Foo
+. What is the advantage of deep brain stimulation over current forms of psychosurgery?
 ** [hiddenAnswer]#Bar.#
 
-. Foo
+. According to psychodynamic therapists, what are the underlying sources of psychological disorders?
 ** [hiddenAnswer]#Bar.#
 
-. Foo
+. According to psychodynamic therapists, what is the relationship between symptoms and disorders?
 ** [hiddenAnswer]#Bar.#
 
-. Foo
+. How do psychodynamic therapists use patients’ free associations, dreams, and “mistakes” as routes to learn about their unconscious minds?
 ** [hiddenAnswer]#Bar.#
 
-. Foo
+. In psychodynamic therapy, how do resistance and transference contribute to the therapeutic process?
 ** [hiddenAnswer]#Bar.#
 
-. Foo
+. According to psychodynamic theories, how do insights into the patient’s unconscious conflicts bring about a cure?
 ** [hiddenAnswer]#Bar.#
 
-. Foo
+. What is the primary goal of humanistic therapy? How does that goal relate to existentialist philosophy?
 ** [hiddenAnswer]#Bar.#
 
-. Foo
+. How do the therapist’s nondirective approach, empathic listening, and genuine positive regard contribute to the client’s recovery, according to humanistic therapist?
 ** [hiddenAnswer]#Bar.#
 
-. Foo
+. How has contingency management been used to improve children’s behaviour and motivate abstinence in drug abusers?
 ** [hiddenAnswer]#Bar.#
 
-. Foo
+. What is the theoretical rationale for treating specific phobias by exposing clients to the eared objects or situations?
 ** [hiddenAnswer]#Bar.#
 
-. Foo
+. What are three ways of exposing clients to feared objects or situations, and what are the advantages of each?
 ** [hiddenAnswer]#Bar.#
 
-. Foo
+. How did virtual exposure treatment help Miss Muffet overcome her fear of spiders?
 ** [hiddenAnswer]#Bar.#
 
-. Foo
+. How is behaviour therapy distinguished from cognitive therapy?
 ** [hiddenAnswer]#Bar.#
 
-. Foo
+. According to cognitive therapists, what is the source of clients’ behavioural and emotional problems?
 ** [hiddenAnswer]#Bar.#
 
-. Foo
+. How did Ellis explain people’s negative emotions in terms of their irrational beliefs?
 ** [hiddenAnswer]#Bar.#
 
-. Foo
+. What is the purpose of homework in cognitive therapy?
 ** [hiddenAnswer]#Bar.#
 
-. Foo
+. In what sense is a cognitive therapist initially a teacher and later a consultant?
 ** [hiddenAnswer]#Bar.#
 
-. Foo
+. How does Beck’s treatment of a depressed woman illustrate his approach to identifying and correcting maladaptive, automatic thoughts?
 ** [hiddenAnswer]#Bar.#
 
-. Foo
+. Why must we rely on experiments rather than case studies to assess the effectiveness of psychotherapy?
 ** [hiddenAnswer]#Bar.#
 
-. Foo
+. How did an experiment in Philadelphia demonstrate the effectiveness of behaviour therapy and psychodynamic therapy?
 ** [hiddenAnswer]#Bar.#
 
-. Foo
+. What is the evidence that psychotherapy works and that for some disorders it works as well as, or better than, standard drug treatments?
 ** [hiddenAnswer]#Bar.#
 
-. Foo
+. What general conclusions have been drawn from research comparing different forms of psychotherapy?
 ** [hiddenAnswer]#Bar.#
 
-. Foo
+. How are support, hope, and motivation provided within the framework of standard types of psychotherapy? What evidence suggests that these common factors contribute to the therapy’s effectiveness?
 ** [hiddenAnswer]#Bar.#
-
-. Foo
-** [hiddenAnswer]#Bar.#
-
-. Foo
-** [hiddenAnswer]#Bar.#
-
-. Foo
-** [hiddenAnswer]#Bar.#
-
-. Foo
-** [hiddenAnswer]#Bar.#
-
-. Foo
-** [hiddenAnswer]#Bar.#
-
-. Foo
-** [hiddenAnswer]#Bar.#
-
-. Foo
-** [hiddenAnswer]#Bar.#
-
 
 == Think Critically
 
