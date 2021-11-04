@@ -1,27 +1,27 @@
 = Focus Questions
 
 . How would you construct a test to assess a person’s ability to perceive analogies?
-** [hiddenAnswer]#Bar.#
+** [hiddenAnswer]#Either verbally, as in "X is to Y, as A is to ..." or visually with a Raven's problem (finish the sequence of graphics).#
 
 . What is some evidence concerning the usefulness of analogies in scientific reasoning?
-** [hiddenAnswer]#Bar.#
+** [hiddenAnswer]#Charles Darwin, Johannes Kepler, both found their findings through analogies. Neuroscience used computer analogy to progress in understanding.#
 
-. How are analogies useful in judicial and political reasoning?
-What distinguishes a useful analogy from a misleading one?
-** [hiddenAnswer]#Bar.#
+. (a) How are analogies useful in judicial and political reasoning?
+(b) What distinguishes a useful analogy from a misleading one?
+** [hiddenAnswer]#(a) It makes it easier to understand for the audience, as it is more concrete/tangible/reachable rather abstract. (b) As long as structural relationships hold true it's useful, otherwise it's misleading.#
 
-. What is inductive reasoning, and why is it also called hypothesis construction?
-Why is reasoning by analogy inductive?
-** [hiddenAnswer]#Bar.#
+. (a) What is inductive reasoning, and (b) why is it also called hypothesis construction?
+(c) Why is reasoning by analogy inductive?
+** [hiddenAnswer]#(a) Infer new knowledge/principles by observing facts that serve as clues (from the specific to the general). (b) As it is an educated guess, and not certain/definite. (c) As it is founded by perceived analogies/similarities, based on (past) experiences, in order to compare things.#
 
 . What kinds of false inferences are likely to result from the availability bias?
-** [hiddenAnswer]#Bar.#
+** [hiddenAnswer]#When relying on information which is available (VS ignore information which is less available), e.g. mass media.#
 
 . What are two different ways by which researchers have demonstrated the confirmation bias?
-** [hiddenAnswer]#Bar.#
+** [hiddenAnswer]#(1) Take the sequence "2 4 6" and tell me the rule. People will try to verify, rather disprove their hypothesis. (2) The way researchers ask questions to subjects can influence the expected outcome. Suggestive questions like "Do you like/Do you feel shy about meeting new people?"#
 
 . How does a die-tossing game demonstrate the predictable-world bias?
-** [hiddenAnswer]#Bar.#
+** [hiddenAnswer]#People go instead for maximizing (dices with 4 red and 2 green, thus going for red all the time), for matching (varying guesses matching the probability, 66% red, 33% green).#
 
 . How does deductive reasoning differ from inductive reasoning?
 How is it illustrated by series problems and syllogisms?

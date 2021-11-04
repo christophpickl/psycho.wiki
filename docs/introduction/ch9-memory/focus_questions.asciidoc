@@ -163,8 +163,8 @@ PS: He lost his family, job and everything and became a circus attraction.#
 
 == Think Critically
 
-. To what extent do you think your behavior is governed by unconscioius versus conscious thought?
-** [hiddenAnswer]#Bar.#
+. To what extent do you think your *behavior* is governed by *unconscious* versus *conscious* thought?
+** [hiddenAnswer]#I agree here mostly with Freud's analogy of an iceberg: Most of our behavior is driven by unconscious thought which stays hidden, and only a tiny part is consciously accessible to us. What's the impact in regard to law or even free will? Can obese people be blamed for being fat? What about indirectly impact the unconscious parts? Practice, to make an effort, investment, habits (classical conditioning), discipline, self-control, can make the difference of actions, but to which extent?#
 
 . The philosopher René Descartes said "I think, therefore I am" ("Cogito ergo sum").
 Does cognitive research and theory address Descartes' statement?
@@ -177,3 +177,4 @@ I reflect more.
 Introspect.
 Self-investigate.
 TODO#
+// TODO think critically

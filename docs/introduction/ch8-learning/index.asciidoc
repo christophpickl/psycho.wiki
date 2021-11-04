@@ -178,7 +178,7 @@ image::https://img.youtube.com/vi/fanm--WyQJo/0.jpg[Puzzle box 3,300]
 == Special Learning
 
 * Social Learning
-** ALbert Bandura
+** Albert Bandura
 *** "Social Cognitive"
 *** Vicarious Reinforcement
 ** Observational Learning
@@ -210,4 +210,4 @@ image::https://img.youtube.com/vi/fanm--WyQJo/0.jpg[Puzzle box 3,300]
 
 == Additional Resources
 
-None.
+* https://nobaproject.com/modules/conditioning-and-learning
