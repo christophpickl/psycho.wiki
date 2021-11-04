@@ -6,7 +6,7 @@ Subpages::
 
 .Mindmap of chapter 1 (link:https://app.wisemapping.com/c/maps/1201227/edit[Source])
 [link=mindmap.png]
-image::mindmap.png[Mind Map,100%,100]
+image::images/mindmap.png[Mind Map,100%,100]
 
 == Keywords
 
@@ -103,7 +103,7 @@ The 3 fundamental ideas on causation of behavior are:
 * This lead to the inspiration to a next school of thought: *Empiricism*
 
 .A 17th century mechanical, humanoid clock. Like computers today, a symbol of technological achievement, which inspired Descartes and Hobbes of their view of a mechanical human.
-image::humanoid_clock.jpg[Humanoid Clock,200,100]
+image::images/humanoid_clock.jpg[Humanoid Clock,200,100]
 
 == Man as a Machine
 
@@ -134,7 +134,7 @@ image::humanoid_clock.jpg[Humanoid Clock,200,100]
 A pseudoscience called "Phrenology"
 
 .An extreme: *Phrenology*, claiming identify personality based on skull surface.
-image::phrenology_localization.jpg[Phrenology,300,100]
+image::images/phrenology_localization.jpg[Phrenology,300,100]
 
 [#sec-empiricism]
 == Empiricism
@@ -148,7 +148,7 @@ image::phrenology_localization.jpg[Phrenology,300,100]
 ** Thus: There is no "human nature", we only adapt our behavior to demands of the environment.
 
 .*Law by Contiguity*: Empiricism states that an apple is a complex idea, consisting of many sensations like shape, color and taste.
-image::law_by_contiguity-apple.jpg[Law by Contiguity,300,100]
+image::images/law_by_contiguity-apple.jpg[Law by Contiguity,300,100]
 
 [#sec-nativism]
 == Nativism
@@ -219,7 +219,7 @@ It's a *hub science* connecting the three other sciences:
 
 [#img-science_hub]
 .Psychology as a Science Hub
-image::science_hub.png[Science Hub,500,100]
+image::images/science_hub.png[Science Hub,500,100]
 
 == Additional Resources
 

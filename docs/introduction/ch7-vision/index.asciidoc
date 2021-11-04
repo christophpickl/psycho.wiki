@@ -8,12 +8,11 @@
 
 Subpages::
 
-* link:cheatsheet.html[Cheatsheet]
 * link:focus_questions.html[Focus Questions]
 
 .Mindmap of chapter 7 (link:https://app.wisemapping.com/c/maps/1209468/edit[Source])
 [link=mindmap.png]
-image::mindmap.png[Mind Map,100%,100]
+image::images/mindmap.png[Mind Map,100%,100]
 
 == Keywords
 

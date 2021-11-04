@@ -8,12 +8,11 @@
 
 Subpages::
 
-* link:cheatsheet.html[Cheatsheet]
 * link:focus_questions.html[Focus Questions]
 
 .Mindmap of chapter 5 (link:https://app.wisemapping.com/c/maps/1209160/edit[Source])
 [link=mindmap.png]
-image::mindmap.png[Mind Map,100%,100]
+image::images/mindmap.png[Mind Map,100%,100]
 
 == Keywords
 
@@ -136,7 +135,7 @@ image::mindmap.png[Mind Map,100%,100]
 
 
 .Brain Waves
-image::brain_waves.jpg[Brain Waves,500,100]
+image::images/brain_waves.jpg[Brain Waves,500,100]
 
 == Emotions
 

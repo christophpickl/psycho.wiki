@@ -12,12 +12,11 @@ Including: Smell, Taste, Pain, Hearing, Psychophysics.
 
 Subpages::
 
-* link:cheatsheet.html[Cheatsheet]
 * link:focus_questions.html[Focus Questions]
 
 .Mindmap of chapter 6 (link:https://app.wisemapping.com/c/maps/1209467/edit[Source])
 [link=mindmap.png]
-image::mindmap.png[Mind Map,100%,100]
+image::images/mindmap.png[Mind Map,100%,100]
 
 == Keywords
 
@@ -190,6 +189,18 @@ image::mindmap.png[Mind Map,100%,100]
 *** Sensory experience influenced
 *** By context
 *** By meaning
+
+=== Transduction inner ear
+
+. Bone vibrate
+. Fluid vibrate
+. Membranes move in wave motion
+. Hair cells bend (sandwiched by membranes)
+. Hair channels open
+. Hair electrical charge changes
+. Hair neurotransmitter released
+. Action Potential rate increases
+
 
 == Additional Resources
 

@@ -4,12 +4,11 @@ Scientify methods used in psychology.
 
 Subpages::
 
-* link:cheatsheet.html[Cheatsheet]
 * link:focus_questions.html[Focus Questions]
 
 .Mindmap of chapter 2 (link:https://app.wisemapping.com/c/maps/1207485/edit[Source])
 [link=mindmap.png]
-image::mindmap.png[Mind Map,100%,100]
+image::images/mindmap.png[Mind Map,100%,100]
 
 == Keywords
 
@@ -21,15 +20,19 @@ image::mindmap.png[Mind Map,100%,100]
 - *Correlational Coefficient*: Indicating the strength/direction of a relationship of two data-sets.
 - *Correlational Study*: Just observe relationships. No manipulation/assignment/cause-effect.
 - *Criterion Validity*: Check validity by correlating it with another (more direct) index.
+// Dependent variable
 - *Descriptive Study*: Only characterize+describe+record. No relation/correlation.
 - *Descriptive Statistics*: Summarizes data in order to be able to read information/infer statements.
 - *DiMascio's depression experiment*: Example of between-subject experiment where patients could choose a therapy method.
+//  Double-blind experiment:
 - *Experiment*: Good for cause-effect relationship; manipulation of variables.
 - *Face Validity*: Procedure measures what it supposed to measure.
 - link:/phenomena/hawthorne_effect.html[Hawthorne Effect]: People who are being observed behave differently (improved performance).
+// Hawthorne effect:
 - *Hypothesis*: Specific, testable prediction ("best guesses").
 - *Inferential Statistics*: Gives confidence of gathered data (reliability, chance).
 - *Inter-observer Reliability*: A and B observe the same phenomena.
+// Independent variable
 - *Mean*: Arithmetic average, computing the sum of scores and dividing by number of scores.
 - *Median*: Center score, by ordering all numbers and pick the middle one (robust against extremes).
 - *Observation*: Objective statements about behavior (speculative/data).
@@ -54,11 +57,53 @@ image::mindmap.png[Mind Map,100%,100]
 
 - link:/people/wundt-wilhelm.html[Wilhelm Wundt]: First who started link:#sec-data_collection[introspection] to do his data-collection.
 
+== Cheatsheet
+
+* Example of Oskar Pfungst's horse "Clever Hans":
+** Using blinds, prevent observers from unintentionally giving hints (head/eyebrows movement)
+* Term definitions:
+** Observation = Objective statement, agreed to be true (patterns)
+** Theory = Conceptual model, explaining existing observations
+** Hypothesis = Prediction from a theory
+** Theory-observations = Speculation; Observations-theory = Simple data
+* Good scientific research:
+.. Skepticism = Try to disprove (via testing); be genuine; test rather accept claims
+.. Control = The conditions; rule out alternative explanations
+.. Expectations = Subject/observer ("read"/perceive expectations/cues, politeness/liking)
+* Research strategies:
+.. Design:
+... Experiments: cause-effect, in/dependent variable (other constants); within-subject/between-groups (Hans/DiMascio's depresseds; random assignment)
+... Correlational studies: No manipulation, just observation; systematic relationship; can't conclude cause (vs causality)
+... Descriptive studies: No relationships/maybe numbers/no correlation (not to test!); e.g. 30 year chimps; correlational coefficient
+.. Setting:
+... Field: no control, natural environment (home, work); => corr./descr. studies
+... Laboratory (opposite of Field): designated area; control/uniform; strange/artificial (interference) => experiments
+.. Data-collection:
+... Self-report: rate/describe mind/behavior; questionnaire/interview; lose/structured; self/other
+... Introspection: subjective/unconfirmable; neural confirms introspection!
+(Wundth)
+... Observation: naturalistic abs. (not interfer) => Hawthorne
+* Statistics
+.. Descriptive: mean, median, standard deviation, variability
+*** Correlation coefficient: statistical significant (strength/direction); p<0.05 (statistical != practical significance)
+.. Inferential: chance/probability when experiement repeated, relationships)
+*** p elements: size of effect, number of subjects, variability
+* Bias = "non-random/directed effects by extraneous factors"
+** vs random variation: "bias => wrong bow" (localized cluster); "rand.var. => beginner shoots" (scattered); or both (scattered cluster)
+.. Samples: Non-random between-groups => systematic differences; false conclusions; WEIRD societies
+.. Measure: Reliability, operational definition; variability; validity; face validity/criterion
+.. Expectancy: observer/subject expectancy bias; unintentionally/unaware; observer/double-blind-studies
+.. Replicating: Reproduce same studies/results
+* Ethics
+** Humans: privacy, anonymity, consent; discomfort/pain to minimum; deceiving; can quit, debriefing
+** Animals: breed/surgical; applicable to humans; balance suffer-gain; well cared; minimum of suffering
+
+
 [#sec-clever_hans]
 == Clever Hans
 
 .Clever Hans with his owner Mr. von Osten during a mathematics lesson.
-image::clever_hans.jpg[Clever Hans,200,100]
+image::images/clever_hans.jpg[Clever Hans,300,100]
 
 * The psychologist Oskar Pfungst and the "smart" horse Hans; Germany, 1907.
 * Everyone *believed* it could do sophisticated intellectual tasks.
@@ -115,7 +160,7 @@ In psychology, we usually categorize research strategies in three dimensions:
 ** See: link:/introduction/ch12-social_development/index.html#sec-baumrind_study[Baumrind's study] of parents' disciplinary styles and children's behavioral development.
 
 .Correlational studies have found relationship between violent TV and aggressive behavior, but which direction does it actually go?
-image::correlational_study.jpg[Correlation between violent TV and aggressive behavior,400,100]
+image::images/correlational_study.jpg[Correlation between violent TV and aggressive behavior,400,100]
 
 [arabic,start=3]
 . *Descriptive Study*
@@ -124,7 +169,7 @@ image::correlational_study.jpg[Correlation between violent TV and aggressive beh
 ** Sometimes use of numerical values.
 
 .Descriptive study as done by Jane Goodall, who observed wild chimpanzees over a period of 30 years.
-image::descriptive_study.jpg[Descriptive study of chimps by Jane Goodall,400,100]
+image::images/descriptive_study.jpg[Descriptive study of chimps by Jane Goodall,400,100]
 
 === Setting
 
@@ -160,13 +205,13 @@ Each has its own pro & con, none can be said to be superior over the other.
 *** Problems/tasks given (gamification) for a (mental) problem to solve.
 
 .Observing without interfering as much as possible, or better examine recorded videos.
-image::observation.jpg[Observation of children in their natural environment,400,100]
+image::images/observation.jpg[Observation of children in their natural environment,400,100]
 
 [#sec-statistics]
 == Statistics
 
 .Nerd jokes never get boring, but one must first understand the theory.
-image::standard_deviation_chickens.jpg[Standard deviation chickens,400,100]
+image::images/standard_deviation_chickens.jpg[Standard deviation chickens,400,100]
 
 === Descriptive Statistics
 
@@ -182,7 +227,7 @@ image::standard_deviation_chickens.jpg[Standard deviation chickens,400,100]
 *** Visually easily comprehensible via a *scatter plot*, where the data points lie nicely on a straight line.
 
 .A scatter plot showing an example of a: A) moderate-positive B) strong-positive C) moderate-negative and D) uncorrelated correlation.
-image::scatter_plot.jpg[Scatter Plot,400,100]
+image::images/scatter_plot.jpg[Scatter Plot,400,100]
 
 === Inferential Statistics
 
@@ -212,7 +257,7 @@ image::scatter_plot.jpg[Scatter Plot,400,100]
 === Bias VS Random Variation
 
 .Analogy with arrow shooting: 1) a beginner 2) an expert with a defect bow 3) a beginner with a defect bow
-image::bias_error.jpg[Bias Error,200,100]
+image::images/bias_error.jpg[Bias Error,200,100]
 
 * Archer analogy above illustrates the difference:
 ** Target A shows the beginner, incapable of hitting the bullseye but in a consistent matter
@@ -245,7 +290,7 @@ image::bias_error.jpg[Bias Error,200,100]
 ** Use of placebos.
 
 .Biased experiment with keyboard writing autism people: Who is typing?
-image::bias_autism.jpg[Autism,200,100]
+image::images/bias_autism.jpg[Autism,200,100]
 
 === Reliability
 
@@ -278,7 +323,7 @@ image::bias_autism.jpg[Autism,200,100]
 ** E.g. Only WEIRD or college students.
 
 .Most research is conducted with people from Western, Educated, Industrialized, Rich and Democratic societies (WEIRD).
-image::bias_error.jpg[Bias Error,200,100]
+image::images/bias_error.jpg[Bias Error,200,100]
 
 [#sec-ethics]
 == Ethics
