@@ -3,7 +3,6 @@
 // keywords + check list in books
 // keypeople
 // people add content + back-reference here
-// pictures
 // check all for typos
 
 Subpages::
@@ -11,7 +10,7 @@ Subpages::
 * link:focus_questions.html[Focus Questions]
 
 .Mindmap of chapter 3 (link:https://app.wisemapping.com/c/maps/1207608/edit[Source])
-[link=mindmap.png]
+[link=images/mindmap.png]
 image::images/mindmap.png[Mind Map,100%,100]
 
 == Keywords
@@ -48,6 +47,15 @@ image::images/mindmap.png[Mind Map,100%,100]
 *** XX Female
 *** XY Male
 
+.22 numbered chromosomes and remaining two labeled X/Y.
+image::images/chromosomes.jpg[Gene effect,400,100]
+
+.Schematic illustration of meiosis in sperm production (3 instead of 23 paris).
+image::images/meiosis_sperm.jpg[Meiosis,400,100]
+
+.Gene loci on a pair of chromosomes: 1,3,5 are homozygous, 2,4 are heterozygous (and also alleles).
+image::images/chromosome_loci.jpg[Gene loci,200,100]
+
 === Genes
 
 * Genes > Chromosomes > DNA
@@ -58,6 +66,13 @@ image::images/mindmap.png[Mind Map,100%,100]
 * Influence behavior
 ** Indirect control
 ** Bodily structures
+
+.How genes affect behavior: Genes build proteins which change physiological systems (brain) which produce behavior, always with some environment.
+image::images/gene_effect.jpg[Gene effect,400,100]
+
+
+.DNA pulled from a chromosome, with nucleotide bases, double helix wrappings, and epigenetic modifications.
+image::images/dna_helix.jpg[DNA helix,300,100]
 
 === Misc
 
@@ -70,6 +85,9 @@ image::images/mindmap.png[Mind Map,100%,100]
 ** Dominant / recessive
 ** Fixed ratio
 ** Example: Sickle-cell anemia, leading to anti-malaria
+
+.Mendel's 3:1 ratio (_R_ = dominant, round; _r_ = recessive, wrinkle allele)
+image::images/mendel_31_ration.jpg[Mendel,200,100]
 
 == Inheritance
 
@@ -87,6 +105,15 @@ image::images/mindmap.png[Mind Map,100%,100]
 ** Genes turned on/off
 ** Transgenerational
 *** E.g. Dutch hunger winter
+
+.Scott and Fuller's dog results, when mating: _F_ = dominant, fearful; _f_ = recessive, not fearful
+image::images/scott_fuller_hybrids.jpg[Scott and Fuller's dogs,300,100]
+
+.Making foxes tame by selectively breeding them: After 30 generations, as friendly to humans as dogs.
+image::images/tame_fox_bred.jpg[Tame foxes,300,100]
+
+.Tyron's maze rats: Selective breeding made some "maze bright" and some "maze dull".
+image::images/mice_maze.jpg[Tyron's maze rats,300,100]
 
 == Natural Selection
 
@@ -109,6 +136,9 @@ image::images/mindmap.png[Mind Map,100%,100]
 .. No future purpose
 .. No ranking
 .. No morality, "naturalistic fallacy"
+
+.Rapid evolution changed the shape of the beaks of the birds due to change in food availability by natural selection.
+image::images/rapid_evolution_bird_beaks.jpg[Rapid evolution,300,100]
 
 === Functionalism
 
@@ -151,6 +181,18 @@ image::images/mindmap.png[Mind Map,100%,100]
 ** Eyebrow flash
 ** Sparrow's song
 
+.6 basic human emotional expressions (taken from Ekman and Friesen's atlas).
+image::images/emotional_expressions.jpg[Emotional expressions,600,100]
+
+.The universal eyebrow flash.
+image::images/eyebrow_flash.jpg[Eyebrow flash,600,100]
+
+.Humans split off from the ancestral line 6 million years ago from the apes, and 30 million years ago from the "Old World monkeys".
+image::images/humans_apes_monkeys.jpg[Ancestral line of humans,600,100]
+
+.These wings are analogies, not homologies, because they arose independently in evolution.
+image::images/analogous_wings.jpg[Analogous Wings,500,100]
+
 == Evolutionary Analysis
 
 === Mating
@@ -173,6 +215,24 @@ image::images/mindmap.png[Mind Map,100%,100]
 ** Romantic love
 ** Bonding
 
+.Four mating systems.
+image::images/mating_systems.jpg[Mating systems,400,100]
+
+.Male elephant seals fighting over mating rights, the bigger wins, thus reproducing.
+image::images/strong_zeehonden.jpg[Fighting animals over mating rights,400,100]
+
+.The spotted sandpiper is a polyandrous species, and this female is stretching her wings in a threat display. She mates with several males, and defends her territory from invading females.
+image::images/polyandrous_bird.jpg[Polyandrous bird,400,100]
+
+.The superb fairy wren is socially, but not sexually monogamous. 75% of offspring on average are from neighboring males.
+image::images/semi_monogamy.jpg[Semi monogamy,400,100]
+
+.Bonobos live by the motto "make love, not war", most sexually active and most peaceful of all primates. Hetero- as well as homosexual in all imaginable positions.
+image::images/bonobo_sex.jpg[Bonobo sex,400,100]
+
+.The evolutionary psychology of love.
+image::images/love_evolutionary_psychology.jpg[Love Evolutionary Psychology,400,100]
+
 === Aggression
 
 * Resources
@@ -185,6 +245,9 @@ image::images/mindmap.png[Mind Map,100%,100]
 ** Increase reproduction
 ** Pass genes
 *** Imoral
+
+.Human's are still behaving like apes.
+image::images/human_ape_behavior.jpg[Human ape behavior,300,100]
 
 === Helping
 
@@ -207,6 +270,12 @@ image::images/mindmap.png[Mind Map,100%,100]
 *** At cost of oneself
 *** Broader view: Not truly
 * Promote others survival/reproduction
+
+.This alarm-calling ground squirrel spotted a predator, whereas only females show this behavior, not males.
+image::images/alarming_squirrel.jpg[Alarming squirrel,300,100]
+
+.Vampire bats share some of the ingested blood meal with others that have fed them in the past; reciprocal altruism.
+image::images/reciprocal_bats.jpg[Reciprocal bats,300,100]
 
 == Additional Resources
 

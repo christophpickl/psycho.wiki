@@ -13,7 +13,7 @@ Subpages::
 * link:neurotransmitters.html[Neurotransmitters]
 
 .Mindmap of chapter 4 (link:https://app.wisemapping.com/c/maps/1207611/edit[Source])
-[link=mindmap.png]
+[link=images/mindmap.png]
 image::mindmap.png[Mind Map,100%,100]
 
 == Keywords

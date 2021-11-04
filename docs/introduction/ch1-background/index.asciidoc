@@ -5,7 +5,7 @@ Subpages::
 * link:focus_questions.html[Focus Questions]
 
 .Mindmap of chapter 1 (link:https://app.wisemapping.com/c/maps/1201227/edit[Source])
-[link=mindmap.png]
+[link=images/mindmap.png]
 image::images/mindmap.png[Mind Map,100%,100]
 
 == Keywords

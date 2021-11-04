@@ -12,7 +12,7 @@ Subpages::
 // TODO prepared, unprepared, contraprepared
 
 .Mindmap of chapter 8 (link:https://app.wisemapping.com/c/maps/1209469/edit[Source])
-[link=mindmap.png]
+[link=images/mindmap.png]
 image::images/mindmap.png[Mind Map,100%,100]
 
 == Keywords
