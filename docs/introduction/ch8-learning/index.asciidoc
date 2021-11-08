@@ -15,6 +15,14 @@ Subpages::
 [link=images/mindmap.png]
 image::images/mindmap.png[Mind Map,100%,100]
 
+//* pavlovl won nobel prize; salivation of dogs
+//* classical/pavlovian (stimulus, passive), operant/instrumental (behavior, active)
+//* first thorndike, then skinner
+//* "much like the laws of gravity, the laws of learning are always in effect"
+//* law of effect: more likely to happen if rewarded (obvious common sense ;)
+//* taste aversion conditioning: flavor associated with discomfort, thus avoided/disliked. clinical application: people avoid food eaten before chemotherapy
+//* conditioned compensatory responses: e.g. cue for drug, body prepares
+
 == Keywords
 
 - *Foo*: Bar

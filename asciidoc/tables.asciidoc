@@ -21,3 +21,16 @@
 |=======
 
 => see: https://docs.asciidoctor.org/asciidoc/latest/tables/build-a-basic-table/
+
+== Spaning
+
+|=======
+|1 |2 |3
+3+|span over columns
+|=======
+
+
+|=======
+.2+|span over rows |2a |3a
+| 2b | 3b
+|=======
