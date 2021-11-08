@@ -52,6 +52,15 @@ image::images/mindmap.png[Mind Map,100%,100]
 ** Continuous stimulus
 *** Desensitize
 
+.xxx
+image::images/xxx[xxx,400,100]
+
+.xxx
+image::images/xxx[xxx,400,100]
+
+.xxx
+image::images/xxx[xxx,400,100]
+
 == Psychophysics
 
 * Definition
@@ -66,6 +75,15 @@ image::images/mindmap.png[Mind Map,100%,100]
 * Signal detection depends on:
 ** Physical intensity
 ** Psychological state
+
+.xxx
+image::images/xxx[xxx,400,100]
+
+.xxx
+image::images/xxx[xxx,400,100]
+
+.xxx
+image::images/xxx[xxx,400,100]
 
 == Smell
 
@@ -94,6 +112,15 @@ image::images/mindmap.png[Mind Map,100%,100]
 ** Choose mates
 *** Enhance gene variety (rats! humans?)
 
+.xxx
+image::images/xxx[xxx,400,100]
+
+.xxx
+image::images/xxx[xxx,400,100]
+
+.xxx
+image::images/xxx[xxx,400,100]
+
 == Taste
 
 * Facts
@@ -120,6 +147,15 @@ image::images/mindmap.png[Mind Map,100%,100]
 *** Bitter = poison
 **** Kids+women sensitive to
 **** Natural selection
+
+.xxx
+image::images/xxx[xxx,400,100]
+
+.xxx
+image::images/xxx[xxx,400,100]
+
+.xxx
+image::images/xxx[xxx,400,100]
 
 == Pain
 
@@ -154,6 +190,15 @@ image::images/mindmap.png[Mind Map,100%,100]
 *** Analgasia
 **** By believe
 **** By stress
+
+.xxx
+image::images/xxx[xxx,400,100]
+
+.xxx
+image::images/xxx[xxx,400,100]
+
+.xxx
+image::images/xxx[xxx,400,100]
 
 == Hearing
 
@@ -190,6 +235,15 @@ image::images/mindmap.png[Mind Map,100%,100]
 *** By context
 *** By meaning
 
+.xxx
+image::images/xxx[xxx,400,100]
+
+.xxx
+image::images/xxx[xxx,400,100]
+
+.xxx
+image::images/xxx[xxx,400,100]
+
 === Transduction inner ear
 
 . Bone vibrate
@@ -201,6 +255,8 @@ image::images/mindmap.png[Mind Map,100%,100]
 . Hair neurotransmitter released
 . Action Potential rate increases
 
+.xxx
+image::images/xxx[xxx,400,100]
 
 == Additional Resources
 

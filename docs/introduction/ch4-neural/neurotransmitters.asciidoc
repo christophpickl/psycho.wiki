@@ -5,8 +5,6 @@
 Chemical substances/molecules produced by neurons to carry messages across synaptic space to other neurons/muscles/glands.
 From electrical, to chemical, to electrical.
 
-
-[#img-freud]
 .Overview of a synapses.
 image::images/neurotransmitters_synapses.png[Synapses,500,100]
 
@@ -25,12 +23,12 @@ A list of some neurotransmitter you might be interested in:
 |
 
 | *Dopamine*
-| Smooth move, postural stability; learn, memory, pleasure/pain; reward, mood, emotional arousal
+| Smooth move, postural stability; learn, memory, pleasure/pain; reward, mood, emotional arousal. *Wanting* (not liking as in endorphin), see drug abuse.
 | Parkinson's, depression (under-production); schizophrenia (over-production).
 |
 
 | *Endorphin*
-| Natural painkillers.
+| Natural painkillers. *Liking* (not wanting as for dopamine).
 |
 |
 
@@ -58,4 +56,4 @@ A list of some neurotransmitter you might be interested in:
 |
 |====================================
 
-PS: *Oxytocin* is a hormone!
+PS: *Oxytocin* is a hormone! Popularly known as the "cuddle hormone", creating a bond between mother and baby, and used during pregnancy (lactation).

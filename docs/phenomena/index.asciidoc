@@ -38,7 +38,11 @@ People's cases, accidents and other abnormalities in (medical) history.
 
 * London train lights; red/orange-/orange-orange/green; serial VS parallel processing
 * cocktail party phenomena
+
+== Experiments
+
 * Nodding/shaking head, influencing judgement.
+* Judging something while stick in mouth (forcing a smile).
 
 == Studies
 
