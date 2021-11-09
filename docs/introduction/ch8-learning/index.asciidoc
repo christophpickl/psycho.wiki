@@ -16,6 +16,7 @@ Subpages::
 image::images/mindmap.png[Mind Map,100%,100]
 
 //* pavlovl won nobel prize; salivation of dogs
+//* classical=pavlovian, operant=instrumental (next to observational learning)
 //* classical/pavlovian (stimulus, passive), operant/instrumental (behavior, active)
 //* first thorndike, then skinner
 //* "much like the laws of gravity, the laws of learning are always in effect"

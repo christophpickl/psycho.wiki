@@ -52,14 +52,11 @@ image::images/mindmap.png[Mind Map,100%,100]
 ** Continuous stimulus
 *** Desensitize
 
-.xxx
-image::images/xxx[xxx,400,100]
+.Five primary cortical areas for: vision, hearing, taste, smell and somatosensation (touch, temperature, pain). Taste is in insula, fold between parietal-temporal lobes. Olfactory in piriform cortex, wrapped underneath temporal lobe. Secondary sensory processing areas are near primary areas.
+image::images/primary_sensory_areas.jpg[Primary sensory areas,400,100]
 
-.xxx
-image::images/xxx[xxx,400,100]
-
-.xxx
-image::images/xxx[xxx,400,100]
+.We wouldn't be able to stay in there for long, but he can, thanks to the fact that our senses are designed to register changes in the environment, not steady states.
+image::images/adaptation.jpg[Adaptation,400,100]
 
 == Psychophysics
 
@@ -76,14 +73,11 @@ image::images/xxx[xxx,400,100]
 ** Physical intensity
 ** Psychological state
 
-.xxx
-image::images/xxx[xxx,400,100]
+.Sex differences in olfactory ability shows women way outperform men over repeated tests for benzaldehyde (almond-cherry smell) and citralva (orange-lemon smell).
+image::images/smell_sex_difference.jpg[Smell sex differences,400,100]
 
-.xxx
-image::images/xxx[xxx,400,100]
-
-.xxx
-image::images/xxx[xxx,400,100]
+.Finding the absolute threshold by an ever decreasing/increasing amplitude of a sound until the person can/not detect it.
+image::images/absolute_threshold_hearing.jpg[Absolute threshold hearing,400,100]
 
 == Smell
 
@@ -112,14 +106,17 @@ image::images/xxx[xxx,400,100]
 ** Choose mates
 *** Enhance gene variety (rats! humans?)
 
-.xxx
-image::images/xxx[xxx,400,100]
+.The anatomy of smell: Odorant molecules enter through the nostrils, dissolve in mucous fluid of the epithelium and bind to receptors of the olfactory sensory neurons, where action potentials happen.Neurons send signals to second-order neurons in the glomeruli of the olfactory bulb. Each glomerulus receives only one type of olfactory sensory neuron (yellow/purple), out of roughly 400.
+image::images/smell_anatomy.jpg[Smell anatomy,400,100]
 
-.xxx
-image::images/xxx[xxx,400,100]
+.Professional wine tasters sample a wine's scent through nose and mouth, due to the connection of both through the nasal pharynx. Much of what we think of taste is actually smell.
+image::images/wine_taster.jpg[Wine taster,400,100]
 
-.xxx
-image::images/xxx[xxx,400,100]
+.Every human has their unique, identifiable odor, thus a woman can identify its baby only by its smell (clothes).
+image::images/unique_odor.jpg[Unique odor,400,100]
+
+.Here the locations of maximal scent-producing ("apocrine") glands are indicated by circles. (This is Michelangelo's statue "Aurora" in Florence).
+image::images/scent_production_locations.jpg[Scent production Locations,400,100]
 
 == Taste
 
@@ -148,14 +145,14 @@ image::images/xxx[xxx,400,100]
 **** Kids+women sensitive to
 **** Natural selection
 
-.xxx
-image::images/xxx[xxx,400,100]
+.Taste buds are located in the epithelium of tongue and mouth. Each contains 50+ taste receptor cells, each with hairlike extensions on the tip to make contact with the fluid lining of the epithelial tissue. These extensions contain binding sites, ultimately resulting in action potential.
+image::images/taste_bud.jpg[Taste bud,400,100]
 
-.xxx
-image::images/xxx[xxx,400,100]
+.Young children are especially averse to bitter taste, as many poisons taste bitter to us, protecting them from eating something poisonous.
+image::images/baby_bitter_aversion.jpg[Baby bitter aversion,400,100]
 
-.xxx
-image::images/xxx[xxx,400,100]
+.Test your anatomical taste skills: Use blue food coloring to color your tongue, punch a hole (7mm diameter) on a thick paper, put it on your tongue. Now use a mirror (and a magnifying glass) and count the number of papillae. 15-35 for medium taster.
+image::images/taste_test.jpg[Taste test,400,100]
 
 == Pain
 
@@ -191,14 +188,11 @@ image::images/xxx[xxx,400,100]
 **** By believe
 **** By stress
 
-.xxx
-image::images/xxx[xxx,400,100]
+.Pain receptors are sensitive endings of sensory neurons ("free nerve endings"). Faster first wave is by thicker A-delta fibers, slower second wave by thin C fibers. Touch sense is by still thicker and faster A fibers whose endings are not free but surrounded by a capsule/end organ, modifying the pressure stimulus.
+image::images/pain_receptors.jpg[Pain receptors,400,100]
 
-.xxx
-image::images/xxx[xxx,400,100]
-
-.xxx
-image::images/xxx[xxx,400,100]
+.The gate-control theory of pain uses a metaphor, where excitatory (+) and inhibiting (-) effects represent gates. Pain sensory neurons send signals up to spinal cord/brainstem, whereas descending connections from the brain can modify that signal.
+image::images/pain_gate_control.jpg[Pain gate control,400,100]
 
 == Hearing
 
@@ -234,6 +228,18 @@ image::images/xxx[xxx,400,100]
 *** Sensory experience influenced
 *** By context
 *** By meaning
+
+.Bats navigate/hunt by sonar and have large, mobile outer ears.
+image::images/bat_ear.jpg[Bat ear,400,100]
+
+.The tuning fork causes air molecules to vibrate, represented as wave of pressure. More/less compressed molecules are indicated by dark/light regions. Drawn on a curve, these are the peaks, defining the amplitude (volume, loudness). The number of waves passing through per second is the frequency (pitch).
+image::images/sound_characteristics.jpg[Sound characteristics,400,100]
+
+.Parts of the human ear: Sound waves (air vibration) enter the auditory canal, causing the eardrum to vibrate, cuasing the ossicles (hammer, anvil, stirrup) to vibrate, causing the oval window to vibrate, causing waves of motion in fluid inside the cochlea. (The semicircular canals are for balance.)
+image::images/ear_parts.jpg[Ear parts,400,100]
+
+.Transduction mechanism in the inner ear: Sound waves in the fluid of the outer duct cause the basilar membrane to wave up/down. When it moves up, hairs bend against the tectorial membrane, initiating receptor potentials in the hair cells.
+image::images/sound_transduction.jpg[Sound transduction,400,100]
 
 .xxx
 image::images/xxx[xxx,400,100]

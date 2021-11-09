@@ -7,8 +7,9 @@ Useful to know for everyone to try to see a bit more clearly.
 * link:dunning_kruger_effect.html[Dunning Kruger Effect]
 * Change Blindness
 // focus attention; basketball count passes while monkey walks by
-* Confirmation Bias
+* Confirmation Bias (Kahnemann) (link ch10)
 // conf bias video: https://www.youtube.com/watch?v=0xKklLplngs
+* motive attribution asymmetry: enemies are always wrong and the opposite of us
 
  To know that you do not know is highest.
  To not know but think you know is flawed.
@@ -19,7 +20,10 @@ Useful to know for everyone to try to see a bit more clearly.
 laozi
 
 * Cognitive Dissonance
-* Framing
+* Baseline (Kahnemann); very difficult for humans
+* Availability Bias (link ch10)
+* predictable-world bias (link ch10)
+* Framing (Kahnemann); loss aversion
 // wortwahl ist wichtig! experiment mit worte mit alter assoziiert, menschen gehen langsamer. oder "bank" interpretieren wenn koffer im raum ist.
 * link:hawthorne_effect.html[Hawthorne Effect]
 * Sunk Cost Fallacy
@@ -41,6 +45,7 @@ People's cases, accidents and other abnormalities in (medical) history.
 
 == Experiments
 
+* link:bobo_doll.html[Bobo doll experiment]
 * Nodding/shaking head, influencing judgement.
 * Judging something while stick in mouth (forcing a smile).
 
