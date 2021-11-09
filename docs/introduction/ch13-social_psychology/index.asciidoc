@@ -1,5 +1,0 @@
-= Chapter 13 - Social Psychology
-
-Subpages::
-
-* link:focus_questions.html[Focus Questions]

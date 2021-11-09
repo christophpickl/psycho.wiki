@@ -1,5 +1,0 @@
-= Chapter 14 - Personality
-
-Subpages::
-
-* link:focus_questions.html[Focus Questions]

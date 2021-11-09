@@ -1,5 +1,0 @@
-= Chapter 16 - Treatment
-
-Subpages::
-
-* link:focus_questions.html[Focus Questions]
